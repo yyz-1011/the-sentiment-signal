@@ -6,6 +6,10 @@ Updated 19 November 2026 using the repository state at commit `8638cf8`. This do
 
 See [Yizhou's work report](yizhou_work_report.md) for completed preparation and the [operational handoff](downstream_handoff.md) for each member's next action. Full review worksheets, machine-only triage, a validator and tested evaluation code are ready. The user confirmed no independent review is complete. November 23 label completion is overdue; no reviewed classifier scores or final-test results exist. Do not treat the remaining planned freeze dates as completed work.
 
+## Integration update on 28 November
+
+Yuwei's label-independent country branch is integrated: `notebooks/04_country_comparisons.ipynb`, calculation scripts, support tables, figures, findings and handoff notes are delivered. Liwen's independent review and further contributions remain pending in the [reserved workspace](../reports/final/liwen/README.md). Use [Yuwei's handoff](yuwei_handoff.md) and [downstream instructions](downstream_handoff.md). The conditional human-review and reviewed-label/model dependencies below remain unchanged.
+
 ## Shared purpose and current status
 
 We will investigate how observed sentiment and recorded interactions differ across adequately represented country groups, check whether comparisons depend on sample composition, and evaluate whether text can predict reviewed sentiment categories better than a simple baseline.
@@ -134,7 +138,7 @@ For each of two or three final findings, write:
 
 > Observed pattern → supporting table and denominator → alternative explanation → sensitivity result → justified conclusion.
 
-Add these records to the [exploration log](../reports/final/exploration_log.md). Proposed new work can live in `notebooks/04_country_comparisons.ipynb`, with approved tables in `reports/final/country/`. Do not claim cultural differences or population-level effects from this synthetic sample.
+Add these records to the [exploration log](../reports/final/exploration_log.md). The label-independent work is delivered in `notebooks/04_country_comparisons.ipynb` and `reports/final/country/label_independent/`; add reviewed-label comparisons only after the approved targets exist. Do not claim cultural differences or population-level effects from this synthetic sample.
 
 **Handoff to Liwen:** reproducible figures and underlying tables, a short explanation of each, supported comparisons, unresolved questions and caveats.
 

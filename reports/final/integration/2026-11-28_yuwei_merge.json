@@ -1,0 +1,39 @@
+{
+  "integration_date": "2026-11-28",
+  "main_parent": "af5fc67a90e660c4b8ef74b046bf475d16526992",
+  "country_branch": "yuwei/country-analysis-20261127",
+  "country_parent": "5da438a6dcb5533b42c23ba8a547600b67d8301f",
+  "merge_conflicts": 0,
+  "country_calculation_check": "passed",
+  "published_country_tables_reconciled_after_row_alignment": 18,
+  "workflow_engineering_tests": 6,
+  "workflow_engineering_tests_status": "passed",
+  "executed_notebooks": [
+    {
+      "notebook": "notebooks/01_feature_exploration.ipynb",
+      "code_cells_executed": 7,
+      "errors": 0
+    },
+    {
+      "notebook": "notebooks/02_sentiment_eda.ipynb",
+      "code_cells_executed": 3,
+      "errors": 0
+    },
+    {
+      "notebook": "notebooks/03_platform_hashtags.ipynb",
+      "code_cells_executed": 3,
+      "errors": 0
+    },
+    {
+      "notebook": "notebooks/04_country_comparisons.ipynb",
+      "code_cells_executed": 8,
+      "errors": 0
+    }
+  ],
+  "raw_and_cleaned_inputs_unchanged": true,
+  "independent_human_label_review_completed": false,
+  "liwen_signoff": "pending",
+  "final_model_scores": "pending reviewed targets",
+  "liwen_workspace": "reports/final/liwen/README.md",
+  "claim_boundary": "Integration and computational checks, not independent teammate approval or completed human annotation."
+}

@@ -14,16 +14,22 @@ Complete the pilot, agree the rubric, review the remaining batches, preserve ind
 
 Use `assignment_manifest.csv` to find the correct two reviewers and adjudicator for each ID. The country/platform coverage file is coordination metadata, not a labeling cue. Do not fill in a teammate's signature or independent decision.
 
-## Yuwei
+## Yuwei country analysis integrated on 28 November
 
-1. Begin label-independent time/platform/interaction checks now using existing country tables. Record new questions in `reports/final/exploration_log.md`.
+The label-independent calculations, fourth executed notebook, five PNG/SVG figures, tables and three evidence records from `yuwei/country-analysis-20261127` are now integrated. Start with [Yuwei's handoff](yuwei_handoff.md). This completes the label-independent calculation handoff, not independent human label review or team sign-off. Liwen's next workspace is [reports/final/liwen](../reports/final/liwen/README.md).
+
+## Yuwei remaining follow-up
+
+1. Maintain the completed label-independent time/platform/interaction checks and respond to Liwen's review. Record new questions or corrections in `reports/final/exploration_log.md`.
 2. After adjudication, use the approved `data/reviewed/adjudicated.csv` joined one-to-one on `source_record`, not machine suggestions or original-label shares, for broad country sentiment plots.
 3. Include excluded posts in a coverage audit. If a plot uses only classifiable posts, state that denominator and show exclusion rates by country.
 4. Use the existing UK/Scotland mapping consistently and retain counts for small countries. Compare supported country/platform/time cells; country is not a cultural measurement.
-5. Send Liwen two or three claim–evidence–limitation records, source tables and figures. Suggested new file: `notebooks/04_country_comparisons.ipynb`.
+5. The three evidence records, source tables, figures and `notebooks/04_country_comparisons.ipynb` are delivered. Help Liwen select figures and address requested corrections; do not mark independent review complete before it occurs.
 6. Independently reproduce the final repository on December 1; log your actual run and findings rather than reusing the assistant's reproduction receipt as your own.
 
 ## Liwen
+
+Use the [reserved contribution workspace](../reports/final/liwen/README.md) for suggested file locations and acceptance checks.
 
 1. Complete your independent label worksheets and adjudicate Batch C.
 2. Check Yuwei's geography mapping, source joins, denominators and exclusion audit. Investigate platform/time mix and hashtag/template explanations.
@@ -40,7 +46,7 @@ Validate the completed labels with `scripts/validate_label_review.py`, run devel
 
 - [ ] Independent review and adjudication are actually complete for all 710 records.
 - [ ] Final labels have reviewer provenance and all exclusions are explained.
-- [ ] Yuwei's country figures use approved labels and clear denominators.
+- [ ] Liwen independently checks Yuwei's label-independent country figures and denominators; any future polarity figures use approved reviewed labels.
 - [ ] Liwen has checked country calculations and development metrics.
 - [ ] The model decision is frozen before the reserved test is opened once.
 - [ ] Final metrics, if produced, are traceable to versions and split manifests.
