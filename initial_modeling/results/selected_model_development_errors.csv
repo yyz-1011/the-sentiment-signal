@@ -1,0 +1,348 @@
+variant,model,fold,source_record,text_group_id,actual_supplied_label,predicted,label_absent_from_training,text,country,platform
+without_explicit_hashtags,linear_svm,1,14,eaadeebc9c511904,Positive,Surprise,False,Exploring the city's hidden gems.,UK,Facebook
+without_explicit_hashtags,linear_svm,1,30,0c801b14154b5e7b,Positive,Acceptance,False,Reflecting on the importance of mental health.,USA,Twitter
+without_explicit_hashtags,linear_svm,1,33,76ac1518ea707d59,Positive,Contentment,False,Enjoying a cup of tea and watching the sunset.,India,Twitter
+without_explicit_hashtags,linear_svm,1,35,47765d66d83a5ed0,Positive,Neutral,False,Feeling inspired after attending a workshop.,USA,Instagram
+without_explicit_hashtags,linear_svm,1,42,1183188f2d404a5b,Positive,Excitement,False,Planning a garden makeover for spring.,USA,Twitter
+without_explicit_hashtags,linear_svm,1,61,1cdb5fd9d08fc91b,Amusement,Embarrassed,False,An amusing incident brightened up my day!,UK,Instagram
+without_explicit_hashtags,linear_svm,1,63,a9783ade7d75dfff,Admiration,Serenity,False,Admiring the beauty of nature during a peaceful hike.,USA,Twitter
+without_explicit_hashtags,linear_svm,1,67,c1554600a9200f95,Surprise,Excitement,False,A surprise gift from a friend made my day!,USA,Instagram
+without_explicit_hashtags,linear_svm,1,86,b5bdcc64604fb05a,Enjoyment,Tenderness,False,Enjoying every moment of this trip—pure enjoyment!,USA,Facebook
+without_explicit_hashtags,linear_svm,1,91,1e650c7aabf7dc05,Surprise,Nostalgia,False,A surprise visit from an old friend brought tears of joy.,USA,Instagram
+without_explicit_hashtags,linear_svm,1,93,73684b13f776de4e,Adoration,Gratitude,True,Overflowing adoration for a cute rescue puppy! 🐶,UK,Twitter
+without_explicit_hashtags,linear_svm,1,94,9fcadbf39a60b5ae,Anticipation,Arousal,False,Anticipating the release of a much-awaited movie.,Australia,Instagram
+without_explicit_hashtags,linear_svm,1,96,17459c5f84970f4c,Calmness,Numbness,True,Finding calmness amidst the chaos of daily life.,India,Twitter
+without_explicit_hashtags,linear_svm,1,98,e29f417f001db5db,Excitement,Joy,False,Excitement building up for a surprise birthday party.,Canada,Facebook
+without_explicit_hashtags,linear_svm,1,104,8c0df49bd68c41e6,Bitter,Hope,False,Feeling bitter about the unfairness in the workplace.,Canada,Twitter
+without_explicit_hashtags,linear_svm,1,111,6aaebf5efed04638,Elation,Nostalgia,False,"Revisiting old memories, feeling a sense of elation.",Canada,Twitter
+without_explicit_hashtags,linear_svm,1,116,859d9359faf15d61,Hope,Hopeful,False,"Hopeful for a brighter tomorrow, despite challenges.",USA,Facebook
+without_explicit_hashtags,linear_svm,1,117,2941d35ff39df19d,Empowerment,Confusion,False,Empowered to make a difference in my community.,UK,Twitter
+without_explicit_hashtags,linear_svm,1,132,50e590e1bcd95ca7,Tenderness,Overjoyed,False,Tenderness in the warmth of a cozy winter evening.,UK,Twitter
+without_explicit_hashtags,linear_svm,1,135,3346a779abec7315,Fulfillment,Positive,True,Fulfillment in completing a challenging workout routine.,India,Twitter
+without_explicit_hashtags,linear_svm,1,149,9fa8be524f1d65ac,Fulfillment,Sad,True,Feeling a sense of fulfillment after helping others.,Canada,Facebook
+without_explicit_hashtags,linear_svm,1,162,ca067d21048d06ef,Fulfillment,Satisfaction,True,Fulfillment in completing a challenging puzzle.,India,Twitter
+without_explicit_hashtags,linear_svm,1,165,cacc76b49380fd3d,Despair,Sad,False,Suffering from despair after another setback.,USA,Twitter
+without_explicit_hashtags,linear_svm,1,169,82b4f979329a4323,Resentment,Joy,True,Resentment building up over past betrayals.,Australia,Instagram
+without_explicit_hashtags,linear_svm,1,174,242657066df9bbfc,Helplessness,Loneliness,False,Helplessness sinks in as challenges pile up.,Australia,Twitter
+without_explicit_hashtags,linear_svm,1,175,a1cf6ef6adeb4a1e,Envy,Jealousy,False,Envy eats away at me as I see others' prosperity.,Canada,Instagram
+without_explicit_hashtags,linear_svm,1,195,71f004d30bb362d5,Resentment,Regret,True,"Resentment festers, a wound that refuses to heal.",India,Twitter
+without_explicit_hashtags,linear_svm,1,199,4f900299a6e4d97a,Indifference,Curiosity,False,"Lost in the vast sea of information, an indifferent wave in the digital ocean.",Canada,Instagram
+without_explicit_hashtags,linear_svm,1,249,90036c30435b3c92,Zest,Joy,False,"Dancing through life with the exuberance of a carefree spirit, embracing joy and zest at every turn.",USA,Twitter
+without_explicit_hashtags,linear_svm,1,261,6770e84edb0c1b0e,Serenity,Enchantment,False,"Lost in the symphony of the night, a moonlit serenade that whispers tales of wanderlust and moonlit dreams.",Canada,Twitter
+without_explicit_hashtags,linear_svm,1,264,a2e72376845c47d1,Grateful,Gratitude,False,"Gratitude as a guiding star, navigating the constellation of blessings in the vast universe of life's precious moments.",Australia,Twitter
+without_explicit_hashtags,linear_svm,1,270,8e3f3b6c7d7e4049,Inspired,Creativity,False,"Floating on clouds of inspiration, an artist painting the sky with strokes of creativity, creating a masterpiece of dreams.",India,Twitter
+without_explicit_hashtags,linear_svm,1,272,6f37e21897cd6d01,Empathetic,Compassion,True,"With empathy as a lantern, wandering through the dark alleys of sorrow, illuminating the path with compassion and care.",USA,Facebook
+without_explicit_hashtags,linear_svm,1,274,720ff4295c5a8deb,Grateful,Contentment,False,"Bathed in the golden hues of gratefulness, a sunset of appreciation casting its warm glow on the landscapes of the heart.",Australia,Instagram
+without_explicit_hashtags,linear_svm,1,302,17ee1acae69c4d75,Fearful,Joy,True,"Eyes wide open in the night, fearful shadows dancing on the walls, the mind a prisoner of imagined horrors.",India,Facebook
+without_explicit_hashtags,linear_svm,1,316,17cd4f925e6dc3a7,Devastated,Disappointment,True,"Devastated by the revelation of betrayal, the trust shattered like fragile glass, leaving shards of pain in its wake.",Canada,Instagram
+without_explicit_hashtags,linear_svm,1,320,0e3d99b17d02ea00,Despair,Confusion,False,"Despair like a heavy fog, enveloping every thought, blurring the path ahead, a journey in the labyrinth of utter hopelessness.",Canada,Facebook
+without_explicit_hashtags,linear_svm,1,324,f1ebf3263068c9fa,Fearful,Jealous,True,"Fearful eyes scanning the shadows, a prisoner of the night, terrorized by the lurking monsters born from the mind's darkest corners.",India,Twitter
+without_explicit_hashtags,linear_svm,1,342,447994f2e3c5377a,Bittersweet,Excitement,True,Bittersweet emotions arise while bidding farewell to a dear friend.,Japan,Instagram
+without_explicit_hashtags,linear_svm,1,349,ca43e71be27b75ed,Empowerment,Happy,False,Feeling empowered after conquering a challenging hiking trail.,USA,Instagram
+without_explicit_hashtags,linear_svm,1,351,50df41392110a52d,Contemplation,Mesmerizing,False,Contemplating life's mysteries under the starry night sky.,UK,Twitter
+without_explicit_hashtags,linear_svm,1,358,4891c3ec3aa115d7,Reflection,Positive,False,Reflecting on personal growth achieved through life experiences.,USA,Instagram
+without_explicit_hashtags,linear_svm,1,360,95843e58a499fd74,Appreciation,Creativity,True,Appreciation for the vibrant culture experienced during travel.,UK,Twitter
+without_explicit_hashtags,linear_svm,1,361,09c93a647bf65278,Confidence,Elation,True,Confidence soars after overcoming public speaking anxiety.,USA,Instagram
+without_explicit_hashtags,linear_svm,1,365,98f5576afa2cf719,Accomplishment,Sad,False,A sense of accomplishment after completing a challenging workout.,Australia,Facebook
+without_explicit_hashtags,linear_svm,1,366,7c27520532bdb8be,Wonderment,Joy,True,Wonderment at the beauty of a double rainbow after the rain.,USA,Twitter
+without_explicit_hashtags,linear_svm,1,369,5656565384b257f2,Happiness,Contentment,False,Happiness blooms like flowers in a garden on a sunny day.,India,Twitter
+without_explicit_hashtags,linear_svm,1,374,c330e919f03ff527,PlayfulJoy,Playful,True,Giggles and joy echo in the air during a children's playdate.,Japan,Facebook
+without_explicit_hashtags,linear_svm,1,385,d5afb584cb58526b,Rejuvenation,Awe,True,Rejuvenated by the salty breeze and the sound of waves at the seaside.,Spain,Twitter
+without_explicit_hashtags,linear_svm,1,387,e902aa29f47cf180,Coziness,Overjoyed,True,Savoring the warmth of a cup of cocoa on a chilly winter evening.,Switzerland,Instagram
+without_explicit_hashtags,linear_svm,1,394,c332653b8afc616c,FestiveJoy,Harmony,True,Joyful laughter resonates through a lively summer carnival.,Japan,Facebook
+without_explicit_hashtags,linear_svm,1,399,661deef85780058f,Reflection,Pensive,False,Reflective contemplation amid the ruins of a forgotten era.,Greece,Twitter
+without_explicit_hashtags,linear_svm,1,416,66c13689c8dc7aac,Immersion,Nostalgia,True,"Lost in the pages of a captivating novel, transported to another world.",UK,Twitter
+without_explicit_hashtags,linear_svm,1,420,8bc42c30ebbd2d87,Marvel,Colorful,True,Marveling at the kaleidoscope of colors in a vibrant street market.,Brazil,Instagram
+without_explicit_hashtags,linear_svm,1,422,3524a53fa21fbea4,Heartbreak,Grief,False,Drowning in sorrow as memories of lost love resurface.,USA,Instagram
+without_explicit_hashtags,linear_svm,1,424,ba2764ea618496bc,Grief,Joy,False,"Tears fall like raindrops, mourning the end of a cherished friendship.",UK,Facebook
+without_explicit_hashtags,linear_svm,1,426,ef6c7ce7a5c3f427,Betrayal,Disappointment,False,"Shattered by betrayal, trust crumbles like fragile glass.",Germany,Twitter
+without_explicit_hashtags,linear_svm,1,439,d10f7d9a02d7df52,Darkness,Despair,True,"Darkness descends, engulfing the soul in the shadows of despair.",USA,Facebook
+without_explicit_hashtags,linear_svm,1,465,34cfcf171d550308,Betrayal,Bitterness,False,"Betrayal, a venomous serpent slithering through the garden of trust, poisoning roots.",Canada,Instagram
+without_explicit_hashtags,linear_svm,1,468,3dffc5573526fd82,Regret,Contentment,False,"Swept away by the river of regret, the currents of the past refusing to release.",UK,Instagram
+without_explicit_hashtags,linear_svm,1,469,6c94e66084e6abbc,Loss,Contentment,False,"Whispers of lost love linger in the attic of the heart, forgotten but not erased.",Australia,Twitter
+without_explicit_hashtags,linear_svm,1,473,fc4f0111f94d2f7a,Happiness,Contentment,False,"Laughter echoes in the air, a chorus of happiness that lifts the spirit higher.",Canada,Twitter
+without_explicit_hashtags,linear_svm,1,475,2d1942038f897d8b,Enthusiasm,Curiosity,False,"Chasing dreams under the vibrant sky, a journey fueled by hope and enthusiasm.",Australia,Instagram
+without_explicit_hashtags,linear_svm,1,477,5b1d795556ffc123,Accomplishment,Contentment,False,"Basking in the glow of accomplishment, each milestone a stepping stone to happiness.",Germany,Facebook
+without_explicit_hashtags,linear_svm,1,483,23cde7593300a721,Joy,Happy,False,"Surrounded by the colors of joy, a canvas painted with laughter and endless smiles.",Canada,Instagram
+without_explicit_hashtags,linear_svm,1,485,86aa1764290a1301,Surprise,Tranquility,False,"A surprise gift, wrapped in anticipation, unfolds a moment of delight and wonder.",Australia,Twitter
+without_explicit_hashtags,linear_svm,1,490,87839a42ca1be2bc,Happiness,Excitement,False,"A symphony of laughter, each note a key to unlocking the door of boundless happiness.",Brazil,Facebook
+without_explicit_hashtags,linear_svm,1,492,72e7629e169afad6,Reflection,Awe,False,"Standing before the grandeur of the Eiffel Tower, a moment to reflect on the beauty of Parisian dreams.",France,Twitter
+without_explicit_hashtags,linear_svm,1,496,81bbff06381e2375,Exploration,Contentment,False,"Wandering through the historical streets of Kyoto, each step a journey into the heart of Japan's traditions.",Japan,Twitter
+without_explicit_hashtags,linear_svm,1,499,afae87793fbc77b6,Amazement,Captivation,True,"Amazed by the architectural marvels of Petra, each stone telling tales of an ancient civilization.",Jordan,Twitter
+without_explicit_hashtags,linear_svm,1,502,a12dc6e78ac2e4b4,Excitement,Contentment,False,"In the heart of New York City, Times Square dazzles with lights, a vibrant spectacle of urban energy.",USA,Instagram
+without_explicit_hashtags,linear_svm,1,506,38733d394e8877ab,Awe,Joy,False,"Walking the Great Wall of China, each step a testament to ancient engineering marvels.",China,Twitter
+without_explicit_hashtags,linear_svm,1,509,0b384823d7c830ef,Adventure,Curiosity,False,"Skiing down the slopes of the Swiss Alps, each turn a dance with the majesty of snow-capped peaks.",Switzerland,Twitter
+without_explicit_hashtags,linear_svm,1,510,f23c1a3f3c4539c0,Tranquility,Serenity,False,"In the tranquility of Kyoto's bamboo forest, whispers of ancient Zen wisdom echo through the groves.",Japan,Facebook
+without_explicit_hashtags,linear_svm,1,512,7e707ad23a91a9dc,Emotion,Excitement,True,"At the front row of Adele's concert, each note of 'Someone Like You' resonates with soul-stirring emotion.",USA,Instagram
+without_explicit_hashtags,linear_svm,1,513,ff51dc39c4cf47c5,Energy,Joy,True,"Dancing under the stars at Beyoncé's live show, feeling the power of 'Single Ladies' in every move.",USA,Twitter
+without_explicit_hashtags,linear_svm,1,517,254ab329c7bd80c9,Joy,Hope,False,"Immersed in the pulsating beats of a Bruno Mars concert, where 'Uptown Funk' becomes a city of joy.",USA,Facebook
+without_explicit_hashtags,linear_svm,1,518,30da37949956622a,Celebration,Joy,True,"At a Michael Jackson tribute show, moonwalking through the hits, a celebration of the King of Pop.",USA,Instagram
+without_explicit_hashtags,linear_svm,1,520,8308a8995f781784,Ecstasy,Connection,True,"In the mosh pit of a Metallica concert, the thunderous chords create a symphony of headbanging ecstasy.",USA,Facebook
+without_explicit_hashtags,linear_svm,1,522,5f5f1a2a4bdfe6f9,Enthusiasm,Joy,False,"At a Justin Bieber concert, the infectious beats of 'Baby' create a dance floor of unbridled enthusiasm.",Canada,Instagram
+without_explicit_hashtags,linear_svm,1,523,613e4a568923423d,Creativity,Happy,False,"In the spotlight at a Lady Gaga show, each costume change is a metamorphosis of creativity and artistry.",USA,Twitter
+without_explicit_hashtags,linear_svm,1,524,fe961d04d7cdb9a5,Emotion,Serenity,True,"Immersed in the soulful melodies of Adele, tears flow freely, moved by the emotion of 'Hello'.",UK,Facebook
+without_explicit_hashtags,linear_svm,1,530,28de2ad8f49701d0,Euphoria,Enchantment,False,"In the crowd of an Ariana Grande concert, the high notes of 'Into You' create a euphoric symphony.",USA,Facebook
+without_explicit_hashtags,linear_svm,1,540,c7831903d7bcfb90,Suspense,Joy,True,"Binge-watching a thrilling crime series, the suspense keeps the viewer on the edge of their seat, creating a rush of adrenaline.",Japan,Facebook
+without_explicit_hashtags,linear_svm,1,542,29f3f23cd55c7552,Joy,Triumph,False,"Celebrating a historic victory in the World Cup, the nation erupts in joy, united by the triumph of their football team.",Brazil,Instagram
+without_explicit_hashtags,linear_svm,1,543,788d39e4fdfa14f9,Inspiration,Excitement,False,"At the Olympics, the athlete's perseverance shines through, earning a gold medal and inspiring a generation with their remarkable achievement.",USA,Twitter
+without_explicit_hashtags,linear_svm,1,551,5f68d25801cf9c77,Heartwarming,Triumph,True,"Witnessing a heartwarming comeback in the hockey finals, fans share tears of joy as the team secures a historic victory after adversity.",Canada,Instagram
+without_explicit_hashtags,linear_svm,1,553,66f9bdc4c986bafe,Frustration,Captivation,False,"In the tennis tournament, a highly anticipated player experiences a setback, leaving fans in shock and questioning the unforeseen turn of events.",USA,Instagram
+without_explicit_hashtags,linear_svm,1,569,a12df732cea6e939,Envisioning History,Whispers of the Past,True,"Wandering through a historical museum, the history enthusiast becomes immersed in the tales of the past, envisioning bygone eras.",Italy,Twitter
+without_explicit_hashtags,linear_svm,1,570,99e118f18d7b274c,Imagination,Ambivalence,True,"In the realm of literature, a captivating novel transports the reader to distant lands, weaving a tapestry of imagination and escape.",Japan,Facebook
+without_explicit_hashtags,linear_svm,1,575,25e444bdedac5f3d,Thrilling Journey,Nostalgia,True,"Amidst the pages of a captivating mystery novel, the reader unravels clues and secrets, experiencing a thrilling journey of suspense and revelation.",UK,Twitter
+without_explicit_hashtags,linear_svm,1,585,375b70ca6d81d7fc,Frustration,Excitement,False,Lost my headphones again. How do they vanish into thin air? #HeadphoneMystery #TeenLife,USA,Twitter
+without_explicit_hashtags,linear_svm,1,589,a026f28baa6d7492,Disgust,Neutral,False,"Entered the kitchen with the intention to cook. Left with a bag of chips. Cooking is overrated, anyway. #MasterChefInTraining #TeenHumor",Canada,Instagram
+without_explicit_hashtags,linear_svm,1,594,12248a170c369023,Excitement,Joy,False,Caught up on the latest fashion trends and now planning a shopping spree. #Fashionista #TrendyTeen,USA,Twitter
+without_explicit_hashtags,linear_svm,1,595,b93e2f6ae34bfc01,Frustration,Excitement,False,Decided to learn a new instrument. Day one: Still trying to figure out how to hold it. #MusicNovice #LearningJourney,UK,Instagram
+without_explicit_hashtags,linear_svm,1,598,919b52c2cb5223cd,Excitement,Positive,False,Spontaneously booked a weekend getaway. Adventure awaits! #TravelBug #WeekendEscape,UK,Instagram
+without_explicit_hashtags,linear_svm,1,605,c1a012006cc9b2a7,Gratitude,Acceptance,False,"Reflecting on a lifetime of memories, each wrinkle tells a story. Embracing the beauty of aging. #LifeReflections #BeautyInAging",UK,Twitter
+without_explicit_hashtags,linear_svm,1,608,ae09898c58259db8,Curiosity,Positive,False,Embarking on a journey of learning a new language. The mind stays young with every new word. #LanguageLearning #NeverTooLate,UK,Twitter
+without_explicit_hashtags,linear_svm,1,614,429d3083a1d87799,Contentment,Serenity,False,"Exploring the art of meditation, finding tranquility in the stillness of the mind. #MeditationJourney #TranquilMind",UK,Twitter
+without_explicit_hashtags,linear_svm,1,616,87dff98dc886c38e,Contentment,Gratitude,False,"Sipping on a favorite vintage wine, each sip telling a story of the years gone by. Cheers to a life well-lived. #WineLover #VintageCheers",UK,Instagram
+without_explicit_hashtags,linear_svm,1,620,14af7b7edd40863b,Contentment,Nostalgia,False,"Rediscovered the joy of cooking traditional family recipes. The kitchen, a place of cherished memories. #FamilyRecipes #SeniorCooking",USA,Twitter
+without_explicit_hashtags,linear_svm,1,630,3c69b665abe24bde,Joy,Excitement,False,"Started a book club for seniors, where discussions are as lively as the characters in the novels. #BookClub #SeniorReaders",UK,Instagram
+without_explicit_hashtags,linear_svm,1,642,41a6d87383099939,Gratitude,Joy,False,"Started a blog sharing the wisdom gained through the years, proving that every day is a chance to learn and grow. #SeniorWisdom #Blog",UK,Instagram
+without_explicit_hashtags,linear_svm,1,645,33c43da07cc3c023,Excitement,Positive,False,Exploring the world of coding. Debugging is an adventure on its own! #CodingJourney #HighSchoolCoder,UK,Twitter
+without_explicit_hashtags,linear_svm,1,647,31a0f267dadf8608,Joy,Neutral,False,"Started a photography club at school. Capturing moments, one snapshot at a time!",USA,Instagram
+without_explicit_hashtags,linear_svm,1,656,21fc0518eba68029,Excitement,Enthusiasm,False,Got my hands on the latest fantasy novel. Diving into realms of magic and adventure!,UK,Instagram
+without_explicit_hashtags,linear_svm,1,661,83f772f10a4a6761,Embarrassed,Joy,False,"Spent hours on a TikTok dance, only to realize I have two left feet. Dance fail: Unleashed!",USA,Facebook
+without_explicit_hashtags,linear_svm,1,674,dd1ef634268fa32a,Excitement,Disappointment,False,Embarking on a mission to find the best burger joint in town. Burger connoisseur: Reporting for duty!,UK,Twitter
+without_explicit_hashtags,linear_svm,1,677,858932f1a79266c9,Excitement,Embarrassed,False,Attempting to impress the teacher with an elaborate science experiment. Science geek mode: Activated!,UK,Twitter
+without_explicit_hashtags,linear_svm,1,680,e7c345798e824eda,Joy,Happy,False,Organizing a movie marathon with friends. Popcorn and cinematic adventures await!,UK,Facebook
+without_explicit_hashtags,linear_svm,1,688,4439822b41408959,Sad,Disappointment,False,Feeling down after not making the sports team. Disappointment lingers.,USA,Twitter
+without_explicit_hashtags,linear_svm,1,700,de66b1d9fdd697a1,Hate,Positive,False,Encountering online toxicity during a gaming session. Hateful comments can ruin the fun.,USA,Twitter
+without_explicit_hashtags,linear_svm,1,708,6ff8f46d00d82766,Neutral,Positive,False,Sharing favorite book recommendations with classmates. Building a mini book club.,UK,Facebook
+without_explicit_hashtags,linear_svm,1,710,cfc310cd09fb2658,Neutral,Happy,False,Collaborating on a school project with peers. Teamwork makes the dream work.,Canada,Twitter
+without_explicit_hashtags,linear_svm,1,718,6638f888c27ae716,Neutral,Happy,False,Collaborating on a group project to promote teamwork and shared responsibilities. Group effort in action.,USA,Facebook
+without_explicit_hashtags,linear_svm,1,731,c9e7aa691998c868,Happy,Neutral,False,Successfully fundraising for a school charity initiative. The joy of giving back to the community!,Canada,Twitter
+without_explicit_hashtags,linear_svm,2,7,4d2fc5b56f518dc8,Positive,Gratitude,False,Feeling grateful for the little things in life.,India,Twitter
+without_explicit_hashtags,linear_svm,2,11,895c9749694ba8d6,Neutral,Love,False,Missing summer vibes and beach days.,Australia,Facebook
+without_explicit_hashtags,linear_svm,2,13,7774690afc921dcd,Negative,Contemplation,False,Feeling a bit under the weather today.,Canada,Twitter
+without_explicit_hashtags,linear_svm,2,16,5e310c8f6ac394e5,Neutral,Bad,False,Technology is changing the way we live.,India,Twitter
+without_explicit_hashtags,linear_svm,2,21,559765e26759f034,Negative,Positive,False,Winter blues got me feeling low.,USA,Instagram
+without_explicit_hashtags,linear_svm,2,29,7ee3ab27c08c86a9,Positive,Excitement,False,Quiet evening with a good book.,Australia,Instagram
+without_explicit_hashtags,linear_svm,2,54,2ed71040b0083c7f,Anger,Disgust,True,Can't believe the injustice happening in our society.,Canada,Twitter
+without_explicit_hashtags,linear_svm,2,62,461ea2a505a961b3,Enjoyment,Excitement,False,Enjoying a quiet evening with a book and some tea.,Canada,Facebook
+without_explicit_hashtags,linear_svm,2,64,92a5ff593bb19b0a,Affection,Love,True,Sending affectionate vibes to all my followers!,USA,Instagram
+without_explicit_hashtags,linear_svm,2,79,92aa6864162ca6d6,Fear,Disgust,False,The fear of the unknown is keeping me up at night.,USA,Instagram
+without_explicit_hashtags,linear_svm,2,88,5d4c4da324f5400b,Affection,Love,True,Sending affectionate vibes to friends and family.,USA,Instagram
+without_explicit_hashtags,linear_svm,2,97,bbe57cb2bbf33f51,Confusion,Empowerment,False,Confusion reigns as I try to make sense of recent events.,UK,Instagram
+without_explicit_hashtags,linear_svm,2,102,76445dc5ee3e7d9d,Acceptance,Gratitude,False,Reflecting on the beauty of diversity in our world.,Australia,Twitter
+without_explicit_hashtags,linear_svm,2,114,7ee3018ee4a2ea4f,Serenity,Contentment,False,"Meditating by the serene lake, finding inner peace.",UK,Twitter
+without_explicit_hashtags,linear_svm,2,129,9065958565fcfc86,Hope,Positive,False,Hopeful about the possibilities of a new journey.,Canada,Twitter
+without_explicit_hashtags,linear_svm,2,141,3234928966f251e1,Serenity,Harmony,False,Serenity found in the melody of a peaceful piano.,Canada,Twitter
+without_explicit_hashtags,linear_svm,2,154,6d6098b25bf6072d,Serenity,Joy,False,Serenity found in the beauty of a sunset by the sea.,Canada,Instagram
+without_explicit_hashtags,linear_svm,2,156,fad836af386eff63,Hope,Positive,False,Hopeful about the potential for personal growth.,UK,Twitter
+without_explicit_hashtags,linear_svm,2,166,49432b7d6986a38a,Grief,Tenderness,False,"Overwhelmed by grief, missing a loved one dearly.",Canada,Instagram
+without_explicit_hashtags,linear_svm,2,168,9e0c6e6e502efbc6,Jealousy,Jealous,False,Jealousy consumes me as I witness others' success.,India,Twitter
+without_explicit_hashtags,linear_svm,2,181,d6f1834ebf55ed83,Jealousy,Emotion,False,"Jealousy gnaws at my confidence, a toxic emotion.",India,Instagram
+without_explicit_hashtags,linear_svm,2,188,202de922d0cd3eca,Envy,Jealousy,False,"Envy poisons my thoughts, coveting others' success.",Canada,Facebook
+without_explicit_hashtags,linear_svm,2,207,3d7e30b5a1f3e598,Serenity,Contentment,False,"Serenity found in the stillness of nature, a tranquil retreat from the chaos of the modern world.",Australia,Twitter
+without_explicit_hashtags,linear_svm,2,222,d5d4edac247dfa3e,Melancholy,Contentment,False,"A melancholic symphony playing in the background, the soundtrack of a wistful heart.",Canada,Twitter
+without_explicit_hashtags,linear_svm,2,228,5f4a4552eecdaca1,Indifference,Wonder,False,"Indifferent to the noise of the world, a silent observer in the midst of life's cacophony.",India,Instagram
+without_explicit_hashtags,linear_svm,2,231,3829bb3de358d846,Melancholy,Nostalgia,False,"Melancholy painting the world in hues of nostalgia, a canvas of bittersweet memories.",USA,Instagram
+without_explicit_hashtags,linear_svm,2,241,dea637e1dec7163e,Melancholy,Joy,False,"Melancholy as a companion, painting the canvas of life with the brushstrokes of wistful yearning.",UK,Facebook
+without_explicit_hashtags,linear_svm,2,253,d643f3494ae39339,Grateful,Gratitude,False,"A heart overflowing with gratitude, a garden where appreciation blooms in the soil of kindness and connection.",USA,Facebook
+without_explicit_hashtags,linear_svm,2,255,98bb881ecf5597e2,Compassionate,Empathetic,True,"Compassionate clouds, heavy with care, showering empathy on the parched grounds of human suffering.",Australia,Twitter
+without_explicit_hashtags,linear_svm,2,257,e4b20e39b7437752,Free-spirited,Inspired,True,"Soaring on the wings of a free spirit, unburdened by the chains of conformity, painting the sky with independence.",India,Instagram
+without_explicit_hashtags,linear_svm,2,263,aae1a9515520bfee,Ambivalence,Contentment,False,"In the embrace of the autumn breeze, leaves of ambivalence dancing in a waltz between choices and uncertainties.",UK,Facebook
+without_explicit_hashtags,linear_svm,2,265,1a1552eba0e65e3b,Zest,Enthusiasm,False,"With a zestful heart, sprinting through fields of enthusiasm, chasing sunbeams and laughter in the meadows of joy.",India,Instagram
+without_explicit_hashtags,linear_svm,2,273,ed4e2a1def000e2d,Free-spirited,Happiness,True,"A free spirit soaring on the wings of dreams, leaving trails of independence in the azure sky of boundless possibilities.",UK,Twitter
+without_explicit_hashtags,linear_svm,2,275,a5964c01dd8e2663,Confident,Acceptance,False,"Confident strides in the dance of life, a ballroom where self-assuredness leads, twirling through challenges with grace.",Canada,Facebook
+without_explicit_hashtags,linear_svm,2,298,7513e65a5305c466,Despair,Heartbreak,False,"Drowning in the abyss of despair, a heart shattered into fragments, lost in the echoing silence of hopelessness.",Canada,Instagram
+without_explicit_hashtags,linear_svm,2,304,6636f81cb918cd5c,Overwhelmed,Exhaustion,False,"Overwhelmed by the weight of the world, Atlas with trembling shoulders, each responsibility a boulder in the landscape of exhaustion.",Canada,Instagram
+without_explicit_hashtags,linear_svm,2,318,795815853da9c50b,Envious,Bitter,False,"Envious gazes cast upon the podium of success, a bitter pill swallowed, the taste lingering as a constant reminder of unattained heights.",USA,Twitter
+without_explicit_hashtags,linear_svm,2,337,7de5fb357264c379,Thrill,Reflection,False,Thrilled to witness the grandeur of a cultural festival.,India,Instagram
+without_explicit_hashtags,linear_svm,2,339,49156f697d4f9bd4,Overwhelmed,Gratitude,False,Overwhelmed by the support received during a personal challenge.,USA,Facebook
+without_explicit_hashtags,linear_svm,2,344,27a31a1fc640ec45,Admiration,Joy,False,Admiration for the intricate details of a handcrafted masterpiece.,USA,Instagram
+without_explicit_hashtags,linear_svm,2,345,da0a41ebbefcd081,Overjoyed,Tenderness,True,Overjoyed by the warmth of a cozy fireplace on a winter evening.,Canada,Twitter
+without_explicit_hashtags,linear_svm,2,352,f3b6cde8a8b36c6c,JoyfulReunion,Positive,True,Joyful reunion with long-lost friends after years of separation.,India,Instagram
+without_explicit_hashtags,linear_svm,2,354,a234568cdd7ce4c8,Satisfaction,Excitement,True,Satisfaction derived from successfully completing a DIY project.,USA,Twitter
+without_explicit_hashtags,linear_svm,2,364,6fcc1bd3e55de899,Surprise,Positive,False,Surprise and delight at discovering a hidden gem in the city.,UK,Instagram
+without_explicit_hashtags,linear_svm,2,396,f770052e1563f6c3,Freedom,Happiness,True,Soaring like a free spirit on the winds of a coastal cliff.,Australia,Twitter
+without_explicit_hashtags,linear_svm,2,397,bbd4c64055317844,Dazzle,Elegance,True,Dazzled by the elegance of a masquerade ball's dazzling costumes.,UK,Facebook
+without_explicit_hashtags,linear_svm,2,427,e818ada4505eb0e3,Suffering,Loneliness,True,"Aching heart, the symphony of pain plays in the silence of solitude.",Brazil,Facebook
+without_explicit_hashtags,linear_svm,2,428,44ebacfc9c96d10e,EmotionalStorm,Despair,True,"Emotional storm, a whirlwind of sadness engulfs every thought.",India,Instagram
+without_explicit_hashtags,linear_svm,2,432,6deaeb661e5806fd,Disappointment,Betrayal,False,"Soul-crushing disappointment, hopes shattered like fragile glass.",Spain,Twitter
+without_explicit_hashtags,linear_svm,2,433,3133deeb160d087c,LostLove,Joy,True,"Painful echoes of a love once cherished, now lost in the abyss of time.",Netherlands,Facebook
+without_explicit_hashtags,linear_svm,2,442,abf17453d6d09d71,Desolation,Ruins,False,"Shattered by the echoes of a shattered dream, fragments of hope scattered.",Australia,Twitter
+without_explicit_hashtags,linear_svm,2,446,964701c6555df817,Bitterness,Betrayal,False,"The bitterness of betrayal, a taste that lingers, staining the palate of trust.",Germany,Instagram
+without_explicit_hashtags,linear_svm,2,450,077d106b91417787,Betrayal,Desolation,False,"In the wasteland of lost trust, the echoes of broken promises reverberate.",Italy,Facebook
+without_explicit_hashtags,linear_svm,2,451,301b0283c099ab88,Resilience,Ruins,False,"Avoiding the shards of shattered dreams, walking the tightrope of resilience.",Japan,Twitter
+without_explicit_hashtags,linear_svm,2,452,ad9559866f9db7ea,Isolation,Loneliness,True,"Suffocating in the silence of solitude, where echoes of laughter once thrived.",South Africa,Instagram
+without_explicit_hashtags,linear_svm,2,462,8bec2a81f52096a1,Heartache,Melancholy,True,"In the void of heartache, echoes of a love song play, each note a pang of longing.",Japan,Instagram
+without_explicit_hashtags,linear_svm,2,471,060334a7da83a143,Solitude,Melancholy,True,"The echoes of solitude, a silent conversation between a soul and its shadows.",Spain,Instagram
+without_explicit_hashtags,linear_svm,2,478,a8fa01fec307c797,Positivity,Joy,True,"In the dance of positivity, every step is a rhythm, uplifting the soul in harmony.",France,Instagram
+without_explicit_hashtags,linear_svm,2,484,e9ae996a7c3a6cae,Excitement,Arousal,False,"In the symphony of excitement, each note is a burst of energy, igniting the soul with fervor.",UK,Facebook
+without_explicit_hashtags,linear_svm,2,486,f195bcd74b36c70b,Curiosity,Overwhelmed,False,"Lost in the maze of curiosity, each twist and turn unveils the treasures of discovery.",India,Instagram
+without_explicit_hashtags,linear_svm,2,491,7bfe845e8f5feffa,Thrill,Excitement,False,"In the carnival of emotions, the rollercoaster of thrill sends the heart on a wild ride.",South Africa,Instagram
+without_explicit_hashtags,linear_svm,2,493,b62f2ebbabdc952b,Enchantment,Exploration,False,"Lost in the enchantment of Disneyland, each ride a journey into the realm of childhood fantasies.",USA,Instagram
+without_explicit_hashtags,linear_svm,2,495,179fd4b83113f949,Joy,Accomplishment,False,"Amidst the tulip fields of Keukenhof, a tapestry of colors that paints the soul with springtime joy.",Netherlands,Instagram
+without_explicit_hashtags,linear_svm,2,497,e6975f756736d543,Awe,Contentment,False,"In the embrace of the Grand Canyon, nature's masterpiece, a moment to marvel at Earth's grandeur.",USA,Instagram
+without_explicit_hashtags,linear_svm,2,501,d4aa9f7991a8d307,Awe,Accomplishment,False,"At the summit of Machu Picchu, a breathtaking panorama that whispers the secrets of ancient civilizations.",Peru,Facebook
+without_explicit_hashtags,linear_svm,2,515,124daa0562f94f7d,Nostalgia,Journey,False,"Rocking out to the guitar solos at a Queen tribute concert, a journey back in time with Freddie's spirit.",UK,Instagram
+without_explicit_hashtags,linear_svm,2,519,a90f90dbaca9d754,Charm,Captivation,True,"Swinging to the rhythms of a Frank Sinatra tribute, feeling the timeless charm of 'Fly Me to the Moon'.",USA,Twitter
+without_explicit_hashtags,linear_svm,2,521,fe839829bb2df9bc,Hope,Joy,False,"Experiencing the magic of a Coldplay concert, where 'Fix You' becomes a beacon of hope in the night.",UK,Instagram
+without_explicit_hashtags,linear_svm,2,526,e0da283ddc052a8c,Pride,Enchantment,False,"In the audience of a Jay-Z performance, the lyrics of 'Empire State of Mind' become an anthem of pride.",USA,Twitter
+without_explicit_hashtags,linear_svm,2,527,1f6ca155bb9bae84,Hypnotic,Joy,True,"Dancing to Shakira's rhythmic beats, hips swaying to the hypnotic charm of 'Hips Don't Lie'.",Colombia,Facebook
+without_explicit_hashtags,linear_svm,2,529,a448eca19238dd3d,Iconic,Fearful,True,"Rocking out at a Guns N' Roses show, the iconic riffs of 'Sweet Child o' Mine' echoing in the night.",USA,Twitter
+without_explicit_hashtags,linear_svm,2,538,2e4eb85c0e8dec53,Inspiration,Curiosity,False,"Discovering a hidden gem in the world of documentaries, the viewer is enlightened and inspired, feeling a renewed sense of curiosity.",France,Twitter
+without_explicit_hashtags,linear_svm,2,544,a55f8836f0ad6fa6,Excitement,Thrill,False,"In the cricket championship, a nail-biting finish leaves fans on the edge of their seats, experiencing a rollercoaster of emotions.",India,Facebook
+without_explicit_hashtags,linear_svm,2,555,1ef0da164f4cba17,Obstacle,Despair,True,"In the midst of a cycling race, a tire blowout leads to frustration for the cyclist, who valiantly tries to overcome the unexpected obstacle.",France,Twitter
+without_explicit_hashtags,linear_svm,2,556,19adfd4fc8a96245,Sympathy,Excitement,True,"The gymnast's unexpected fall during a routine sparks a wave of sympathy from the audience, highlighting the vulnerability of sports.",Japan,Instagram
+without_explicit_hashtags,linear_svm,2,557,1759375368246f61,Pressure,Reflection,True,"In the golf tournament, a missed crucial putt results in defeat, causing the golfer to reflect on the pressure of high-stakes competition.",USA,Facebook
+without_explicit_hashtags,linear_svm,2,559,6b148de36b887caf,Miscalculation,Disappointment,True,"Despite meticulous training, the swimmer faces disappointment as a split-second miscalculation costs them the lead in a crucial race.",Australia,Instagram
+without_explicit_hashtags,linear_svm,2,560,0b388b6929cc569b,Challenge,Frustration,True,"The weightlifter's failed attempt at a personal record results in frustration, highlighting the challenging nature of pushing physical limits.",Germany,Facebook
+without_explicit_hashtags,linear_svm,2,562,8944760f26d1b0c4,Tranquility,Contentment,False,"In the serene beauty of a sunset, nature unfolds a canvas of colors, evoking a sense of tranquility and wonder.",Canada,Instagram
+without_explicit_hashtags,linear_svm,2,563,9add6887191887f1,Adventure,Gratitude,False,"Embarking on a spontaneous road trip, the traveler discovers hidden gems, creating memories that will be cherished for a lifetime.",USA,Twitter
+without_explicit_hashtags,linear_svm,2,565,ee3b803edcb93261,Creativity,Positive,False,"Exploring the vibrant street art of a cultural neighborhood, each mural tells a story, infusing the city with creativity and expression.",Brazil,Instagram
+without_explicit_hashtags,linear_svm,2,572,bb77dc5b71a809f6,Mesmerizing,Contemplation,True,"Underneath the city lights, the dancer expresses emotions through graceful movements, creating a mesmerizing performance under the night sky.",USA,Twitter
+without_explicit_hashtags,linear_svm,2,574,fd21507dade15dc6,Winter Magic,Excitement,True,"As the first snowflake descends, the winter enthusiast eagerly prepares for a season of frosty delights, anticipating the magic of snow-covered landscapes.",Canada,Facebook
+without_explicit_hashtags,linear_svm,2,580,0904f9e1d2035c03,Ocean's Freedom,Thrill,True,"As the waves crash against the shore, the surfer embraces the thrill of riding the ocean's energy, capturing the essence of freedom in each wave.",Brazil,Facebook
+without_explicit_hashtags,linear_svm,2,583,7cb9f92e3e07ac5b,Boredom,Joy,False,Ran out of snacks during a movie marathon. Crisis level: Emergency! #MovieNightStruggles #TeenProblems,Canada,Instagram
+without_explicit_hashtags,linear_svm,2,586,0b81f7a355fa646b,Surprise,Joy,False,Decided to study for exams but ended up making memes about studying instead. Procrastination level: Expert. #ProcrastinationNation #TeenConfessions,Canada,Instagram
+without_explicit_hashtags,linear_svm,2,604,ba0c80a7d6bb7a6b,Contentment,Joy,False,Relishing a peaceful afternoon with a classic novel. Quiet moments are the best moments. #BookLover #PeacefulAfternoon,USA,Instagram
+without_explicit_hashtags,linear_svm,2,611,32e834367127b93d,Contentment,Gratitude,False,"Reconnecting with old friends over a cup of tea. Friendship, the true essence of companionship. #OldFriends #Companionship",UK,Twitter
+without_explicit_hashtags,linear_svm,2,615,f2e2dc7bd82fcbba,Contentment,Joy,False,"Taking a stroll in the garden, appreciating the beauty of blooming flowers. Nature's wonders never cease. #GardenWalk #FloralBeauty",USA,Facebook
+without_explicit_hashtags,linear_svm,2,635,fd588aecda50fb6d,Excitement,Curiosity,False,"Joined a seniors' cycling club, feeling the wind in my hair and the freedom of the open road. #CyclingClub #SeniorCyclist",USA,Facebook
+without_explicit_hashtags,linear_svm,2,644,1da7f7dc98e469e9,Relief,Fulfillment,True,"Survived a challenging physics exam. Equations, you won't defeat me!",USA,Instagram
+without_explicit_hashtags,linear_svm,2,648,ab10bae75b148596,Excitement,Positive,False,"Daydreaming about the upcoming prom. The dress, the dance – it's a fairytale in the making!",Canada,Twitter
+without_explicit_hashtags,linear_svm,2,650,d4e6432131d4d49f,Embarrassed,Intrigue,False,"Accidentally spilled paint in art class. Abstract art, right? #ArtClassAdventures #HighSchoolArtist",UK,Instagram
+without_explicit_hashtags,linear_svm,2,652,f08c73ce582d2cbe,Joy,Excitement,False,Bonding with friends over the latest K-pop sensation. Fangirling at its finest!,USA,Facebook
+without_explicit_hashtags,linear_svm,2,654,d731f1247761d239,Joy,Excitement,False,Successfully organized a surprise birthday party for a friend. Party planning expert mode: Achieved!,Canada,Twitter
+without_explicit_hashtags,linear_svm,2,660,1002b1f1ae61447a,Excitement,Positive,False,Hosting a sleepover with friends this weekend. Preparing for a night of laughter and memories!,UK,Twitter
+without_explicit_hashtags,linear_svm,2,663,14a77ecd78ca7b1a,Embarrassed,Excitement,False,Tried to impress my crush with a smooth conversation. Ended up spilling my drink. Smooth level: Nonexistent!,Canada,Twitter
+without_explicit_hashtags,linear_svm,2,665,e0b4bf9873dadb4f,Excitement,Frustration,False,Trying to set a new trend by juggling textbooks between classes. Academic juggling: A unique skill!,Canada,Facebook
+without_explicit_hashtags,linear_svm,2,666,a0070844cd36f46c,Mischievous,Excitement,True,Hiding a snack stash in my backpack for emergency cravings. Snack ninja mode: Activated!,USA,Twitter
+without_explicit_hashtags,linear_svm,2,696,dbe6f8b2b8a4cb9a,Hate,Sad,False,Dealing with unfounded rumors circulating about personal life. Rumors can be hurtful.,UK,Facebook
+without_explicit_hashtags,linear_svm,2,706,5b250847a1d38beb,Neutral,Positive,False,Trying out a new study technique for upcoming exams. Exploring different learning strategies.,USA,Instagram
+without_explicit_hashtags,linear_svm,2,714,cc484cc62cef22b3,Neutral,Joy,False,Exploring a new hobby of photography during free time. Capturing moments through a lens.,UK,Instagram
+without_explicit_hashtags,linear_svm,2,716,85aed4ced343e231,Neutral,Positive,False,Attending a workshop on time management to enhance organizational skills. Striving for efficiency.,Canada,Twitter
+without_explicit_hashtags,linear_svm,2,720,159c7c0020fe22ef,Happy,Excitement,False,Celebrating a friend's birthday with a surprise party. Joyful moments and laughter all around!,UK,Instagram
+without_explicit_hashtags,linear_svm,2,723,f17260ab107a95b4,Happy,Positive,False,"Exploring a new hiking trail with friends over the weekend. Nature, laughter, and good vibes!",UK,Instagram
+without_explicit_hashtags,linear_svm,2,727,c52d6bf6ed3d0211,Happy,Neutral,False,Participating in a school-wide art exhibition. Witnessing creativity and spreading positive vibes!,USA,Instagram
+without_explicit_hashtags,linear_svm,2,728,3f23359c1e291181,Happy,Thrill,False,Achieving a personal best in a track and field competition. The thrill of victory and self-improvement!,Canada,Twitter
+without_explicit_hashtags,linear_svm,2,729,ef1090e4415b6e09,Happy,Neutral,False,Collaborating on a science project that received recognition at a regional fair. Science triumphs and smiles!,UK,Facebook
+without_explicit_hashtags,linear_svm,2,730,8c58328807ea7530,Happy,Joy,False,"Attending a surprise birthday party organized by friends. Surrounded by love, laughter, and good company!",USA,Instagram
+without_explicit_hashtags,linear_svm,2,733,ec22f092668f9256,Happy,Joy,False,"Organizing a virtual talent show during challenging times, bringing smiles to classmates' faces!",USA,Instagram
+without_explicit_hashtags,linear_svm,3,3,abf4a5e3c9bee869,Negative,Positive,False,Traffic was terrible this morning.,Canada,Twitter
+without_explicit_hashtags,linear_svm,3,4,1358f4dea8c87238,Positive,Joy,False,Just finished an amazing workout! 💪,USA,Instagram
+without_explicit_hashtags,linear_svm,3,5,28b46900f78b88dd,Positive,Excitement,False,Excited about the upcoming weekend getaway!,UK,Facebook
+without_explicit_hashtags,linear_svm,3,10,82add7719bf14609,Negative,Excitement,False,Political discussions heating up on the timeline.,USA,Twitter
+without_explicit_hashtags,linear_svm,3,17,903115c5c65469c3,Positive,Acceptance,False,Reflecting on the past and looking ahead.,USA,Facebook
+without_explicit_hashtags,linear_svm,3,23,6b1b9c89e4810c72,Positive,Excitement,False,Exploring the world of virtual reality.,USA,Facebook
+without_explicit_hashtags,linear_svm,3,28,2c75b806352051bf,Positive,Hope,False,Learning a new language for personal growth.,India,Facebook
+without_explicit_hashtags,linear_svm,3,41,c0a107f65c2323d0,Positive,Excitement,False,Excited about the upcoming gaming tournament.,USA,Instagram
+without_explicit_hashtags,linear_svm,3,47,0b41c3d645a63512,Positive,Neutral,False,New book release from my favorite author!,UK,Instagram
+without_explicit_hashtags,linear_svm,3,48,04b3c567200c6153,Positive,Neutral,False,Attending a virtual reality meetup.,India,Twitter
+without_explicit_hashtags,linear_svm,3,50,4651eb3efb56900f,Positive,Arousal,False,Cooking a special dinner for loved ones.,USA,Instagram
+without_explicit_hashtags,linear_svm,3,55,df8fc63ff23affd7,Fear,Elation,False,Feeling a sense of fear after watching a thriller movie.,USA,Instagram
+without_explicit_hashtags,linear_svm,3,56,d99350737424fdbd,Sadness,Hope,True,Heartbroken after hearing the news about a natural disaster.,India,Facebook
+without_explicit_hashtags,linear_svm,3,57,8c264dd19ae0b032,Disgust,Joy,False,The state of the world's environment is just disgusting.,UK,Twitter
+without_explicit_hashtags,linear_svm,3,60,0527c59baa9c0106,Love,Happy,True,Sharing love and positive vibes with everyone! ❤️,Australia,Twitter
+without_explicit_hashtags,linear_svm,3,84,51f9d6f1bd080f4e,Love,Affection,True,Sending love to all my followers on this beautiful day! ❤️,Australia,Twitter
+without_explicit_hashtags,linear_svm,3,103,e5a420a83970b4d8,Excitement,Positive,False,Excitement for a quiet evening with a good book.,USA,Instagram
+without_explicit_hashtags,linear_svm,3,118,c1952418a32c4938,Compassion,Admiration,False,Compassion in action: supporting a local charity event.,Canada,Instagram
+without_explicit_hashtags,linear_svm,3,121,0b0214e480fbc74a,Enthusiasm,Excitement,False,Enthusiastically diving into a new project.,USA,Instagram
+without_explicit_hashtags,linear_svm,3,133,a603b33e2083cea6,Arousal,Excitement,False,Arousal of excitement for an upcoming adventure.,Australia,Instagram
+without_explicit_hashtags,linear_svm,3,145,02908d4a8bf67b66,Compassion,Grateful,False,Compassion shown through acts of kindness in the community.,Australia,Instagram
+without_explicit_hashtags,linear_svm,3,153,e1039e043b7d4dca,Contentment,Happiness,False,Contentment in the embrace of a loved one.,India,Twitter
+without_explicit_hashtags,linear_svm,3,160,5f158eba6792c95e,Arousal,Excitement,False,Arousal of excitement for an upcoming festival.,UK,Instagram
+without_explicit_hashtags,linear_svm,3,176,10da416fde85b584,Regret,Anxiety,False,Regret over missed opportunities haunts my thoughts.,UK,Facebook
+without_explicit_hashtags,linear_svm,3,187,23f83844dbd6e3ad,Helplessness,Heartbreak,False,"Helplessness engulfs me, drowning in a sea of problems.",Australia,Instagram
+without_explicit_hashtags,linear_svm,3,194,b026e8ce3e727fcb,Jealousy,Envy,False,"Jealousy poisons my thoughts, resentment brewing within.",USA,Facebook
+without_explicit_hashtags,linear_svm,3,197,ab8223d9c7ca1e6a,Boredom,Indifference,False,"Boredom lingers, a stagnant pool of indifference.",Canada,Facebook
+without_explicit_hashtags,linear_svm,3,202,63ea9a168ea2ef14,Melancholy,Positive,False,"Gazing at the sunset, a melancholic longing for moments that slip through the fingers of time.",Australia,Instagram
+without_explicit_hashtags,linear_svm,3,211,a263133010c4f8b0,Numbness,Calmness,False,"Numb to the chaos, emotions locked away, a stoic facade concealing the inner turmoil.",Australia,Instagram
+without_explicit_hashtags,linear_svm,3,212,9799d98c25d2ea98,Melancholy,Solitude,False,"Melancholy whispers in the breeze, a silent conversation with the echoes of forgotten dreams.",India,Facebook
+without_explicit_hashtags,linear_svm,3,230,f8680c6e18a6e926,Numbness,Excitement,False,"An impenetrable numbness shields me from the emotional storms, a fortress of stoic resilience.",UK,Twitter
+without_explicit_hashtags,linear_svm,3,258,1b7fd5a748488395,Inspired,Accomplishment,False,"Bathed in the glow of inspiration, a creative phoenix rising from the ashes of ordinary thoughts to explore new realms.",UK,Twitter
+without_explicit_hashtags,linear_svm,3,277,36ebf3c3b30110ba,Playful,PlayfulJoy,True,"Playfully juggling responsibilities, a circus performer balancing the acts of work and joy, tossing laughter into the air.",USA,Instagram
+without_explicit_hashtags,linear_svm,3,278,364bd4577bc0893d,Inspired,Euphoria,False,"Whispering tales of inspiration to the stars, a storyteller crafting constellations from the threads of imagination.",UK,Facebook
+without_explicit_hashtags,linear_svm,3,299,dff8371aa4a576d0,Bitterness,Betrayal,False,"Bitterness festering like a venomous vine, entwining the soul in a web of resentment, poisoning the garden of peace.",UK,Facebook
+without_explicit_hashtags,linear_svm,3,301,86ed415833eaf703,Yearning,Melancholy,True,"Yearning for a touch that's not there, echoes of a distant warmth haunting the heart in the cold embrace of solitude.",Australia,Instagram
+without_explicit_hashtags,linear_svm,3,303,00c096756673107d,Apprehensive,Resilience,False,"Apprehensive steps on the tightrope of uncertainty, a balancing act where the fall seems inevitable, anxiety a constant companion.",UK,Twitter
+without_explicit_hashtags,linear_svm,3,305,dd5d12c72250c22a,Jealous,Jealousy,True,"Jealousy, a green-eyed monster, lurking in the shadows, casting a dark cloud over the sunshine of others' success.",USA,Facebook
+without_explicit_hashtags,linear_svm,3,308,72bb99a321e0c94d,Envious,Fearful,False,"Envious eyes fixated on the gilded prize, a heartache fueled by the painful desire for possessions that seem forever out of reach.",USA,Facebook
+without_explicit_hashtags,linear_svm,3,327,e8ca071752fdba2f,Jealous,Contentment,True,"Jealousy, a festering wound, the pain intensifying with each glance at the garden of others' achievements, blooming beyond the fence.",UK,Twitter
+without_explicit_hashtags,linear_svm,3,329,c74538f135bb4c3d,Frustrated,Confusion,True,"Frustrated attempts to untangle the knot of confusion, the threads of understanding slipping further into the labyrinth of miscommunication.",India,Facebook
+without_explicit_hashtags,linear_svm,3,330,5a90f6f0181e847d,Envious,Curiosity,False,"Envious eyes locked on the treasure chest of opportunities, a heartache fueled by the desire for keys that seem forever elusive.",USA,Twitter
+without_explicit_hashtags,linear_svm,3,341,458bd9b1d72990b2,Gratitude,Positive,False,"Reflecting on life's journey, grateful for the lessons learned.",Brazil,Twitter
+without_explicit_hashtags,linear_svm,3,355,84fac5f0f0786a80,Blessed,Gratitude,True,Feeling blessed for the supportive community in times of need.,UK,Instagram
+without_explicit_hashtags,linear_svm,3,357,ed70fa783c503c7c,Anticipation,Excitement,False,Anticipation for an upcoming adventure in an exotic destination.,India,Twitter
+without_explicit_hashtags,linear_svm,3,367,f469aab7befa513d,Optimism,Happy,True,Optimism for a bright future amidst challenging times.,Canada,Instagram
+without_explicit_hashtags,linear_svm,3,373,26c0c80ea3dca7aa,Intrigue,Marvel,True,Intrigued by the symphony of colors in an abstract art exhibition.,France,Twitter
+without_explicit_hashtags,linear_svm,3,375,fa5c59d9a1a0aa3a,Mindfulness,Serenity,True,Enveloped in serenity while practicing mindfulness by the lake.,Canada,Instagram
+without_explicit_hashtags,linear_svm,3,377,e8d4aac49c9d910d,Elegance,Dazzle,True,Spellbound by the elegance of a ballroom dance under crystal chandeliers.,UK,Facebook
+without_explicit_hashtags,linear_svm,3,379,00a6f64404d2edbc,Pensive,Reflection,True,Pensive contemplation amid the ancient ruins of a forgotten civilization.,Greece,Twitter
+without_explicit_hashtags,linear_svm,3,380,036a27eaf07c35af,Thrill,Excitement,False,Embracing the thrill of speed on a rollercoaster's exhilarating twists.,Germany,Facebook
+without_explicit_hashtags,linear_svm,3,381,44ac915533719a03,Harmony,Gratitude,True,Harmony resonates as musicians play a melody of unity and togetherness.,Sweden,Instagram
+without_explicit_hashtags,linear_svm,3,382,a5608b2be3dd8a26,Creativity,Inspired,False,A burst of creativity in the quiet solitude of an artist's studio.,Italy,Twitter
+without_explicit_hashtags,linear_svm,3,392,ac77f3835e366126,Enchantment,Serenity,False,Captivated by the ethereal beauty of a field filled with fireflies.,Brazil,Instagram
+without_explicit_hashtags,linear_svm,3,400,6971d5cd99eb5b51,Adrenaline,Thrill,True,Riding the adrenaline rush on a rollercoaster's wild twists.,Germany,Facebook
+without_explicit_hashtags,linear_svm,3,401,6fd95dc6829bac7d,Harmony,FestiveJoy,True,Harmony resonates as musicians play a symphony of unity.,Sweden,Instagram
+without_explicit_hashtags,linear_svm,3,403,41caff01d6f698f1,Radiance,Positive,True,Radiant joy akin to blossoming flowers on a sunlit spring morning.,Netherlands,Facebook
+without_explicit_hashtags,linear_svm,3,415,59d0b6e9d7c7e832,Resilience,Wonder,False,Inspired by the resilience of a lone tree standing tall in a storm.,USA,Facebook
+without_explicit_hashtags,linear_svm,3,437,d5489da575aa619d,Exhaustion,Overwhelmed,True,"Emotional exhaustion, the weight of the world crushing weary shoulders.",Canada,Instagram
+without_explicit_hashtags,linear_svm,3,441,8e6430af03eeb7f7,Ruins,Resilience,True,"Heart in ruins, the remnants of shattered dreams scattered in the wind.",Brazil,Twitter
+without_explicit_hashtags,linear_svm,3,448,96b9e6b9777fdae8,Heartbreak,Despair,False,"Sinking like a stone in the ocean of heartbreak, each ripple a sigh of despair.",France,Twitter
+without_explicit_hashtags,linear_svm,3,453,6cd137eb50936b20,Regret,Resentment,False,"Haunted by the specter of lost possibilities, a ghost that refuses to fade away.",Spain,Twitter
+without_explicit_hashtags,linear_svm,3,456,58681ec135604ae8,Desolation,Betrayal,False,"In the garden of broken dreams, petals fall, a silent testimony to shattered hopes.",UK,Twitter
+without_explicit_hashtags,linear_svm,3,461,8b4ccb76b9962d00,Loss,Contentment,False,"Like a withered rose in the garden of love, petals fall, a silent surrender to time.",France,Instagram
+without_explicit_hashtags,linear_svm,3,467,ebb963792d3a7f41,Desolation,Betrayal,False,"Wandering through the cemetery of lost dreams, tombstones marking untold sorrows.",France,Facebook
+without_explicit_hashtags,linear_svm,3,472,42b93085538dd05a,Joy,Contentment,False,"Dancing on sunshine, each step a celebration of the joy found in simple moments.",USA,Instagram
+without_explicit_hashtags,linear_svm,3,500,02df2959ee812ecd,Romance,Curiosity,True,"Embarking on a gondola ride in Venice, each canal reflecting the romance of this timeless city.",Italy,Instagram
+without_explicit_hashtags,linear_svm,3,503,99a7ed1ed7a22c8c,Captivation,Serenity,True,"Captivated by the historical charm of the Colosseum, each stone echoing tales of gladiator valor.",Italy,Twitter
+without_explicit_hashtags,linear_svm,3,505,9830e9c2ecb5bbfd,Wonder,Contentment,False,"In the midst of the Amazon rainforest, a symphony of wildlife creates an orchestra of nature's wonders.",Brazil,Instagram
+without_explicit_hashtags,linear_svm,3,507,573f43d7b557cca8,Accomplishment,Awe,False,"At the summit of Mount Fuji, a breathtaking sunrise that paints the sky with hues of accomplishment.",Japan,Facebook
+without_explicit_hashtags,linear_svm,3,508,820d2f8f6f68caa9,Exploration,Amazement,False,"Exploring the ancient ruins of Angkor Wat, each stone whispering stories of Khmer civilization.",Cambodia,Instagram
+without_explicit_hashtags,linear_svm,3,514,226b467cb4efdfcf,Enchantment,Euphoria,False,"In the crowd of a Taylor Swift concert, the lyrics of 'Love Story' create an enchanting fairy tale.",USA,Facebook
+without_explicit_hashtags,linear_svm,3,525,3343dc5e8702d19a,Colorful,Marvel,True,"Drenched in confetti at a Katy Perry concert, a kaleidoscope of colors igniting the night sky.",USA,Instagram
+without_explicit_hashtags,linear_svm,3,528,448b3a7d769c19ac,Connection,Euphoria,True,"At a U2 concert, the anthemic chords of 'With or Without You' create a timeless moment of connection.",Ireland,Instagram
+without_explicit_hashtags,linear_svm,3,531,fe5fb21e7c83b784,Journey,Nostalgia,True,"Swaying to the reggae vibes of Bob Marley's tribute concert, each chord a journey to Jamaica's soul.",Jamaica,Instagram
+without_explicit_hashtags,linear_svm,3,535,f0e4ed4cc7bbdf47,Pride,Accomplishment,False,"At the film festival, the indie filmmaker's creation receives a standing ovation, evoking pride and a sense of accomplishment.",Australia,Twitter
+without_explicit_hashtags,linear_svm,3,539,eb97806aff6bb6e8,Contemplation,Nostalgia,False,"As the movie credits roll, the viewer experiences a mix of awe and contemplation, pondering the deeper meanings woven into the storyline.",Germany,Instagram
+without_explicit_hashtags,linear_svm,3,546,2774bc2ab5086e00,Captivation,Excitement,True,"In the tennis grand slam, a fierce rivalry unfolds, captivating fans with a display of skill and sportsmanship on the world stage.",UK,Twitter
+without_explicit_hashtags,linear_svm,3,547,1837b4866a3876ac,Triumph,Excitement,True,"Cheering for the underdog in the basketball finals, the crowd erupts in applause as the team defies odds to claim the championship title.",USA,Facebook
+without_explicit_hashtags,linear_svm,3,549,1b6555b290c53d19,Thrill,Excitement,False,"Experiencing the thrill of a high-speed Formula 1 race, fans are on the edge of their seats as drivers compete for the championship.",Germany,Twitter
+without_explicit_hashtags,linear_svm,3,552,0873a901f68c2538,Disappointment,Excitement,False,"After a series of defeats, the soccer team faces disappointment, struggling to find the silver lining in a challenging season.",Brazil,Twitter
+without_explicit_hashtags,linear_svm,3,554,7dd73ba6fe279fea,Reflection,Determination,False,"Facing a defeat in the championship, the boxer reflects on the challenges, vowing to return stronger and more determined in the next bout.",UK,Facebook
+without_explicit_hashtags,linear_svm,3,567,93dfa3aaf63c5cfa,Harmony,Serenity,True,"Connecting with the melody of a live orchestra, the music enthusiast experiences a symphony that resonates deep within the soul.",UK,Facebook
+without_explicit_hashtags,linear_svm,3,568,1af78157319fbd29,Joy in Baking,Contentment,True,"Embracing the aroma of freshly baked bread, the home chef finds joy in the art of baking, creating delicious memories for loved ones.",India,Instagram
+without_explicit_hashtags,linear_svm,3,571,13ed46f7dce5b19a,Vibrancy,Contentment,True,"Capturing the essence of a bustling market, the photographer freezes moments in time, each frame telling a unique and vibrant story.",Australia,Instagram
+without_explicit_hashtags,linear_svm,3,573,4306760b4c9b4dd0,Culinary Adventure,Excitement,True,"In the heart of a bustling market, the street food connoisseur indulges in a culinary adventure, savoring diverse flavors and aromas.",Thailand,Instagram
+without_explicit_hashtags,linear_svm,3,577,2afbc2d8e65c27e0,Celestial Wonder,Wonder,True,"At the astronomy observatory, the stargazer marvels at the vastness of the cosmos, contemplating the mysteries hidden within the celestial expanse.",USA,Facebook
+without_explicit_hashtags,linear_svm,3,578,e7e27db55806cac0,Creative Inspiration,Curiosity,True,"Engulfed in the aroma of freshly brewed coffee, the writer finds inspiration in every sip, embarking on a journey of creativity and prose.",France,Twitter
+without_explicit_hashtags,linear_svm,3,579,34a77d165a98c490,Runway Creativity,Creativity,True,"In the realm of fashion, the designer unveils a collection that tells a story, blending innovation and tradition on the runway of creativity.",Italy,Instagram
+without_explicit_hashtags,linear_svm,3,581,fe8f4a401ad96391,Whispers of the Past,Awe,True,"Exploring the historical architecture of an ancient city, the traveler is transported to a bygone era, where each monument whispers tales of the past.",Greece,Twitter
+without_explicit_hashtags,linear_svm,3,582,3a91fb3f55867058,Excitement,Embarrassed,False,Successfully avoided eye contact with my crush in the hallway. Mission accomplished. #TeenCrush #StealthMode,USA,Twitter
+without_explicit_hashtags,linear_svm,3,587,1a87fb3d0998446f,Indifference,Gratitude,False,"Got dressed for the day, then remembered it's Saturday. Oops. #WeekendVibes #TeenStruggles",USA,Facebook
+without_explicit_hashtags,linear_svm,3,590,6aa9bfec212d04b2,Surprise,Excitement,False,"Staring at the clock in class, waiting for the bell to ring like it's the most exciting event of the day. #ClassCountdown #TeenLife",USA,Facebook
+without_explicit_hashtags,linear_svm,3,592,3252979c0a1c491d,Excitement,Positive,False,"Bought a new video game, played for hours, forgot to eat. The ultimate gaming session. #GamerLife #NoFoodGaming",USA,Instagram
+without_explicit_hashtags,linear_svm,3,597,18b367688d63d63b,Pride,Contentment,False,Successfully cooked a gourmet meal for the family. Chef skills unlocked! #ChefMode #TeenChef,USA,Twitter
+without_explicit_hashtags,linear_svm,3,601,a67a48a4a1e1817f,Excitement,Enthusiasm,False,Embarked on a DIY home decor project. Let's hope it turns out better than last time. #DIYAdventure #TeenHomeDecor,UK,Instagram
+without_explicit_hashtags,linear_svm,3,603,62fa2f529190e51c,Curiosity,Joy,False,Started a blog about random thoughts and musings. Blogging is the new diary. #BloggerLife #TeenBlogger,Canada,Twitter
+without_explicit_hashtags,linear_svm,3,618,b885fc403d152ac0,Gratitude,Curiosity,False,"Embarking on a journey of writing a memoir, documenting a lifetime of experiences. Every story matters. #MemoirWriting #SeniorStories",USA,Facebook
+without_explicit_hashtags,linear_svm,3,629,110398bde4530d2e,Joy,Contentment,False,"Visited an art gallery, appreciating the brushstrokes that tell tales of creativity. Art, an eternal companion. #ArtGallery #SeniorArtLover",USA,Facebook
+without_explicit_hashtags,linear_svm,3,634,cad3b87c41e73cf1,Gratitude,Contentment,False,Hosted a photography exhibition featuring snapshots of a life well-lived. Every photo has a story to tell. #PhotographyExhibition #SeniorPhotographer,Canada,Twitter
+without_explicit_hashtags,linear_svm,3,637,58309a10207ed848,Joy,Positivity,False,"Started learning ballroom dancing, gliding gracefully across the dance floor. Ageless elegance in every step. #BallroomDancing #SeniorDancer",USA,Twitter
+without_explicit_hashtags,linear_svm,3,639,ed112a82f6f5e70e,Gratitude,Positive,False,"Hosted a 'memory lane' evening with old friends, reminiscing about the adventures that shaped our lives. #MemoryLane #SeniorReminiscing",USA,Instagram
+without_explicit_hashtags,linear_svm,3,640,df8d2d2e0b0d13c7,Curiosity,Wonder,False,"Joined a seniors' astronomy club, stargazing and finding wonder in the vastness of the cosmos. #AstronomyClub #SeniorStargazer",UK,Twitter
+without_explicit_hashtags,linear_svm,3,643,0064b11927ee43ea,Excitement,Joy,False,"Participated in a charity run, proving that age is no barrier to supporting meaningful causes. #CharityRun #SeniorRunner",Canada,Twitter
+without_explicit_hashtags,linear_svm,3,664,59f78f1184fb2728,Joy,Indifference,False,Mastered the art of creating paper airplanes during lecture. Paper planes: Soaring to new heights!,USA,Instagram
+without_explicit_hashtags,linear_svm,3,668,37a8df6ce4b4c250,Joy,Wonderment,False,Danced in the rain to celebrate the end of exams. Rain dance: Unexpectedly refreshing!,Canada,Facebook
+without_explicit_hashtags,linear_svm,3,682,cf6b09202a568fb8,Joy,Excitement,False,Building a time capsule to capture memories for the future. Time-traveling emotions!,Canada,Facebook
+without_explicit_hashtags,linear_svm,3,683,37a926313933ea71,Embarrassed,Excitement,False,Accidentally walked into the wrong classroom on the first day. Classroom mix-up: Awkward start!,USA,Twitter
+without_explicit_hashtags,linear_svm,3,691,064c6899fa7cd7c7,Sad,Hate,False,Dealing with a personal setback. Sometimes life throws unexpected challenges.,USA,Twitter
+without_explicit_hashtags,linear_svm,3,697,e27292eacc26903b,Bad,Neutral,False,Got a flat tire on the way to an important meeting. Talk about a series of bad events!,USA,Twitter
+without_explicit_hashtags,linear_svm,3,698,cadcf8df45a9ec79,Sad,Elation,False,Feeling a sense of emptiness after a close friend moves away. Farewells are always sad.,Canada,Instagram
+without_explicit_hashtags,linear_svm,3,699,7f9c2d1f7782f9a5,Sad,Neutral,False,Facing rejection from a dream college. Disheartened but determined to explore other paths.,UK,Facebook
+without_explicit_hashtags,linear_svm,3,702,c8b8e11411a3bebe,Sad,Despair,False,Feeling a sense of despair after a major project failure. Hard work didn't pay off this time.,UK,Facebook
+without_explicit_hashtags,linear_svm,3,704,e1d61fcc9bdac82f,Bad,Neutral,False,Having a string of bad luck with constant technology malfunctions. Tech troubles galore!,Canada,Instagram
+without_explicit_hashtags,linear_svm,3,709,3a3a34c444e78f4d,Neutral,Positive,False,Experimenting with a new recipe for a school bake sale. Baking adventures in the kitchen.,USA,Instagram
+without_explicit_hashtags,linear_svm,3,715,bb0689535bed3f72,Neutral,Happy,False,Participating in a science fair to showcase a unique experiment. Sharing knowledge with peers.,USA,Facebook
+without_explicit_hashtags,linear_svm,3,717,970d05ded4c2d031,Neutral,Happy,False,Volunteering at a local charity event to give back to the community. Contributing to social causes.,UK,Instagram
+without_explicit_hashtags,linear_svm,3,722,a4916e59187dda71,Happy,Neutral,False,Attending a school talent show to support classmates. Applauding the diverse talents on display!,Canada,Facebook
+without_explicit_hashtags,linear_svm,3,724,cb972d2853048176,Happy,Serenity,False,Winning a friendly sports competition against rival schools. Victory celebrations in full swing!,USA,Twitter
+without_explicit_hashtags,linear_svm,3,725,b9e94f3640e4f47d,Happy,Despair,False,Receiving a heartfelt letter from a pen pal in another country. Connecting across the globe!,Canada,Facebook
+without_explicit_hashtags,linear_svm,3,726,3d13e838aae23278,Happy,Energy,False,Creating a beautiful mural with fellow art enthusiasts. The power of collaboration and creativity!,UK,Instagram

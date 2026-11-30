@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "review_date": "2026-11-30",
+  "checks": [
+    "Canonical source and training-code hashes match",
+    "All 710 source IDs partitioned once: 565 development, 145 reserved",
+    "Reserved and development normalized text groups disjoint",
+    "Three validation folds cover development once; train/validation groups disjoint",
+    "Six prediction sets each cover exactly all development rows; no reserved predictions",
+    "Actual supplied labels and fold assignments match canonical records",
+    "All six pooled accuracy, macro-F1 and weighted-F1 scores independently recalculated",
+    "Unseen-label flags checked against each training fold; 99 rows per variant/model",
+    "All six confusion matrices contain 565 decisions across 170 classes",
+    "Reloaded artifact training IDs equal development only; development sample prediction works",
+    "Comparison figure exists and was visually inspected separately"
+  ],
+  "model_sha256": "6886efd31b84aa89ccace3b7ae461ddce07be32483dbedca8fa221552adb0fd3",
+  "reserved_predictions_performed": 0
+}

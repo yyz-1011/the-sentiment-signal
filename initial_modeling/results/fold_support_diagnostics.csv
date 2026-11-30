@@ -1,0 +1,4 @@
+fold,training_rows,validation_rows,training_labels,validation_labels,validation_rows_label_absent_from_training,validation_singleton_rows
+1,377,188,142,94,33,24
+2,377,188,141,95,31,27
+3,376,189,140,99,35,26
