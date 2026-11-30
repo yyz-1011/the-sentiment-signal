@@ -1,0 +1,988 @@
+source_record,fold,model,variant,actual,predicted,text,country,platform
+10,1,majority,without_hashtags,neutral,positive,Political discussions heating up on the timeline.,USA,Twitter
+19,1,majority,without_hashtags,neutral,positive,Late-night gaming session with friends.,UK,Twitter
+27,1,majority,without_hashtags,neutral,positive,Sunday brunch with friends.,UK,Instagram
+56,1,majority,without_hashtags,negative,positive,Heartbroken after hearing the news about a natural disaster.,India,Facebook
+57,1,majority,without_hashtags,negative,positive,The state of the world's environment is just disgusting.,UK,Twitter
+101,1,majority,without_hashtags,negative,positive,A moment of shame for not speaking up against injustice.,India,Facebook
+167,1,majority,without_hashtags,negative,positive,Loneliness creeps in as the night grows colder.,UK,Facebook
+173,1,majority,without_hashtags,negative,positive,Intimidation by the unknown future ahead.,India,Facebook
+174,1,majority,without_hashtags,negative,positive,Helplessness sinks in as challenges pile up.,Australia,Twitter
+184,1,majority,without_hashtags,negative,positive,"Boredom settles like dust, life feels mundane.",Canada,Instagram
+185,1,majority,without_hashtags,negative,positive,"Anxiety grips my chest, a relentless grip on my thoughts.",UK,Facebook
+208,1,majority,without_hashtags,neutral,positive,"Curiosity leading me down the rabbit hole of knowledge, a perpetual student in life's classroom.",USA,Instagram
+232,1,majority,without_hashtags,neutral,positive,"A journey into the past, flipping through the pages of an old diary, nostalgia taking the lead.",Canada,Facebook
+240,1,majority,without_hashtags,negative,positive,"Wrapped in the cloak of emotional numbness, a shield against the storms of life's turbulence.",Canada,Instagram
+247,1,majority,without_hashtags,neutral,positive,"Fueled by curiosity, venturing into uncharted realms, a fearless explorer of the mysteries of the world.",India,Facebook
+262,1,majority,without_hashtags,neutral,positive,"Unveiling the layers of curiosity, a labyrinth of questions leading to the treasure troves of undiscovered knowledge.",USA,Instagram
+302,1,majority,without_hashtags,negative,positive,"Eyes wide open in the night, fearful shadows dancing on the walls, the mind a prisoner of imagined horrors.",India,Facebook
+305,1,majority,without_hashtags,negative,positive,"Jealousy, a green-eyed monster, lurking in the shadows, casting a dark cloud over the sunshine of others' success.",USA,Facebook
+326,1,majority,without_hashtags,negative,positive,"Overwhelmed by the maze of expectations, a minotaur of pressure lurking in the labyrinth, waiting to devour the spirit of resilience.",USA,Facebook
+423,1,majority,without_hashtags,negative,positive,Numbness sets in as the weight of loneliness grows heavier.,Canada,Twitter
+433,1,majority,without_hashtags,negative,positive,"Painful echoes of a love once cherished, now lost in the abyss of time.",Netherlands,Facebook
+442,1,majority,without_hashtags,negative,positive,"Shattered by the echoes of a shattered dream, fragments of hope scattered.",Australia,Twitter
+445,1,majority,without_hashtags,negative,positive,"A soul adrift in the sea of solitude, waves of loneliness crashing relentlessly.",UK,Twitter
+446,1,majority,without_hashtags,negative,positive,"The bitterness of betrayal, a taste that lingers, staining the palate of trust.",Germany,Instagram
+453,1,majority,without_hashtags,negative,positive,"Haunted by the specter of lost possibilities, a ghost that refuses to fade away.",Spain,Twitter
+467,1,majority,without_hashtags,negative,positive,"Wandering through the cemetery of lost dreams, tombstones marking untold sorrows.",France,Facebook
+471,1,majority,without_hashtags,neutral,positive,"The echoes of solitude, a silent conversation between a soul and its shadows.",Spain,Instagram
+508,1,majority,without_hashtags,neutral,positive,"Exploring the ancient ruins of Angkor Wat, each stone whispering stories of Khmer civilization.",Cambodia,Instagram
+555,1,majority,without_hashtags,negative,positive,"In the midst of a cycling race, a tire blowout leads to frustration for the cyclist, who valiantly tries to overcome the unexpected obstacle.",France,Twitter
+559,1,majority,without_hashtags,negative,positive,"Despite meticulous training, the swimmer faces disappointment as a split-second miscalculation costs them the lead in a crucial race.",Australia,Instagram
+625,1,majority,without_hashtags,neutral,positive,"Attended a vintage car show, reminiscing about the classics that once ruled the roads. Nostalgia in every rev. #VintageCars #ClassicRides",UK,Facebook
+670,1,majority,without_hashtags,negative,positive,Tried a magic trick to impress classmates. Magic fail: Where did that rabbit go?,UK,Instagram
+686,1,majority,without_hashtags,negative,positive,Encountered some mean-spirited comments online. Dealing with online hate is never easy.,Canada,Instagram
+692,1,majority,without_hashtags,negative,positive,Feeling lonely on a Saturday night. Sometimes solitude hits harder than expected.,Canada,Instagram
+695,1,majority,without_hashtags,negative,positive,Missing an important event due to unforeseen circumstances. A day filled with sadness.,Canada,Instagram
+701,1,majority,without_hashtags,negative,positive,Having a bad hair day and feeling self-conscious. Bad hair days can affect confidence.,Canada,Instagram
+711,1,majority,without_hashtags,neutral,positive,Attending a school club meeting to explore new interests. Dabbling in extracurricular activities.,UK,Instagram
+717,1,majority,without_hashtags,neutral,positive,Volunteering at a local charity event to give back to the community. Contributing to social causes.,UK,Instagram
+3,2,majority,without_hashtags,negative,positive,Traffic was terrible this morning.,Canada,Twitter
+11,2,majority,without_hashtags,negative,positive,Missing summer vibes and beach days.,Australia,Facebook
+13,2,majority,without_hashtags,negative,positive,Feeling a bit under the weather today.,Canada,Twitter
+23,2,majority,without_hashtags,neutral,positive,Exploring the world of virtual reality.,USA,Facebook
+30,2,majority,without_hashtags,neutral,positive,Reflecting on the importance of mental health.,USA,Twitter
+31,2,majority,without_hashtags,neutral,positive,New painting in progress! 🎨,Canada,Facebook
+36,2,majority,without_hashtags,neutral,positive,Winter sports day at the local park.,Canada,Twitter
+40,2,majority,without_hashtags,neutral,positive,Trying out a new dessert recipe.,Canada,Facebook
+66,2,majority,without_hashtags,negative,positive,Disappointed with the service at a local restaurant.,India,Twitter
+104,2,majority,without_hashtags,negative,positive,Feeling bitter about the unfairness in the workplace.,Canada,Twitter
+186,2,majority,without_hashtags,negative,positive,"Intimidation by the challenges ahead, fear takes hold.",India,Twitter
+193,2,majority,without_hashtags,negative,positive,"Loneliness echoes in empty spaces, yearning for connection.",Australia,Instagram
+194,2,majority,without_hashtags,negative,positive,"Jealousy poisons my thoughts, resentment brewing within.",USA,Facebook
+196,2,majority,without_hashtags,negative,positive,"Frustration escalates, a thunderstorm of emotions.",UK,Instagram
+199,2,majority,without_hashtags,neutral,positive,"Lost in the vast sea of information, an indifferent wave in the digital ocean.",Canada,Instagram
+213,2,majority,without_hashtags,neutral,positive,"Stumbling upon an old journal, nostalgia flooding in waves, carrying me to moments long gone.",Canada,Twitter
+218,2,majority,without_hashtags,neutral,positive,"Exploring new horizons with the spark of curiosity, an adventurer in the vast landscape of knowledge.",India,Facebook
+228,2,majority,without_hashtags,neutral,positive,"Indifferent to the noise of the world, a silent observer in the midst of life's cacophony.",India,Instagram
+229,2,majority,without_hashtags,negative,positive,"Navigating through the labyrinth of thoughts, confusion a constant companion in the maze of ideas.",Australia,Facebook
+298,2,majority,without_hashtags,negative,positive,"Drowning in the abyss of despair, a heart shattered into fragments, lost in the echoing silence of hopelessness.",Canada,Instagram
+299,2,majority,without_hashtags,negative,positive,"Bitterness festering like a venomous vine, entwining the soul in a web of resentment, poisoning the garden of peace.",UK,Facebook
+304,2,majority,without_hashtags,negative,positive,"Overwhelmed by the weight of the world, Atlas with trembling shoulders, each responsibility a boulder in the landscape of exhaustion.",Canada,Instagram
+313,2,majority,without_hashtags,negative,positive,"Bitterness, a bitter aftertaste lingering on the tongue, each word a reminder of wounds that refuse to heal with the passing of time.",India,Instagram
+314,2,majority,without_hashtags,negative,positive,"Overwhelmed by the cacophony of expectations, a drowning soul in the tempest of pressure, struggling to stay afloat.",USA,Facebook
+316,2,majority,without_hashtags,negative,positive,"Devastated by the revelation of betrayal, the trust shattered like fragile glass, leaving shards of pain in its wake.",Canada,Instagram
+322,2,majority,without_hashtags,negative,positive,"Loneliness, a solitary moon in a starless sky, casting a cold glow on the landscape of isolation, where echoes bounce in empty spaces.",USA,Instagram
+327,2,majority,without_hashtags,negative,positive,"Jealousy, a festering wound, the pain intensifying with each glance at the garden of others' achievements, blooming beyond the fence.",UK,Twitter
+343,2,majority,without_hashtags,neutral,positive,Curiosity sparked by exploring a mysterious ancient ruin.,Greece,Facebook
+424,2,majority,without_hashtags,negative,positive,"Tears fall like raindrops, mourning the end of a cherished friendship.",UK,Facebook
+428,2,majority,without_hashtags,negative,positive,"Emotional storm, a whirlwind of sadness engulfs every thought.",India,Instagram
+434,2,majority,without_hashtags,negative,positive,"Heartache deepens, a solitary journey through the abyss of despair.",South Africa,Instagram
+441,2,majority,without_hashtags,negative,positive,"Heart in ruins, the remnants of shattered dreams scattered in the wind.",Brazil,Twitter
+457,2,majority,without_hashtags,negative,positive,"Tears, the currency of grief, spent in the marketplace of lost love and longing.",USA,Facebook
+459,2,majority,without_hashtags,negative,positive,"A soul weathered by the storm of heartbreak, seeking refuge in the calm after.",Brazil,Twitter
+464,2,majority,without_hashtags,negative,positive,"In the symphony of grief, each tear is a note, composing a melancholic melody.",Germany,Facebook
+465,2,majority,without_hashtags,negative,positive,"Betrayal, a venomous serpent slithering through the garden of trust, poisoning roots.",Canada,Instagram
+560,2,majority,without_hashtags,negative,positive,"The weightlifter's failed attempt at a personal record results in frustration, highlighting the challenging nature of pushing physical limits.",Germany,Facebook
+561,2,majority,without_hashtags,negative,positive,"In the midst of a soccer match, an unexpected own goal creates a moment of despair for the player, as teammates console and encourage them.",Spain,Twitter
+569,2,majority,without_hashtags,neutral,positive,"Wandering through a historical museum, the history enthusiast becomes immersed in the tales of the past, envisioning bygone eras.",Italy,Twitter
+584,2,majority,without_hashtags,negative,positive,Spent an hour choosing the perfect filter for a selfie. The struggle for that Instagram aesthetic is real. #SelfieQueen #TeenVibes,UK,Facebook
+594,2,majority,without_hashtags,neutral,positive,Caught up on the latest fashion trends and now planning a shopping spree. #Fashionista #TrendyTeen,USA,Twitter
+639,2,majority,without_hashtags,neutral,positive,"Hosted a 'memory lane' evening with old friends, reminiscing about the adventures that shaped our lives. #MemoryLane #SeniorReminiscing",USA,Instagram
+647,2,majority,without_hashtags,neutral,positive,"Started a photography club at school. Capturing moments, one snapshot at a time!",USA,Instagram
+683,2,majority,without_hashtags,negative,positive,Accidentally walked into the wrong classroom on the first day. Classroom mix-up: Awkward start!,USA,Twitter
+697,2,majority,without_hashtags,negative,positive,Got a flat tire on the way to an important meeting. Talk about a series of bad events!,USA,Twitter
+700,2,majority,without_hashtags,negative,positive,Encountering online toxicity during a gaming session. Hateful comments can ruin the fun.,USA,Twitter
+706,2,majority,without_hashtags,neutral,positive,Trying out a new study technique for upcoming exams. Exploring different learning strategies.,USA,Instagram
+714,2,majority,without_hashtags,neutral,positive,Exploring a new hobby of photography during free time. Capturing moments through a lens.,UK,Instagram
+715,2,majority,without_hashtags,neutral,positive,Participating in a science fair to showcase a unique experiment. Sharing knowledge with peers.,USA,Facebook
+716,2,majority,without_hashtags,neutral,positive,Attending a workshop on time management to enhance organizational skills. Striving for efficiency.,Canada,Twitter
+719,2,majority,without_hashtags,neutral,positive,Participating in a debate club to enhance critical thinking and communication skills. Intellectual engagement in progress.,Canada,Twitter
+16,3,majority,without_hashtags,neutral,positive,Technology is changing the way we live.,India,Twitter
+21,3,majority,without_hashtags,negative,positive,Winter blues got me feeling low.,USA,Instagram
+46,3,majority,without_hashtags,neutral,positive,Exploring local art galleries this weekend.,USA,Facebook
+48,3,majority,without_hashtags,neutral,positive,Attending a virtual reality meetup.,India,Twitter
+54,3,majority,without_hashtags,negative,positive,Can't believe the injustice happening in our society.,Canada,Twitter
+95,3,majority,without_hashtags,negative,positive,Bitter experience at the customer service department.,USA,Facebook
+97,3,majority,without_hashtags,negative,positive,Confusion reigns as I try to make sense of recent events.,UK,Instagram
+106,3,majority,without_hashtags,negative,positive,Confusion surrounds me as I navigate through life's choices.,USA,Instagram
+110,3,majority,without_hashtags,negative,positive,Shame for not being true to my values in a difficult situation.,UK,Twitter
+165,3,majority,without_hashtags,negative,positive,Suffering from despair after another setback.,USA,Twitter
+169,3,majority,without_hashtags,negative,positive,Resentment building up over past betrayals.,Australia,Instagram
+176,3,majority,without_hashtags,negative,positive,Regret over missed opportunities haunts my thoughts.,UK,Facebook
+179,3,majority,without_hashtags,negative,positive,"Grief weighs heavy, tears a constant companion.",Canada,Facebook
+180,3,majority,without_hashtags,negative,positive,"Loneliness in a crowded room, a silent cry for connection.",UK,Twitter
+181,3,majority,without_hashtags,negative,positive,"Jealousy gnaws at my confidence, a toxic emotion.",India,Instagram
+183,3,majority,without_hashtags,negative,positive,"Frustration boils over, a volcanic eruption of emotions.",USA,Twitter
+188,3,majority,without_hashtags,negative,positive,"Envy poisons my thoughts, coveting others' success.",Canada,Facebook
+190,3,majority,without_hashtags,negative,positive,Disgust at the corruption that stains society.,UK,Instagram
+200,3,majority,without_hashtags,negative,positive,"The complex puzzle of life leaves me in a state of perpetual confusion, seeking answers in the chaos.",UK,Facebook
+209,3,majority,without_hashtags,neutral,positive,"Floating through the day with an air of indifference, detached from the mundane happenings around.",Canada,Facebook
+219,3,majority,without_hashtags,neutral,positive,"Drifting through the day with a nonchalant demeanor, embracing the art of indifference.",UK,Twitter
+220,3,majority,without_hashtags,negative,positive,"Wrestling with thoughts, a perplexed mind lost in the labyrinth of life's complexities.",Australia,Instagram
+221,3,majority,without_hashtags,negative,positive,"Immersed in a state of emotional numbness, a shield against the storm of daily struggles.",USA,Facebook
+237,3,majority,without_hashtags,neutral,positive,"Curiosity driving the exploration of the unknown, a seeker of knowledge in uncharted territories.",UK,Instagram
+239,3,majority,without_hashtags,negative,positive,"Lost in the labyrinth of thoughts, confusion casting shadows on the quest for clarity.",Australia,Twitter
+301,3,majority,without_hashtags,negative,positive,"Yearning for a touch that's not there, echoes of a distant warmth haunting the heart in the cold embrace of solitude.",Australia,Instagram
+308,3,majority,without_hashtags,negative,positive,"Envious eyes fixated on the gilded prize, a heartache fueled by the painful desire for possessions that seem forever out of reach.",USA,Facebook
+324,3,majority,without_hashtags,negative,positive,"Fearful eyes scanning the shadows, a prisoner of the night, terrorized by the lurking monsters born from the mind's darkest corners.",India,Twitter
+329,3,majority,without_hashtags,negative,positive,"Frustrated attempts to untangle the knot of confusion, the threads of understanding slipping further into the labyrinth of miscommunication.",India,Facebook
+330,3,majority,without_hashtags,negative,positive,"Envious eyes locked on the treasure chest of opportunities, a heartache fueled by the desire for keys that seem forever elusive.",USA,Twitter
+336,3,majority,without_hashtags,neutral,positive,Nostalgia hits while flipping through an old photo album.,UK,Facebook
+351,3,majority,without_hashtags,neutral,positive,Contemplating life's mysteries under the starry night sky.,UK,Twitter
+379,3,majority,without_hashtags,neutral,positive,Pensive contemplation amid the ancient ruins of a forgotten civilization.,Greece,Twitter
+399,3,majority,without_hashtags,neutral,positive,Reflective contemplation amid the ruins of a forgotten era.,Greece,Twitter
+412,3,majority,without_hashtags,neutral,positive,Curiosity awakened by the mysteries of an ancient archaeological site.,Australia,Instagram
+422,3,majority,without_hashtags,negative,positive,Drowning in sorrow as memories of lost love resurface.,USA,Instagram
+426,3,majority,without_hashtags,negative,positive,"Shattered by betrayal, trust crumbles like fragile glass.",Germany,Twitter
+427,3,majority,without_hashtags,negative,positive,"Aching heart, the symphony of pain plays in the silence of solitude.",Brazil,Facebook
+435,3,majority,without_hashtags,negative,positive,"Melancholy lingers, a bittersweet serenade in the quietude of solitude.",UK,Twitter
+437,3,majority,without_hashtags,negative,positive,"Emotional exhaustion, the weight of the world crushing weary shoulders.",Canada,Instagram
+439,3,majority,without_hashtags,negative,positive,"Darkness descends, engulfing the soul in the shadows of despair.",USA,Facebook
+448,3,majority,without_hashtags,negative,positive,"Sinking like a stone in the ocean of heartbreak, each ripple a sigh of despair.",France,Twitter
+449,3,majority,without_hashtags,negative,positive,"Tears, the ink staining the pages of a journal, a testament to silent grief.",India,Instagram
+456,3,majority,without_hashtags,negative,positive,"In the garden of broken dreams, petals fall, a silent testimony to shattered hopes.",UK,Twitter
+462,3,majority,without_hashtags,negative,positive,"In the void of heartache, echoes of a love song play, each note a pang of longing.",Japan,Instagram
+553,3,majority,without_hashtags,negative,positive,"In the tennis tournament, a highly anticipated player experiences a setback, leaving fans in shock and questioning the unforeseen turn of events.",USA,Instagram
+557,3,majority,without_hashtags,negative,positive,"In the golf tournament, a missed crucial putt results in defeat, causing the golfer to reflect on the pressure of high-stakes competition.",USA,Facebook
+581,3,majority,without_hashtags,neutral,positive,"Exploring the historical architecture of an ancient city, the traveler is transported to a bygone era, where each monument whispers tales of the past.",Greece,Twitter
+585,3,majority,without_hashtags,negative,positive,Lost my headphones again. How do they vanish into thin air? #HeadphoneMystery #TeenLife,USA,Twitter
+587,3,majority,without_hashtags,negative,positive,"Got dressed for the day, then remembered it's Saturday. Oops. #WeekendVibes #TeenStruggles",USA,Facebook
+590,3,majority,without_hashtags,negative,positive,"Staring at the clock in class, waiting for the bell to ring like it's the most exciting event of the day. #ClassCountdown #TeenLife",USA,Facebook
+603,3,majority,without_hashtags,neutral,positive,Started a blog about random thoughts and musings. Blogging is the new diary. #BloggerLife #TeenBlogger,Canada,Twitter
+661,3,majority,without_hashtags,negative,positive,"Spent hours on a TikTok dance, only to realize I have two left feet. Dance fail: Unleashed!",USA,Facebook
+669,3,majority,without_hashtags,negative,positive,Accidentally sent a text meant for a friend to the class group chat. Texting fail: Oops moment!,USA,Twitter
+687,3,majority,without_hashtags,negative,positive,Had a bad day at school. Everything seems to be going wrong.,UK,Facebook
+688,3,majority,without_hashtags,negative,positive,Feeling down after not making the sports team. Disappointment lingers.,USA,Twitter
+691,3,majority,without_hashtags,negative,positive,Dealing with a personal setback. Sometimes life throws unexpected challenges.,USA,Twitter
+699,3,majority,without_hashtags,negative,positive,Facing rejection from a dream college. Disheartened but determined to explore other paths.,UK,Facebook
+702,3,majority,without_hashtags,negative,positive,Feeling a sense of despair after a major project failure. Hard work didn't pay off this time.,UK,Facebook
+705,3,majority,without_hashtags,negative,positive,Missing out on a long-anticipated event due to unexpected circumstances. A day filled with sadness.,UK,Facebook
+713,3,majority,without_hashtags,neutral,positive,Attending a school assembly to stay informed about upcoming events and announcements. Staying connected with school activities.,Canada,Twitter
+718,3,majority,without_hashtags,neutral,positive,Collaborating on a group project to promote teamwork and shared responsibilities. Group effort in action.,USA,Facebook
+17,4,majority,without_hashtags,neutral,positive,Reflecting on the past and looking ahead.,USA,Facebook
+28,4,majority,without_hashtags,neutral,positive,Learning a new language for personal growth.,India,Facebook
+42,4,majority,without_hashtags,neutral,positive,Planning a garden makeover for spring.,USA,Twitter
+55,4,majority,without_hashtags,negative,positive,Feeling a sense of fear after watching a thriller movie.,USA,Instagram
+73,4,majority,without_hashtags,negative,positive,Confusion clouds my mind as I navigate through decisions.,UK,Instagram
+77,4,majority,without_hashtags,negative,positive,A moment of shame for not standing up against injustice.,India,Facebook
+79,4,majority,without_hashtags,negative,positive,The fear of the unknown is keeping me up at night.,USA,Instagram
+90,4,majority,without_hashtags,negative,positive,Disappointed with the lack of progress in a personal project.,India,Twitter
+166,4,majority,without_hashtags,negative,positive,"Overwhelmed by grief, missing a loved one dearly.",Canada,Instagram
+168,4,majority,without_hashtags,negative,positive,Jealousy consumes me as I witness others' success.,India,Twitter
+171,4,majority,without_hashtags,negative,positive,"Boredom sets in, the day feels endlessly dull.",Canada,Twitter
+172,4,majority,without_hashtags,negative,positive,"Anxiety grips my heart, worry clouds my thoughts.",UK,Instagram
+175,4,majority,without_hashtags,negative,positive,Envy eats away at me as I see others' prosperity.,Canada,Instagram
+177,4,majority,without_hashtags,negative,positive,Disgust at the sight of injustice and cruelty.,India,Twitter
+187,4,majority,without_hashtags,negative,positive,"Helplessness engulfs me, drowning in a sea of problems.",Australia,Instagram
+195,4,majority,without_hashtags,negative,positive,"Resentment festers, a wound that refuses to heal.",India,Twitter
+197,4,majority,without_hashtags,negative,positive,"Boredom lingers, a stagnant pool of indifference.",Canada,Facebook
+198,4,majority,without_hashtags,neutral,positive,"Embarking on a journey of discovery, fueled by curiosity and a thirst for knowledge.",USA,Twitter
+202,4,majority,without_hashtags,negative,positive,"Gazing at the sunset, a melancholic longing for moments that slip through the fingers of time.",Australia,Instagram
+211,4,majority,without_hashtags,negative,positive,"Numb to the chaos, emotions locked away, a stoic facade concealing the inner turmoil.",Australia,Instagram
+212,4,majority,without_hashtags,negative,positive,"Melancholy whispers in the breeze, a silent conversation with the echoes of forgotten dreams.",India,Facebook
+222,4,majority,without_hashtags,negative,positive,"A melancholic symphony playing in the background, the soundtrack of a wistful heart.",Canada,Twitter
+241,4,majority,without_hashtags,negative,positive,"Melancholy as a companion, painting the canvas of life with the brushstrokes of wistful yearning.",UK,Facebook
+261,4,majority,without_hashtags,neutral,positive,"Lost in the symphony of the night, a moonlit serenade that whispers tales of wanderlust and moonlit dreams.",Canada,Twitter
+300,4,majority,without_hashtags,negative,positive,"Wandering through the desert of loneliness, each step a heavy sigh, mirages of connection shimmering but never materializing.",USA,Twitter
+303,4,majority,without_hashtags,negative,positive,"Apprehensive steps on the tightrope of uncertainty, a balancing act where the fall seems inevitable, anxiety a constant companion.",UK,Twitter
+311,4,majority,without_hashtags,negative,positive,"Loneliness, a silent companion in the night, the only echo in the chamber of solitude, a heart's solitary nocturne.",Australia,Facebook
+318,4,majority,without_hashtags,negative,positive,"Envious gazes cast upon the podium of success, a bitter pill swallowed, the taste lingering as a constant reminder of unattained heights.",USA,Twitter
+320,4,majority,without_hashtags,negative,positive,"Despair like a heavy fog, enveloping every thought, blurring the path ahead, a journey in the labyrinth of utter hopelessness.",Canada,Facebook
+321,4,majority,without_hashtags,negative,positive,"Bitterness, a bitter chill in the air, freezing moments into icicles of resentment that dangle precariously over the landscape of memory.",UK,Twitter
+325,4,majority,without_hashtags,negative,positive,"Apprehensive whispers in the wind, a forecast of uncertainty, the mind's weather vane spinning wildly in the storm of doubt.",Canada,Instagram
+371,4,majority,without_hashtags,neutral,positive,Curiosity piqued by the mysteries of an ancient archaeological site.,Australia,Facebook
+417,4,majority,without_hashtags,neutral,positive,Drenched in nostalgia while flipping through an old family photo album.,India,Instagram
+432,4,majority,without_hashtags,negative,positive,"Soul-crushing disappointment, hopes shattered like fragile glass.",Spain,Twitter
+450,4,majority,without_hashtags,negative,positive,"In the wasteland of lost trust, the echoes of broken promises reverberate.",Italy,Facebook
+452,4,majority,without_hashtags,negative,positive,"Suffocating in the silence of solitude, where echoes of laughter once thrived.",South Africa,Instagram
+461,4,majority,without_hashtags,negative,positive,"Like a withered rose in the garden of love, petals fall, a silent surrender to time.",France,Instagram
+468,4,majority,without_hashtags,negative,positive,"Swept away by the river of regret, the currents of the past refusing to release.",UK,Instagram
+469,4,majority,without_hashtags,negative,positive,"Whispers of lost love linger in the attic of the heart, forgotten but not erased.",Australia,Twitter
+496,4,majority,without_hashtags,neutral,positive,"Wandering through the historical streets of Kyoto, each step a journey into the heart of Japan's traditions.",Japan,Twitter
+525,4,majority,without_hashtags,neutral,positive,"Drenched in confetti at a Katy Perry concert, a kaleidoscope of colors igniting the night sky.",USA,Instagram
+531,4,majority,without_hashtags,neutral,positive,"Swaying to the reggae vibes of Bob Marley's tribute concert, each chord a journey to Jamaica's soul.",Jamaica,Instagram
+552,4,majority,without_hashtags,negative,positive,"After a series of defeats, the soccer team faces disappointment, struggling to find the silver lining in a challenging season.",Brazil,Twitter
+556,4,majority,without_hashtags,negative,positive,"The gymnast's unexpected fall during a routine sparks a wave of sympathy from the audience, highlighting the vulnerability of sports.",Japan,Instagram
+583,4,majority,without_hashtags,negative,positive,Ran out of snacks during a movie marathon. Crisis level: Emergency! #MovieNightStruggles #TeenProblems,Canada,Instagram
+595,4,majority,without_hashtags,neutral,positive,Decided to learn a new instrument. Day one: Still trying to figure out how to hold it. #MusicNovice #LearningJourney,UK,Instagram
+658,4,majority,without_hashtags,neutral,positive,Attempting to break the school record for the longest handstand. Wish me luck!,Canada,Facebook
+662,4,majority,without_hashtags,negative,positive,Accidentally liked my crush's old photo while stalking their profile. Awkward level: Maximum!,UK,Instagram
+663,4,majority,without_hashtags,negative,positive,Tried to impress my crush with a smooth conversation. Ended up spilling my drink. Smooth level: Nonexistent!,Canada,Twitter
+676,4,majority,without_hashtags,negative,positive,Accidentally sent a love letter to the wrong person. Love note fail: Maximum embarrassment!,USA,Facebook
+679,4,majority,without_hashtags,neutral,positive,Attempting to beat the record for the most consecutive cartwheels. Cartwheel challenge: Underway!,Canada,Twitter
+682,4,majority,without_hashtags,neutral,positive,Building a time capsule to capture memories for the future. Time-traveling emotions!,Canada,Facebook
+696,4,majority,without_hashtags,negative,positive,Dealing with unfounded rumors circulating about personal life. Rumors can be hurtful.,UK,Facebook
+698,4,majority,without_hashtags,negative,positive,Feeling a sense of emptiness after a close friend moves away. Farewells are always sad.,Canada,Instagram
+703,4,majority,without_hashtags,negative,positive,Experiencing hate comments for expressing personal opinions. Online negativity prevails.,USA,Twitter
+704,4,majority,without_hashtags,negative,positive,Having a string of bad luck with constant technology malfunctions. Tech troubles galore!,Canada,Instagram
+709,4,majority,without_hashtags,neutral,positive,Experimenting with a new recipe for a school bake sale. Baking adventures in the kitchen.,USA,Instagram
+10,1,logistic,without_hashtags,neutral,positive,Political discussions heating up on the timeline.,USA,Twitter
+19,1,logistic,without_hashtags,neutral,positive,Late-night gaming session with friends.,UK,Twitter
+27,1,logistic,without_hashtags,neutral,positive,Sunday brunch with friends.,UK,Instagram
+56,1,logistic,without_hashtags,negative,positive,Heartbroken after hearing the news about a natural disaster.,India,Facebook
+57,1,logistic,without_hashtags,negative,positive,The state of the world's environment is just disgusting.,UK,Twitter
+167,1,logistic,without_hashtags,negative,positive,Loneliness creeps in as the night grows colder.,UK,Facebook
+173,1,logistic,without_hashtags,negative,positive,Intimidation by the unknown future ahead.,India,Facebook
+174,1,logistic,without_hashtags,negative,positive,Helplessness sinks in as challenges pile up.,Australia,Twitter
+184,1,logistic,without_hashtags,negative,positive,"Boredom settles like dust, life feels mundane.",Canada,Instagram
+208,1,logistic,without_hashtags,neutral,positive,"Curiosity leading me down the rabbit hole of knowledge, a perpetual student in life's classroom.",USA,Instagram
+232,1,logistic,without_hashtags,neutral,positive,"A journey into the past, flipping through the pages of an old diary, nostalgia taking the lead.",Canada,Facebook
+240,1,logistic,without_hashtags,negative,positive,"Wrapped in the cloak of emotional numbness, a shield against the storms of life's turbulence.",Canada,Instagram
+247,1,logistic,without_hashtags,neutral,positive,"Fueled by curiosity, venturing into uncharted realms, a fearless explorer of the mysteries of the world.",India,Facebook
+262,1,logistic,without_hashtags,neutral,positive,"Unveiling the layers of curiosity, a labyrinth of questions leading to the treasure troves of undiscovered knowledge.",USA,Instagram
+302,1,logistic,without_hashtags,negative,positive,"Eyes wide open in the night, fearful shadows dancing on the walls, the mind a prisoner of imagined horrors.",India,Facebook
+326,1,logistic,without_hashtags,negative,positive,"Overwhelmed by the maze of expectations, a minotaur of pressure lurking in the labyrinth, waiting to devour the spirit of resilience.",USA,Facebook
+423,1,logistic,without_hashtags,negative,positive,Numbness sets in as the weight of loneliness grows heavier.,Canada,Twitter
+471,1,logistic,without_hashtags,neutral,negative,"The echoes of solitude, a silent conversation between a soul and its shadows.",Spain,Instagram
+508,1,logistic,without_hashtags,neutral,positive,"Exploring the ancient ruins of Angkor Wat, each stone whispering stories of Khmer civilization.",Cambodia,Instagram
+555,1,logistic,without_hashtags,negative,positive,"In the midst of a cycling race, a tire blowout leads to frustration for the cyclist, who valiantly tries to overcome the unexpected obstacle.",France,Twitter
+559,1,logistic,without_hashtags,negative,positive,"Despite meticulous training, the swimmer faces disappointment as a split-second miscalculation costs them the lead in a crucial race.",Australia,Instagram
+625,1,logistic,without_hashtags,neutral,positive,"Attended a vintage car show, reminiscing about the classics that once ruled the roads. Nostalgia in every rev. #VintageCars #ClassicRides",UK,Facebook
+670,1,logistic,without_hashtags,negative,positive,Tried a magic trick to impress classmates. Magic fail: Where did that rabbit go?,UK,Instagram
+686,1,logistic,without_hashtags,negative,positive,Encountered some mean-spirited comments online. Dealing with online hate is never easy.,Canada,Instagram
+692,1,logistic,without_hashtags,negative,positive,Feeling lonely on a Saturday night. Sometimes solitude hits harder than expected.,Canada,Instagram
+701,1,logistic,without_hashtags,negative,positive,Having a bad hair day and feeling self-conscious. Bad hair days can affect confidence.,Canada,Instagram
+711,1,logistic,without_hashtags,neutral,positive,Attending a school club meeting to explore new interests. Dabbling in extracurricular activities.,UK,Instagram
+717,1,logistic,without_hashtags,neutral,positive,Volunteering at a local charity event to give back to the community. Contributing to social causes.,UK,Instagram
+3,2,logistic,without_hashtags,negative,positive,Traffic was terrible this morning.,Canada,Twitter
+11,2,logistic,without_hashtags,negative,positive,Missing summer vibes and beach days.,Australia,Facebook
+13,2,logistic,without_hashtags,negative,positive,Feeling a bit under the weather today.,Canada,Twitter
+23,2,logistic,without_hashtags,neutral,positive,Exploring the world of virtual reality.,USA,Facebook
+30,2,logistic,without_hashtags,neutral,positive,Reflecting on the importance of mental health.,USA,Twitter
+31,2,logistic,without_hashtags,neutral,positive,New painting in progress! 🎨,Canada,Facebook
+36,2,logistic,without_hashtags,neutral,positive,Winter sports day at the local park.,Canada,Twitter
+40,2,logistic,without_hashtags,neutral,positive,Trying out a new dessert recipe.,Canada,Facebook
+66,2,logistic,without_hashtags,negative,positive,Disappointed with the service at a local restaurant.,India,Twitter
+104,2,logistic,without_hashtags,negative,positive,Feeling bitter about the unfairness in the workplace.,Canada,Twitter
+186,2,logistic,without_hashtags,negative,positive,"Intimidation by the challenges ahead, fear takes hold.",India,Twitter
+196,2,logistic,without_hashtags,negative,positive,"Frustration escalates, a thunderstorm of emotions.",UK,Instagram
+199,2,logistic,without_hashtags,neutral,positive,"Lost in the vast sea of information, an indifferent wave in the digital ocean.",Canada,Instagram
+213,2,logistic,without_hashtags,neutral,positive,"Stumbling upon an old journal, nostalgia flooding in waves, carrying me to moments long gone.",Canada,Twitter
+218,2,logistic,without_hashtags,neutral,positive,"Exploring new horizons with the spark of curiosity, an adventurer in the vast landscape of knowledge.",India,Facebook
+228,2,logistic,without_hashtags,neutral,positive,"Indifferent to the noise of the world, a silent observer in the midst of life's cacophony.",India,Instagram
+299,2,logistic,without_hashtags,negative,positive,"Bitterness festering like a venomous vine, entwining the soul in a web of resentment, poisoning the garden of peace.",UK,Facebook
+304,2,logistic,without_hashtags,negative,positive,"Overwhelmed by the weight of the world, Atlas with trembling shoulders, each responsibility a boulder in the landscape of exhaustion.",Canada,Instagram
+313,2,logistic,without_hashtags,negative,positive,"Bitterness, a bitter aftertaste lingering on the tongue, each word a reminder of wounds that refuse to heal with the passing of time.",India,Instagram
+314,2,logistic,without_hashtags,negative,positive,"Overwhelmed by the cacophony of expectations, a drowning soul in the tempest of pressure, struggling to stay afloat.",USA,Facebook
+322,2,logistic,without_hashtags,negative,positive,"Loneliness, a solitary moon in a starless sky, casting a cold glow on the landscape of isolation, where echoes bounce in empty spaces.",USA,Instagram
+327,2,logistic,without_hashtags,negative,positive,"Jealousy, a festering wound, the pain intensifying with each glance at the garden of others' achievements, blooming beyond the fence.",UK,Twitter
+343,2,logistic,without_hashtags,neutral,positive,Curiosity sparked by exploring a mysterious ancient ruin.,Greece,Facebook
+424,2,logistic,without_hashtags,negative,positive,"Tears fall like raindrops, mourning the end of a cherished friendship.",UK,Facebook
+428,2,logistic,without_hashtags,negative,positive,"Emotional storm, a whirlwind of sadness engulfs every thought.",India,Instagram
+434,2,logistic,without_hashtags,negative,positive,"Heartache deepens, a solitary journey through the abyss of despair.",South Africa,Instagram
+441,2,logistic,without_hashtags,negative,positive,"Heart in ruins, the remnants of shattered dreams scattered in the wind.",Brazil,Twitter
+459,2,logistic,without_hashtags,negative,positive,"A soul weathered by the storm of heartbreak, seeking refuge in the calm after.",Brazil,Twitter
+464,2,logistic,without_hashtags,negative,positive,"In the symphony of grief, each tear is a note, composing a melancholic melody.",Germany,Facebook
+465,2,logistic,without_hashtags,negative,positive,"Betrayal, a venomous serpent slithering through the garden of trust, poisoning roots.",Canada,Instagram
+560,2,logistic,without_hashtags,negative,positive,"The weightlifter's failed attempt at a personal record results in frustration, highlighting the challenging nature of pushing physical limits.",Germany,Facebook
+561,2,logistic,without_hashtags,negative,positive,"In the midst of a soccer match, an unexpected own goal creates a moment of despair for the player, as teammates console and encourage them.",Spain,Twitter
+569,2,logistic,without_hashtags,neutral,positive,"Wandering through a historical museum, the history enthusiast becomes immersed in the tales of the past, envisioning bygone eras.",Italy,Twitter
+584,2,logistic,without_hashtags,negative,positive,Spent an hour choosing the perfect filter for a selfie. The struggle for that Instagram aesthetic is real. #SelfieQueen #TeenVibes,UK,Facebook
+594,2,logistic,without_hashtags,neutral,positive,Caught up on the latest fashion trends and now planning a shopping spree. #Fashionista #TrendyTeen,USA,Twitter
+639,2,logistic,without_hashtags,neutral,positive,"Hosted a 'memory lane' evening with old friends, reminiscing about the adventures that shaped our lives. #MemoryLane #SeniorReminiscing",USA,Instagram
+647,2,logistic,without_hashtags,neutral,positive,"Started a photography club at school. Capturing moments, one snapshot at a time!",USA,Instagram
+683,2,logistic,without_hashtags,negative,positive,Accidentally walked into the wrong classroom on the first day. Classroom mix-up: Awkward start!,USA,Twitter
+697,2,logistic,without_hashtags,negative,positive,Got a flat tire on the way to an important meeting. Talk about a series of bad events!,USA,Twitter
+700,2,logistic,without_hashtags,negative,positive,Encountering online toxicity during a gaming session. Hateful comments can ruin the fun.,USA,Twitter
+706,2,logistic,without_hashtags,neutral,positive,Trying out a new study technique for upcoming exams. Exploring different learning strategies.,USA,Instagram
+714,2,logistic,without_hashtags,neutral,positive,Exploring a new hobby of photography during free time. Capturing moments through a lens.,UK,Instagram
+715,2,logistic,without_hashtags,neutral,positive,Participating in a science fair to showcase a unique experiment. Sharing knowledge with peers.,USA,Facebook
+716,2,logistic,without_hashtags,neutral,positive,Attending a workshop on time management to enhance organizational skills. Striving for efficiency.,Canada,Twitter
+719,2,logistic,without_hashtags,neutral,positive,Participating in a debate club to enhance critical thinking and communication skills. Intellectual engagement in progress.,Canada,Twitter
+16,3,logistic,without_hashtags,neutral,positive,Technology is changing the way we live.,India,Twitter
+21,3,logistic,without_hashtags,negative,positive,Winter blues got me feeling low.,USA,Instagram
+46,3,logistic,without_hashtags,neutral,positive,Exploring local art galleries this weekend.,USA,Facebook
+48,3,logistic,without_hashtags,neutral,positive,Attending a virtual reality meetup.,India,Twitter
+54,3,logistic,without_hashtags,negative,positive,Can't believe the injustice happening in our society.,Canada,Twitter
+95,3,logistic,without_hashtags,negative,positive,Bitter experience at the customer service department.,USA,Facebook
+97,3,logistic,without_hashtags,negative,positive,Confusion reigns as I try to make sense of recent events.,UK,Instagram
+106,3,logistic,without_hashtags,negative,positive,Confusion surrounds me as I navigate through life's choices.,USA,Instagram
+110,3,logistic,without_hashtags,negative,positive,Shame for not being true to my values in a difficult situation.,UK,Twitter
+165,3,logistic,without_hashtags,negative,positive,Suffering from despair after another setback.,USA,Twitter
+169,3,logistic,without_hashtags,negative,positive,Resentment building up over past betrayals.,Australia,Instagram
+176,3,logistic,without_hashtags,negative,positive,Regret over missed opportunities haunts my thoughts.,UK,Facebook
+180,3,logistic,without_hashtags,negative,positive,"Loneliness in a crowded room, a silent cry for connection.",UK,Twitter
+181,3,logistic,without_hashtags,negative,positive,"Jealousy gnaws at my confidence, a toxic emotion.",India,Instagram
+183,3,logistic,without_hashtags,negative,positive,"Frustration boils over, a volcanic eruption of emotions.",USA,Twitter
+190,3,logistic,without_hashtags,negative,positive,Disgust at the corruption that stains society.,UK,Instagram
+200,3,logistic,without_hashtags,negative,positive,"The complex puzzle of life leaves me in a state of perpetual confusion, seeking answers in the chaos.",UK,Facebook
+209,3,logistic,without_hashtags,neutral,positive,"Floating through the day with an air of indifference, detached from the mundane happenings around.",Canada,Facebook
+219,3,logistic,without_hashtags,neutral,positive,"Drifting through the day with a nonchalant demeanor, embracing the art of indifference.",UK,Twitter
+221,3,logistic,without_hashtags,negative,positive,"Immersed in a state of emotional numbness, a shield against the storm of daily struggles.",USA,Facebook
+237,3,logistic,without_hashtags,neutral,positive,"Curiosity driving the exploration of the unknown, a seeker of knowledge in uncharted territories.",UK,Instagram
+308,3,logistic,without_hashtags,negative,positive,"Envious eyes fixated on the gilded prize, a heartache fueled by the painful desire for possessions that seem forever out of reach.",USA,Facebook
+324,3,logistic,without_hashtags,negative,positive,"Fearful eyes scanning the shadows, a prisoner of the night, terrorized by the lurking monsters born from the mind's darkest corners.",India,Twitter
+329,3,logistic,without_hashtags,negative,positive,"Frustrated attempts to untangle the knot of confusion, the threads of understanding slipping further into the labyrinth of miscommunication.",India,Facebook
+330,3,logistic,without_hashtags,negative,positive,"Envious eyes locked on the treasure chest of opportunities, a heartache fueled by the desire for keys that seem forever elusive.",USA,Twitter
+336,3,logistic,without_hashtags,neutral,positive,Nostalgia hits while flipping through an old photo album.,UK,Facebook
+351,3,logistic,without_hashtags,neutral,positive,Contemplating life's mysteries under the starry night sky.,UK,Twitter
+379,3,logistic,without_hashtags,neutral,positive,Pensive contemplation amid the ancient ruins of a forgotten civilization.,Greece,Twitter
+399,3,logistic,without_hashtags,neutral,positive,Reflective contemplation amid the ruins of a forgotten era.,Greece,Twitter
+412,3,logistic,without_hashtags,neutral,positive,Curiosity awakened by the mysteries of an ancient archaeological site.,Australia,Instagram
+427,3,logistic,without_hashtags,negative,positive,"Aching heart, the symphony of pain plays in the silence of solitude.",Brazil,Facebook
+435,3,logistic,without_hashtags,negative,positive,"Melancholy lingers, a bittersweet serenade in the quietude of solitude.",UK,Twitter
+437,3,logistic,without_hashtags,negative,positive,"Emotional exhaustion, the weight of the world crushing weary shoulders.",Canada,Instagram
+439,3,logistic,without_hashtags,negative,positive,"Darkness descends, engulfing the soul in the shadows of despair.",USA,Facebook
+448,3,logistic,without_hashtags,negative,positive,"Sinking like a stone in the ocean of heartbreak, each ripple a sigh of despair.",France,Twitter
+449,3,logistic,without_hashtags,negative,positive,"Tears, the ink staining the pages of a journal, a testament to silent grief.",India,Instagram
+462,3,logistic,without_hashtags,negative,positive,"In the void of heartache, echoes of a love song play, each note a pang of longing.",Japan,Instagram
+553,3,logistic,without_hashtags,negative,positive,"In the tennis tournament, a highly anticipated player experiences a setback, leaving fans in shock and questioning the unforeseen turn of events.",USA,Instagram
+557,3,logistic,without_hashtags,negative,positive,"In the golf tournament, a missed crucial putt results in defeat, causing the golfer to reflect on the pressure of high-stakes competition.",USA,Facebook
+581,3,logistic,without_hashtags,neutral,positive,"Exploring the historical architecture of an ancient city, the traveler is transported to a bygone era, where each monument whispers tales of the past.",Greece,Twitter
+585,3,logistic,without_hashtags,negative,positive,Lost my headphones again. How do they vanish into thin air? #HeadphoneMystery #TeenLife,USA,Twitter
+587,3,logistic,without_hashtags,negative,positive,"Got dressed for the day, then remembered it's Saturday. Oops. #WeekendVibes #TeenStruggles",USA,Facebook
+590,3,logistic,without_hashtags,negative,positive,"Staring at the clock in class, waiting for the bell to ring like it's the most exciting event of the day. #ClassCountdown #TeenLife",USA,Facebook
+603,3,logistic,without_hashtags,neutral,positive,Started a blog about random thoughts and musings. Blogging is the new diary. #BloggerLife #TeenBlogger,Canada,Twitter
+661,3,logistic,without_hashtags,negative,positive,"Spent hours on a TikTok dance, only to realize I have two left feet. Dance fail: Unleashed!",USA,Facebook
+669,3,logistic,without_hashtags,negative,positive,Accidentally sent a text meant for a friend to the class group chat. Texting fail: Oops moment!,USA,Twitter
+687,3,logistic,without_hashtags,negative,positive,Had a bad day at school. Everything seems to be going wrong.,UK,Facebook
+688,3,logistic,without_hashtags,negative,positive,Feeling down after not making the sports team. Disappointment lingers.,USA,Twitter
+691,3,logistic,without_hashtags,negative,positive,Dealing with a personal setback. Sometimes life throws unexpected challenges.,USA,Twitter
+699,3,logistic,without_hashtags,negative,positive,Facing rejection from a dream college. Disheartened but determined to explore other paths.,UK,Facebook
+702,3,logistic,without_hashtags,negative,positive,Feeling a sense of despair after a major project failure. Hard work didn't pay off this time.,UK,Facebook
+705,3,logistic,without_hashtags,negative,positive,Missing out on a long-anticipated event due to unexpected circumstances. A day filled with sadness.,UK,Facebook
+713,3,logistic,without_hashtags,neutral,positive,Attending a school assembly to stay informed about upcoming events and announcements. Staying connected with school activities.,Canada,Twitter
+718,3,logistic,without_hashtags,neutral,positive,Collaborating on a group project to promote teamwork and shared responsibilities. Group effort in action.,USA,Facebook
+17,4,logistic,without_hashtags,neutral,positive,Reflecting on the past and looking ahead.,USA,Facebook
+28,4,logistic,without_hashtags,neutral,positive,Learning a new language for personal growth.,India,Facebook
+42,4,logistic,without_hashtags,neutral,positive,Planning a garden makeover for spring.,USA,Twitter
+55,4,logistic,without_hashtags,negative,positive,Feeling a sense of fear after watching a thriller movie.,USA,Instagram
+73,4,logistic,without_hashtags,negative,positive,Confusion clouds my mind as I navigate through decisions.,UK,Instagram
+79,4,logistic,without_hashtags,negative,positive,The fear of the unknown is keeping me up at night.,USA,Instagram
+90,4,logistic,without_hashtags,negative,positive,Disappointed with the lack of progress in a personal project.,India,Twitter
+166,4,logistic,without_hashtags,negative,positive,"Overwhelmed by grief, missing a loved one dearly.",Canada,Instagram
+171,4,logistic,without_hashtags,negative,positive,"Boredom sets in, the day feels endlessly dull.",Canada,Twitter
+172,4,logistic,without_hashtags,negative,positive,"Anxiety grips my heart, worry clouds my thoughts.",UK,Instagram
+175,4,logistic,without_hashtags,negative,positive,Envy eats away at me as I see others' prosperity.,Canada,Instagram
+177,4,logistic,without_hashtags,negative,positive,Disgust at the sight of injustice and cruelty.,India,Twitter
+187,4,logistic,without_hashtags,negative,positive,"Helplessness engulfs me, drowning in a sea of problems.",Australia,Instagram
+195,4,logistic,without_hashtags,negative,positive,"Resentment festers, a wound that refuses to heal.",India,Twitter
+197,4,logistic,without_hashtags,negative,positive,"Boredom lingers, a stagnant pool of indifference.",Canada,Facebook
+198,4,logistic,without_hashtags,neutral,positive,"Embarking on a journey of discovery, fueled by curiosity and a thirst for knowledge.",USA,Twitter
+202,4,logistic,without_hashtags,negative,positive,"Gazing at the sunset, a melancholic longing for moments that slip through the fingers of time.",Australia,Instagram
+211,4,logistic,without_hashtags,negative,positive,"Numb to the chaos, emotions locked away, a stoic facade concealing the inner turmoil.",Australia,Instagram
+212,4,logistic,without_hashtags,negative,positive,"Melancholy whispers in the breeze, a silent conversation with the echoes of forgotten dreams.",India,Facebook
+222,4,logistic,without_hashtags,negative,positive,"A melancholic symphony playing in the background, the soundtrack of a wistful heart.",Canada,Twitter
+241,4,logistic,without_hashtags,negative,positive,"Melancholy as a companion, painting the canvas of life with the brushstrokes of wistful yearning.",UK,Facebook
+261,4,logistic,without_hashtags,neutral,positive,"Lost in the symphony of the night, a moonlit serenade that whispers tales of wanderlust and moonlit dreams.",Canada,Twitter
+300,4,logistic,without_hashtags,negative,positive,"Wandering through the desert of loneliness, each step a heavy sigh, mirages of connection shimmering but never materializing.",USA,Twitter
+303,4,logistic,without_hashtags,negative,positive,"Apprehensive steps on the tightrope of uncertainty, a balancing act where the fall seems inevitable, anxiety a constant companion.",UK,Twitter
+318,4,logistic,without_hashtags,negative,positive,"Envious gazes cast upon the podium of success, a bitter pill swallowed, the taste lingering as a constant reminder of unattained heights.",USA,Twitter
+321,4,logistic,without_hashtags,negative,positive,"Bitterness, a bitter chill in the air, freezing moments into icicles of resentment that dangle precariously over the landscape of memory.",UK,Twitter
+325,4,logistic,without_hashtags,negative,positive,"Apprehensive whispers in the wind, a forecast of uncertainty, the mind's weather vane spinning wildly in the storm of doubt.",Canada,Instagram
+371,4,logistic,without_hashtags,neutral,positive,Curiosity piqued by the mysteries of an ancient archaeological site.,Australia,Facebook
+417,4,logistic,without_hashtags,neutral,positive,Drenched in nostalgia while flipping through an old family photo album.,India,Instagram
+452,4,logistic,without_hashtags,negative,positive,"Suffocating in the silence of solitude, where echoes of laughter once thrived.",South Africa,Instagram
+468,4,logistic,without_hashtags,negative,positive,"Swept away by the river of regret, the currents of the past refusing to release.",UK,Instagram
+469,4,logistic,without_hashtags,negative,positive,"Whispers of lost love linger in the attic of the heart, forgotten but not erased.",Australia,Twitter
+496,4,logistic,without_hashtags,neutral,positive,"Wandering through the historical streets of Kyoto, each step a journey into the heart of Japan's traditions.",Japan,Twitter
+525,4,logistic,without_hashtags,neutral,positive,"Drenched in confetti at a Katy Perry concert, a kaleidoscope of colors igniting the night sky.",USA,Instagram
+531,4,logistic,without_hashtags,neutral,positive,"Swaying to the reggae vibes of Bob Marley's tribute concert, each chord a journey to Jamaica's soul.",Jamaica,Instagram
+552,4,logistic,without_hashtags,negative,positive,"After a series of defeats, the soccer team faces disappointment, struggling to find the silver lining in a challenging season.",Brazil,Twitter
+556,4,logistic,without_hashtags,negative,positive,"The gymnast's unexpected fall during a routine sparks a wave of sympathy from the audience, highlighting the vulnerability of sports.",Japan,Instagram
+583,4,logistic,without_hashtags,negative,positive,Ran out of snacks during a movie marathon. Crisis level: Emergency! #MovieNightStruggles #TeenProblems,Canada,Instagram
+595,4,logistic,without_hashtags,neutral,positive,Decided to learn a new instrument. Day one: Still trying to figure out how to hold it. #MusicNovice #LearningJourney,UK,Instagram
+658,4,logistic,without_hashtags,neutral,positive,Attempting to break the school record for the longest handstand. Wish me luck!,Canada,Facebook
+662,4,logistic,without_hashtags,negative,positive,Accidentally liked my crush's old photo while stalking their profile. Awkward level: Maximum!,UK,Instagram
+663,4,logistic,without_hashtags,negative,positive,Tried to impress my crush with a smooth conversation. Ended up spilling my drink. Smooth level: Nonexistent!,Canada,Twitter
+676,4,logistic,without_hashtags,negative,positive,Accidentally sent a love letter to the wrong person. Love note fail: Maximum embarrassment!,USA,Facebook
+679,4,logistic,without_hashtags,neutral,positive,Attempting to beat the record for the most consecutive cartwheels. Cartwheel challenge: Underway!,Canada,Twitter
+682,4,logistic,without_hashtags,neutral,positive,Building a time capsule to capture memories for the future. Time-traveling emotions!,Canada,Facebook
+696,4,logistic,without_hashtags,negative,positive,Dealing with unfounded rumors circulating about personal life. Rumors can be hurtful.,UK,Facebook
+698,4,logistic,without_hashtags,negative,positive,Feeling a sense of emptiness after a close friend moves away. Farewells are always sad.,Canada,Instagram
+703,4,logistic,without_hashtags,negative,positive,Experiencing hate comments for expressing personal opinions. Online negativity prevails.,USA,Twitter
+704,4,logistic,without_hashtags,negative,positive,Having a string of bad luck with constant technology malfunctions. Tech troubles galore!,Canada,Instagram
+709,4,logistic,without_hashtags,neutral,positive,Experimenting with a new recipe for a school bake sale. Baking adventures in the kitchen.,USA,Instagram
+10,1,linear_svc,without_hashtags,neutral,positive,Political discussions heating up on the timeline.,USA,Twitter
+19,1,linear_svc,without_hashtags,neutral,positive,Late-night gaming session with friends.,UK,Twitter
+27,1,linear_svc,without_hashtags,neutral,positive,Sunday brunch with friends.,UK,Instagram
+56,1,linear_svc,without_hashtags,negative,positive,Heartbroken after hearing the news about a natural disaster.,India,Facebook
+57,1,linear_svc,without_hashtags,negative,positive,The state of the world's environment is just disgusting.,UK,Twitter
+64,1,linear_svc,without_hashtags,positive,negative,Sending affectionate vibes to all my followers!,USA,Instagram
+71,1,linear_svc,without_hashtags,positive,negative,A bitter experience turned into a valuable lesson.,USA,Facebook
+84,1,linear_svc,without_hashtags,positive,negative,Sending love to all my followers on this beautiful day! ❤️,Australia,Twitter
+167,1,linear_svc,without_hashtags,negative,positive,Loneliness creeps in as the night grows colder.,UK,Facebook
+174,1,linear_svc,without_hashtags,negative,positive,Helplessness sinks in as challenges pile up.,Australia,Twitter
+262,1,linear_svc,without_hashtags,neutral,negative,"Unveiling the layers of curiosity, a labyrinth of questions leading to the treasure troves of undiscovered knowledge.",USA,Instagram
+363,1,linear_svc,without_hashtags,positive,neutral,Enthusiasm for learning new skills and expanding knowledge.,India,Twitter
+471,1,linear_svc,without_hashtags,neutral,negative,"The echoes of solitude, a silent conversation between a soul and its shadows.",Spain,Instagram
+625,1,linear_svc,without_hashtags,neutral,positive,"Attended a vintage car show, reminiscing about the classics that once ruled the roads. Nostalgia in every rev. #VintageCars #ClassicRides",UK,Facebook
+670,1,linear_svc,without_hashtags,negative,positive,Tried a magic trick to impress classmates. Magic fail: Where did that rabbit go?,UK,Instagram
+672,1,linear_svc,without_hashtags,positive,neutral,Attempting to set a new record for the most consecutive hacky sack kicks. Hacky sack skills: Unleashed!,Canada,Instagram
+711,1,linear_svc,without_hashtags,neutral,positive,Attending a school club meeting to explore new interests. Dabbling in extracurricular activities.,UK,Instagram
+717,1,linear_svc,without_hashtags,neutral,positive,Volunteering at a local charity event to give back to the community. Contributing to social causes.,UK,Instagram
+3,2,linear_svc,without_hashtags,negative,positive,Traffic was terrible this morning.,Canada,Twitter
+11,2,linear_svc,without_hashtags,negative,positive,Missing summer vibes and beach days.,Australia,Facebook
+13,2,linear_svc,without_hashtags,negative,positive,Feeling a bit under the weather today.,Canada,Twitter
+23,2,linear_svc,without_hashtags,neutral,positive,Exploring the world of virtual reality.,USA,Facebook
+30,2,linear_svc,without_hashtags,neutral,positive,Reflecting on the importance of mental health.,USA,Twitter
+31,2,linear_svc,without_hashtags,neutral,positive,New painting in progress! 🎨,Canada,Facebook
+36,2,linear_svc,without_hashtags,neutral,positive,Winter sports day at the local park.,Canada,Twitter
+40,2,linear_svc,without_hashtags,neutral,positive,Trying out a new dessert recipe.,Canada,Facebook
+66,2,linear_svc,without_hashtags,negative,positive,Disappointed with the service at a local restaurant.,India,Twitter
+104,2,linear_svc,without_hashtags,negative,positive,Feeling bitter about the unfairness in the workplace.,Canada,Twitter
+149,2,linear_svc,without_hashtags,positive,negative,Feeling a sense of fulfillment after helping others.,Canada,Facebook
+199,2,linear_svc,without_hashtags,neutral,positive,"Lost in the vast sea of information, an indifferent wave in the digital ocean.",Canada,Instagram
+213,2,linear_svc,without_hashtags,neutral,positive,"Stumbling upon an old journal, nostalgia flooding in waves, carrying me to moments long gone.",Canada,Twitter
+218,2,linear_svc,without_hashtags,neutral,positive,"Exploring new horizons with the spark of curiosity, an adventurer in the vast landscape of knowledge.",India,Facebook
+228,2,linear_svc,without_hashtags,neutral,negative,"Indifferent to the noise of the world, a silent observer in the midst of life's cacophony.",India,Instagram
+361,2,linear_svc,without_hashtags,positive,negative,Confidence soars after overcoming public speaking anxiety.,USA,Instagram
+424,2,linear_svc,without_hashtags,negative,positive,"Tears fall like raindrops, mourning the end of a cherished friendship.",UK,Facebook
+464,2,linear_svc,without_hashtags,negative,positive,"In the symphony of grief, each tear is a note, composing a melancholic melody.",Germany,Facebook
+560,2,linear_svc,without_hashtags,negative,positive,"The weightlifter's failed attempt at a personal record results in frustration, highlighting the challenging nature of pushing physical limits.",Germany,Facebook
+561,2,linear_svc,without_hashtags,negative,positive,"In the midst of a soccer match, an unexpected own goal creates a moment of despair for the player, as teammates console and encourage them.",Spain,Twitter
+569,2,linear_svc,without_hashtags,neutral,positive,"Wandering through a historical museum, the history enthusiast becomes immersed in the tales of the past, envisioning bygone eras.",Italy,Twitter
+584,2,linear_svc,without_hashtags,negative,positive,Spent an hour choosing the perfect filter for a selfie. The struggle for that Instagram aesthetic is real. #SelfieQueen #TeenVibes,UK,Facebook
+594,2,linear_svc,without_hashtags,neutral,positive,Caught up on the latest fashion trends and now planning a shopping spree. #Fashionista #TrendyTeen,USA,Twitter
+639,2,linear_svc,without_hashtags,neutral,positive,"Hosted a 'memory lane' evening with old friends, reminiscing about the adventures that shaped our lives. #MemoryLane #SeniorReminiscing",USA,Instagram
+647,2,linear_svc,without_hashtags,neutral,positive,"Started a photography club at school. Capturing moments, one snapshot at a time!",USA,Instagram
+683,2,linear_svc,without_hashtags,negative,positive,Accidentally walked into the wrong classroom on the first day. Classroom mix-up: Awkward start!,USA,Twitter
+706,2,linear_svc,without_hashtags,neutral,positive,Trying out a new study technique for upcoming exams. Exploring different learning strategies.,USA,Instagram
+714,2,linear_svc,without_hashtags,neutral,positive,Exploring a new hobby of photography during free time. Capturing moments through a lens.,UK,Instagram
+715,2,linear_svc,without_hashtags,neutral,positive,Participating in a science fair to showcase a unique experiment. Sharing knowledge with peers.,USA,Facebook
+716,2,linear_svc,without_hashtags,neutral,positive,Attending a workshop on time management to enhance organizational skills. Striving for efficiency.,Canada,Twitter
+719,2,linear_svc,without_hashtags,neutral,positive,Participating in a debate club to enhance critical thinking and communication skills. Intellectual engagement in progress.,Canada,Twitter
+16,3,linear_svc,without_hashtags,neutral,positive,Technology is changing the way we live.,India,Twitter
+46,3,linear_svc,without_hashtags,neutral,positive,Exploring local art galleries this weekend.,USA,Facebook
+95,3,linear_svc,without_hashtags,negative,positive,Bitter experience at the customer service department.,USA,Facebook
+97,3,linear_svc,without_hashtags,negative,positive,Confusion reigns as I try to make sense of recent events.,UK,Instagram
+165,3,linear_svc,without_hashtags,negative,positive,Suffering from despair after another setback.,USA,Twitter
+181,3,linear_svc,without_hashtags,negative,positive,"Jealousy gnaws at my confidence, a toxic emotion.",India,Instagram
+190,3,linear_svc,without_hashtags,negative,positive,Disgust at the corruption that stains society.,UK,Instagram
+209,3,linear_svc,without_hashtags,neutral,positive,"Floating through the day with an air of indifference, detached from the mundane happenings around.",Canada,Facebook
+219,3,linear_svc,without_hashtags,neutral,positive,"Drifting through the day with a nonchalant demeanor, embracing the art of indifference.",UK,Twitter
+329,3,linear_svc,without_hashtags,negative,positive,"Frustrated attempts to untangle the knot of confusion, the threads of understanding slipping further into the labyrinth of miscommunication.",India,Facebook
+330,3,linear_svc,without_hashtags,negative,positive,"Envious eyes locked on the treasure chest of opportunities, a heartache fueled by the desire for keys that seem forever elusive.",USA,Twitter
+351,3,linear_svc,without_hashtags,neutral,positive,Contemplating life's mysteries under the starry night sky.,UK,Twitter
+379,3,linear_svc,without_hashtags,neutral,positive,Pensive contemplation amid the ancient ruins of a forgotten civilization.,Greece,Twitter
+399,3,linear_svc,without_hashtags,neutral,positive,Reflective contemplation amid the ruins of a forgotten era.,Greece,Twitter
+553,3,linear_svc,without_hashtags,negative,positive,"In the tennis tournament, a highly anticipated player experiences a setback, leaving fans in shock and questioning the unforeseen turn of events.",USA,Instagram
+557,3,linear_svc,without_hashtags,negative,positive,"In the golf tournament, a missed crucial putt results in defeat, causing the golfer to reflect on the pressure of high-stakes competition.",USA,Facebook
+581,3,linear_svc,without_hashtags,neutral,positive,"Exploring the historical architecture of an ancient city, the traveler is transported to a bygone era, where each monument whispers tales of the past.",Greece,Twitter
+585,3,linear_svc,without_hashtags,negative,positive,Lost my headphones again. How do they vanish into thin air? #HeadphoneMystery #TeenLife,USA,Twitter
+587,3,linear_svc,without_hashtags,negative,positive,"Got dressed for the day, then remembered it's Saturday. Oops. #WeekendVibes #TeenStruggles",USA,Facebook
+590,3,linear_svc,without_hashtags,negative,positive,"Staring at the clock in class, waiting for the bell to ring like it's the most exciting event of the day. #ClassCountdown #TeenLife",USA,Facebook
+603,3,linear_svc,without_hashtags,neutral,positive,Started a blog about random thoughts and musings. Blogging is the new diary. #BloggerLife #TeenBlogger,Canada,Twitter
+661,3,linear_svc,without_hashtags,negative,positive,"Spent hours on a TikTok dance, only to realize I have two left feet. Dance fail: Unleashed!",USA,Facebook
+669,3,linear_svc,without_hashtags,negative,positive,Accidentally sent a text meant for a friend to the class group chat. Texting fail: Oops moment!,USA,Twitter
+699,3,linear_svc,without_hashtags,negative,positive,Facing rejection from a dream college. Disheartened but determined to explore other paths.,UK,Facebook
+702,3,linear_svc,without_hashtags,negative,positive,Feeling a sense of despair after a major project failure. Hard work didn't pay off this time.,UK,Facebook
+713,3,linear_svc,without_hashtags,neutral,positive,Attending a school assembly to stay informed about upcoming events and announcements. Staying connected with school activities.,Canada,Twitter
+718,3,linear_svc,without_hashtags,neutral,positive,Collaborating on a group project to promote teamwork and shared responsibilities. Group effort in action.,USA,Facebook
+17,4,linear_svc,without_hashtags,neutral,positive,Reflecting on the past and looking ahead.,USA,Facebook
+28,4,linear_svc,without_hashtags,neutral,positive,Learning a new language for personal growth.,India,Facebook
+42,4,linear_svc,without_hashtags,neutral,positive,Planning a garden makeover for spring.,USA,Twitter
+55,4,linear_svc,without_hashtags,negative,positive,Feeling a sense of fear after watching a thriller movie.,USA,Instagram
+61,4,linear_svc,without_hashtags,positive,negative,An amusing incident brightened up my day!,UK,Instagram
+90,4,linear_svc,without_hashtags,negative,positive,Disappointed with the lack of progress in a personal project.,India,Twitter
+177,4,linear_svc,without_hashtags,negative,positive,Disgust at the sight of injustice and cruelty.,India,Twitter
+198,4,linear_svc,without_hashtags,neutral,positive,"Embarking on a journey of discovery, fueled by curiosity and a thirst for knowledge.",USA,Twitter
+202,4,linear_svc,without_hashtags,negative,positive,"Gazing at the sunset, a melancholic longing for moments that slip through the fingers of time.",Australia,Instagram
+211,4,linear_svc,without_hashtags,negative,positive,"Numb to the chaos, emotions locked away, a stoic facade concealing the inner turmoil.",Australia,Instagram
+212,4,linear_svc,without_hashtags,negative,neutral,"Melancholy whispers in the breeze, a silent conversation with the echoes of forgotten dreams.",India,Facebook
+222,4,linear_svc,without_hashtags,negative,positive,"A melancholic symphony playing in the background, the soundtrack of a wistful heart.",Canada,Twitter
+241,4,linear_svc,without_hashtags,negative,positive,"Melancholy as a companion, painting the canvas of life with the brushstrokes of wistful yearning.",UK,Facebook
+261,4,linear_svc,without_hashtags,neutral,positive,"Lost in the symphony of the night, a moonlit serenade that whispers tales of wanderlust and moonlit dreams.",Canada,Twitter
+468,4,linear_svc,without_hashtags,negative,positive,"Swept away by the river of regret, the currents of the past refusing to release.",UK,Instagram
+496,4,linear_svc,without_hashtags,neutral,positive,"Wandering through the historical streets of Kyoto, each step a journey into the heart of Japan's traditions.",Japan,Twitter
+525,4,linear_svc,without_hashtags,neutral,positive,"Drenched in confetti at a Katy Perry concert, a kaleidoscope of colors igniting the night sky.",USA,Instagram
+531,4,linear_svc,without_hashtags,neutral,positive,"Swaying to the reggae vibes of Bob Marley's tribute concert, each chord a journey to Jamaica's soul.",Jamaica,Instagram
+552,4,linear_svc,without_hashtags,negative,positive,"After a series of defeats, the soccer team faces disappointment, struggling to find the silver lining in a challenging season.",Brazil,Twitter
+556,4,linear_svc,without_hashtags,negative,positive,"The gymnast's unexpected fall during a routine sparks a wave of sympathy from the audience, highlighting the vulnerability of sports.",Japan,Instagram
+583,4,linear_svc,without_hashtags,negative,positive,Ran out of snacks during a movie marathon. Crisis level: Emergency! #MovieNightStruggles #TeenProblems,Canada,Instagram
+595,4,linear_svc,without_hashtags,neutral,positive,Decided to learn a new instrument. Day one: Still trying to figure out how to hold it. #MusicNovice #LearningJourney,UK,Instagram
+626,4,linear_svc,without_hashtags,positive,negative,"Started a community garden, growing not just plants but friendships too. Green thumbs unite! #CommunityGarden #SeniorGardener",Canada,Twitter
+653,4,linear_svc,without_hashtags,positive,negative,Spent hours perfecting a chemistry experiment. Mixing potions like a wizard!,UK,Instagram
+658,4,linear_svc,without_hashtags,neutral,positive,Attempting to break the school record for the longest handstand. Wish me luck!,Canada,Facebook
+662,4,linear_svc,without_hashtags,negative,positive,Accidentally liked my crush's old photo while stalking their profile. Awkward level: Maximum!,UK,Instagram
+663,4,linear_svc,without_hashtags,negative,positive,Tried to impress my crush with a smooth conversation. Ended up spilling my drink. Smooth level: Nonexistent!,Canada,Twitter
+679,4,linear_svc,without_hashtags,neutral,positive,Attempting to beat the record for the most consecutive cartwheels. Cartwheel challenge: Underway!,Canada,Twitter
+682,4,linear_svc,without_hashtags,neutral,positive,Building a time capsule to capture memories for the future. Time-traveling emotions!,Canada,Facebook
+698,4,linear_svc,without_hashtags,negative,positive,Feeling a sense of emptiness after a close friend moves away. Farewells are always sad.,Canada,Instagram
+703,4,linear_svc,without_hashtags,negative,positive,Experiencing hate comments for expressing personal opinions. Online negativity prevails.,USA,Twitter
+709,4,linear_svc,without_hashtags,neutral,positive,Experimenting with a new recipe for a school bake sale. Baking adventures in the kitchen.,USA,Instagram
+10,1,majority,original_text,neutral,positive,Political discussions heating up on the timeline.,USA,Twitter
+19,1,majority,original_text,neutral,positive,Late-night gaming session with friends.,UK,Twitter
+27,1,majority,original_text,neutral,positive,Sunday brunch with friends.,UK,Instagram
+56,1,majority,original_text,negative,positive,Heartbroken after hearing the news about a natural disaster.,India,Facebook
+57,1,majority,original_text,negative,positive,The state of the world's environment is just disgusting.,UK,Twitter
+101,1,majority,original_text,negative,positive,A moment of shame for not speaking up against injustice.,India,Facebook
+167,1,majority,original_text,negative,positive,Loneliness creeps in as the night grows colder.,UK,Facebook
+173,1,majority,original_text,negative,positive,Intimidation by the unknown future ahead.,India,Facebook
+174,1,majority,original_text,negative,positive,Helplessness sinks in as challenges pile up.,Australia,Twitter
+184,1,majority,original_text,negative,positive,"Boredom settles like dust, life feels mundane.",Canada,Instagram
+185,1,majority,original_text,negative,positive,"Anxiety grips my chest, a relentless grip on my thoughts.",UK,Facebook
+208,1,majority,original_text,neutral,positive,"Curiosity leading me down the rabbit hole of knowledge, a perpetual student in life's classroom.",USA,Instagram
+232,1,majority,original_text,neutral,positive,"A journey into the past, flipping through the pages of an old diary, nostalgia taking the lead.",Canada,Facebook
+240,1,majority,original_text,negative,positive,"Wrapped in the cloak of emotional numbness, a shield against the storms of life's turbulence.",Canada,Instagram
+247,1,majority,original_text,neutral,positive,"Fueled by curiosity, venturing into uncharted realms, a fearless explorer of the mysteries of the world.",India,Facebook
+262,1,majority,original_text,neutral,positive,"Unveiling the layers of curiosity, a labyrinth of questions leading to the treasure troves of undiscovered knowledge.",USA,Instagram
+302,1,majority,original_text,negative,positive,"Eyes wide open in the night, fearful shadows dancing on the walls, the mind a prisoner of imagined horrors.",India,Facebook
+305,1,majority,original_text,negative,positive,"Jealousy, a green-eyed monster, lurking in the shadows, casting a dark cloud over the sunshine of others' success.",USA,Facebook
+326,1,majority,original_text,negative,positive,"Overwhelmed by the maze of expectations, a minotaur of pressure lurking in the labyrinth, waiting to devour the spirit of resilience.",USA,Facebook
+423,1,majority,original_text,negative,positive,Numbness sets in as the weight of loneliness grows heavier.,Canada,Twitter
+433,1,majority,original_text,negative,positive,"Painful echoes of a love once cherished, now lost in the abyss of time.",Netherlands,Facebook
+442,1,majority,original_text,negative,positive,"Shattered by the echoes of a shattered dream, fragments of hope scattered.",Australia,Twitter
+445,1,majority,original_text,negative,positive,"A soul adrift in the sea of solitude, waves of loneliness crashing relentlessly.",UK,Twitter
+446,1,majority,original_text,negative,positive,"The bitterness of betrayal, a taste that lingers, staining the palate of trust.",Germany,Instagram
+453,1,majority,original_text,negative,positive,"Haunted by the specter of lost possibilities, a ghost that refuses to fade away.",Spain,Twitter
+467,1,majority,original_text,negative,positive,"Wandering through the cemetery of lost dreams, tombstones marking untold sorrows.",France,Facebook
+471,1,majority,original_text,neutral,positive,"The echoes of solitude, a silent conversation between a soul and its shadows.",Spain,Instagram
+508,1,majority,original_text,neutral,positive,"Exploring the ancient ruins of Angkor Wat, each stone whispering stories of Khmer civilization.",Cambodia,Instagram
+555,1,majority,original_text,negative,positive,"In the midst of a cycling race, a tire blowout leads to frustration for the cyclist, who valiantly tries to overcome the unexpected obstacle.",France,Twitter
+559,1,majority,original_text,negative,positive,"Despite meticulous training, the swimmer faces disappointment as a split-second miscalculation costs them the lead in a crucial race.",Australia,Instagram
+625,1,majority,original_text,neutral,positive,"Attended a vintage car show, reminiscing about the classics that once ruled the roads. Nostalgia in every rev. #VintageCars #ClassicRides",UK,Facebook
+670,1,majority,original_text,negative,positive,Tried a magic trick to impress classmates. Magic fail: Where did that rabbit go?,UK,Instagram
+686,1,majority,original_text,negative,positive,Encountered some mean-spirited comments online. Dealing with online hate is never easy.,Canada,Instagram
+692,1,majority,original_text,negative,positive,Feeling lonely on a Saturday night. Sometimes solitude hits harder than expected.,Canada,Instagram
+695,1,majority,original_text,negative,positive,Missing an important event due to unforeseen circumstances. A day filled with sadness.,Canada,Instagram
+701,1,majority,original_text,negative,positive,Having a bad hair day and feeling self-conscious. Bad hair days can affect confidence.,Canada,Instagram
+711,1,majority,original_text,neutral,positive,Attending a school club meeting to explore new interests. Dabbling in extracurricular activities.,UK,Instagram
+717,1,majority,original_text,neutral,positive,Volunteering at a local charity event to give back to the community. Contributing to social causes.,UK,Instagram
+3,2,majority,original_text,negative,positive,Traffic was terrible this morning.,Canada,Twitter
+11,2,majority,original_text,negative,positive,Missing summer vibes and beach days.,Australia,Facebook
+13,2,majority,original_text,negative,positive,Feeling a bit under the weather today.,Canada,Twitter
+23,2,majority,original_text,neutral,positive,Exploring the world of virtual reality.,USA,Facebook
+30,2,majority,original_text,neutral,positive,Reflecting on the importance of mental health.,USA,Twitter
+31,2,majority,original_text,neutral,positive,New painting in progress! 🎨,Canada,Facebook
+36,2,majority,original_text,neutral,positive,Winter sports day at the local park.,Canada,Twitter
+40,2,majority,original_text,neutral,positive,Trying out a new dessert recipe.,Canada,Facebook
+66,2,majority,original_text,negative,positive,Disappointed with the service at a local restaurant.,India,Twitter
+104,2,majority,original_text,negative,positive,Feeling bitter about the unfairness in the workplace.,Canada,Twitter
+186,2,majority,original_text,negative,positive,"Intimidation by the challenges ahead, fear takes hold.",India,Twitter
+193,2,majority,original_text,negative,positive,"Loneliness echoes in empty spaces, yearning for connection.",Australia,Instagram
+194,2,majority,original_text,negative,positive,"Jealousy poisons my thoughts, resentment brewing within.",USA,Facebook
+196,2,majority,original_text,negative,positive,"Frustration escalates, a thunderstorm of emotions.",UK,Instagram
+199,2,majority,original_text,neutral,positive,"Lost in the vast sea of information, an indifferent wave in the digital ocean.",Canada,Instagram
+213,2,majority,original_text,neutral,positive,"Stumbling upon an old journal, nostalgia flooding in waves, carrying me to moments long gone.",Canada,Twitter
+218,2,majority,original_text,neutral,positive,"Exploring new horizons with the spark of curiosity, an adventurer in the vast landscape of knowledge.",India,Facebook
+228,2,majority,original_text,neutral,positive,"Indifferent to the noise of the world, a silent observer in the midst of life's cacophony.",India,Instagram
+229,2,majority,original_text,negative,positive,"Navigating through the labyrinth of thoughts, confusion a constant companion in the maze of ideas.",Australia,Facebook
+298,2,majority,original_text,negative,positive,"Drowning in the abyss of despair, a heart shattered into fragments, lost in the echoing silence of hopelessness.",Canada,Instagram
+299,2,majority,original_text,negative,positive,"Bitterness festering like a venomous vine, entwining the soul in a web of resentment, poisoning the garden of peace.",UK,Facebook
+304,2,majority,original_text,negative,positive,"Overwhelmed by the weight of the world, Atlas with trembling shoulders, each responsibility a boulder in the landscape of exhaustion.",Canada,Instagram
+313,2,majority,original_text,negative,positive,"Bitterness, a bitter aftertaste lingering on the tongue, each word a reminder of wounds that refuse to heal with the passing of time.",India,Instagram
+314,2,majority,original_text,negative,positive,"Overwhelmed by the cacophony of expectations, a drowning soul in the tempest of pressure, struggling to stay afloat.",USA,Facebook
+316,2,majority,original_text,negative,positive,"Devastated by the revelation of betrayal, the trust shattered like fragile glass, leaving shards of pain in its wake.",Canada,Instagram
+322,2,majority,original_text,negative,positive,"Loneliness, a solitary moon in a starless sky, casting a cold glow on the landscape of isolation, where echoes bounce in empty spaces.",USA,Instagram
+327,2,majority,original_text,negative,positive,"Jealousy, a festering wound, the pain intensifying with each glance at the garden of others' achievements, blooming beyond the fence.",UK,Twitter
+343,2,majority,original_text,neutral,positive,Curiosity sparked by exploring a mysterious ancient ruin.,Greece,Facebook
+424,2,majority,original_text,negative,positive,"Tears fall like raindrops, mourning the end of a cherished friendship.",UK,Facebook
+428,2,majority,original_text,negative,positive,"Emotional storm, a whirlwind of sadness engulfs every thought.",India,Instagram
+434,2,majority,original_text,negative,positive,"Heartache deepens, a solitary journey through the abyss of despair.",South Africa,Instagram
+441,2,majority,original_text,negative,positive,"Heart in ruins, the remnants of shattered dreams scattered in the wind.",Brazil,Twitter
+457,2,majority,original_text,negative,positive,"Tears, the currency of grief, spent in the marketplace of lost love and longing.",USA,Facebook
+459,2,majority,original_text,negative,positive,"A soul weathered by the storm of heartbreak, seeking refuge in the calm after.",Brazil,Twitter
+464,2,majority,original_text,negative,positive,"In the symphony of grief, each tear is a note, composing a melancholic melody.",Germany,Facebook
+465,2,majority,original_text,negative,positive,"Betrayal, a venomous serpent slithering through the garden of trust, poisoning roots.",Canada,Instagram
+560,2,majority,original_text,negative,positive,"The weightlifter's failed attempt at a personal record results in frustration, highlighting the challenging nature of pushing physical limits.",Germany,Facebook
+561,2,majority,original_text,negative,positive,"In the midst of a soccer match, an unexpected own goal creates a moment of despair for the player, as teammates console and encourage them.",Spain,Twitter
+569,2,majority,original_text,neutral,positive,"Wandering through a historical museum, the history enthusiast becomes immersed in the tales of the past, envisioning bygone eras.",Italy,Twitter
+584,2,majority,original_text,negative,positive,Spent an hour choosing the perfect filter for a selfie. The struggle for that Instagram aesthetic is real. #SelfieQueen #TeenVibes,UK,Facebook
+594,2,majority,original_text,neutral,positive,Caught up on the latest fashion trends and now planning a shopping spree. #Fashionista #TrendyTeen,USA,Twitter
+639,2,majority,original_text,neutral,positive,"Hosted a 'memory lane' evening with old friends, reminiscing about the adventures that shaped our lives. #MemoryLane #SeniorReminiscing",USA,Instagram
+647,2,majority,original_text,neutral,positive,"Started a photography club at school. Capturing moments, one snapshot at a time!",USA,Instagram
+683,2,majority,original_text,negative,positive,Accidentally walked into the wrong classroom on the first day. Classroom mix-up: Awkward start!,USA,Twitter
+697,2,majority,original_text,negative,positive,Got a flat tire on the way to an important meeting. Talk about a series of bad events!,USA,Twitter
+700,2,majority,original_text,negative,positive,Encountering online toxicity during a gaming session. Hateful comments can ruin the fun.,USA,Twitter
+706,2,majority,original_text,neutral,positive,Trying out a new study technique for upcoming exams. Exploring different learning strategies.,USA,Instagram
+714,2,majority,original_text,neutral,positive,Exploring a new hobby of photography during free time. Capturing moments through a lens.,UK,Instagram
+715,2,majority,original_text,neutral,positive,Participating in a science fair to showcase a unique experiment. Sharing knowledge with peers.,USA,Facebook
+716,2,majority,original_text,neutral,positive,Attending a workshop on time management to enhance organizational skills. Striving for efficiency.,Canada,Twitter
+719,2,majority,original_text,neutral,positive,Participating in a debate club to enhance critical thinking and communication skills. Intellectual engagement in progress.,Canada,Twitter
+16,3,majority,original_text,neutral,positive,Technology is changing the way we live.,India,Twitter
+21,3,majority,original_text,negative,positive,Winter blues got me feeling low.,USA,Instagram
+46,3,majority,original_text,neutral,positive,Exploring local art galleries this weekend.,USA,Facebook
+48,3,majority,original_text,neutral,positive,Attending a virtual reality meetup.,India,Twitter
+54,3,majority,original_text,negative,positive,Can't believe the injustice happening in our society.,Canada,Twitter
+95,3,majority,original_text,negative,positive,Bitter experience at the customer service department.,USA,Facebook
+97,3,majority,original_text,negative,positive,Confusion reigns as I try to make sense of recent events.,UK,Instagram
+106,3,majority,original_text,negative,positive,Confusion surrounds me as I navigate through life's choices.,USA,Instagram
+110,3,majority,original_text,negative,positive,Shame for not being true to my values in a difficult situation.,UK,Twitter
+165,3,majority,original_text,negative,positive,Suffering from despair after another setback.,USA,Twitter
+169,3,majority,original_text,negative,positive,Resentment building up over past betrayals.,Australia,Instagram
+176,3,majority,original_text,negative,positive,Regret over missed opportunities haunts my thoughts.,UK,Facebook
+179,3,majority,original_text,negative,positive,"Grief weighs heavy, tears a constant companion.",Canada,Facebook
+180,3,majority,original_text,negative,positive,"Loneliness in a crowded room, a silent cry for connection.",UK,Twitter
+181,3,majority,original_text,negative,positive,"Jealousy gnaws at my confidence, a toxic emotion.",India,Instagram
+183,3,majority,original_text,negative,positive,"Frustration boils over, a volcanic eruption of emotions.",USA,Twitter
+188,3,majority,original_text,negative,positive,"Envy poisons my thoughts, coveting others' success.",Canada,Facebook
+190,3,majority,original_text,negative,positive,Disgust at the corruption that stains society.,UK,Instagram
+200,3,majority,original_text,negative,positive,"The complex puzzle of life leaves me in a state of perpetual confusion, seeking answers in the chaos.",UK,Facebook
+209,3,majority,original_text,neutral,positive,"Floating through the day with an air of indifference, detached from the mundane happenings around.",Canada,Facebook
+219,3,majority,original_text,neutral,positive,"Drifting through the day with a nonchalant demeanor, embracing the art of indifference.",UK,Twitter
+220,3,majority,original_text,negative,positive,"Wrestling with thoughts, a perplexed mind lost in the labyrinth of life's complexities.",Australia,Instagram
+221,3,majority,original_text,negative,positive,"Immersed in a state of emotional numbness, a shield against the storm of daily struggles.",USA,Facebook
+237,3,majority,original_text,neutral,positive,"Curiosity driving the exploration of the unknown, a seeker of knowledge in uncharted territories.",UK,Instagram
+239,3,majority,original_text,negative,positive,"Lost in the labyrinth of thoughts, confusion casting shadows on the quest for clarity.",Australia,Twitter
+301,3,majority,original_text,negative,positive,"Yearning for a touch that's not there, echoes of a distant warmth haunting the heart in the cold embrace of solitude.",Australia,Instagram
+308,3,majority,original_text,negative,positive,"Envious eyes fixated on the gilded prize, a heartache fueled by the painful desire for possessions that seem forever out of reach.",USA,Facebook
+324,3,majority,original_text,negative,positive,"Fearful eyes scanning the shadows, a prisoner of the night, terrorized by the lurking monsters born from the mind's darkest corners.",India,Twitter
+329,3,majority,original_text,negative,positive,"Frustrated attempts to untangle the knot of confusion, the threads of understanding slipping further into the labyrinth of miscommunication.",India,Facebook
+330,3,majority,original_text,negative,positive,"Envious eyes locked on the treasure chest of opportunities, a heartache fueled by the desire for keys that seem forever elusive.",USA,Twitter
+336,3,majority,original_text,neutral,positive,Nostalgia hits while flipping through an old photo album.,UK,Facebook
+351,3,majority,original_text,neutral,positive,Contemplating life's mysteries under the starry night sky.,UK,Twitter
+379,3,majority,original_text,neutral,positive,Pensive contemplation amid the ancient ruins of a forgotten civilization.,Greece,Twitter
+399,3,majority,original_text,neutral,positive,Reflective contemplation amid the ruins of a forgotten era.,Greece,Twitter
+412,3,majority,original_text,neutral,positive,Curiosity awakened by the mysteries of an ancient archaeological site.,Australia,Instagram
+422,3,majority,original_text,negative,positive,Drowning in sorrow as memories of lost love resurface.,USA,Instagram
+426,3,majority,original_text,negative,positive,"Shattered by betrayal, trust crumbles like fragile glass.",Germany,Twitter
+427,3,majority,original_text,negative,positive,"Aching heart, the symphony of pain plays in the silence of solitude.",Brazil,Facebook
+435,3,majority,original_text,negative,positive,"Melancholy lingers, a bittersweet serenade in the quietude of solitude.",UK,Twitter
+437,3,majority,original_text,negative,positive,"Emotional exhaustion, the weight of the world crushing weary shoulders.",Canada,Instagram
+439,3,majority,original_text,negative,positive,"Darkness descends, engulfing the soul in the shadows of despair.",USA,Facebook
+448,3,majority,original_text,negative,positive,"Sinking like a stone in the ocean of heartbreak, each ripple a sigh of despair.",France,Twitter
+449,3,majority,original_text,negative,positive,"Tears, the ink staining the pages of a journal, a testament to silent grief.",India,Instagram
+456,3,majority,original_text,negative,positive,"In the garden of broken dreams, petals fall, a silent testimony to shattered hopes.",UK,Twitter
+462,3,majority,original_text,negative,positive,"In the void of heartache, echoes of a love song play, each note a pang of longing.",Japan,Instagram
+553,3,majority,original_text,negative,positive,"In the tennis tournament, a highly anticipated player experiences a setback, leaving fans in shock and questioning the unforeseen turn of events.",USA,Instagram
+557,3,majority,original_text,negative,positive,"In the golf tournament, a missed crucial putt results in defeat, causing the golfer to reflect on the pressure of high-stakes competition.",USA,Facebook
+581,3,majority,original_text,neutral,positive,"Exploring the historical architecture of an ancient city, the traveler is transported to a bygone era, where each monument whispers tales of the past.",Greece,Twitter
+585,3,majority,original_text,negative,positive,Lost my headphones again. How do they vanish into thin air? #HeadphoneMystery #TeenLife,USA,Twitter
+587,3,majority,original_text,negative,positive,"Got dressed for the day, then remembered it's Saturday. Oops. #WeekendVibes #TeenStruggles",USA,Facebook
+590,3,majority,original_text,negative,positive,"Staring at the clock in class, waiting for the bell to ring like it's the most exciting event of the day. #ClassCountdown #TeenLife",USA,Facebook
+603,3,majority,original_text,neutral,positive,Started a blog about random thoughts and musings. Blogging is the new diary. #BloggerLife #TeenBlogger,Canada,Twitter
+661,3,majority,original_text,negative,positive,"Spent hours on a TikTok dance, only to realize I have two left feet. Dance fail: Unleashed!",USA,Facebook
+669,3,majority,original_text,negative,positive,Accidentally sent a text meant for a friend to the class group chat. Texting fail: Oops moment!,USA,Twitter
+687,3,majority,original_text,negative,positive,Had a bad day at school. Everything seems to be going wrong.,UK,Facebook
+688,3,majority,original_text,negative,positive,Feeling down after not making the sports team. Disappointment lingers.,USA,Twitter
+691,3,majority,original_text,negative,positive,Dealing with a personal setback. Sometimes life throws unexpected challenges.,USA,Twitter
+699,3,majority,original_text,negative,positive,Facing rejection from a dream college. Disheartened but determined to explore other paths.,UK,Facebook
+702,3,majority,original_text,negative,positive,Feeling a sense of despair after a major project failure. Hard work didn't pay off this time.,UK,Facebook
+705,3,majority,original_text,negative,positive,Missing out on a long-anticipated event due to unexpected circumstances. A day filled with sadness.,UK,Facebook
+713,3,majority,original_text,neutral,positive,Attending a school assembly to stay informed about upcoming events and announcements. Staying connected with school activities.,Canada,Twitter
+718,3,majority,original_text,neutral,positive,Collaborating on a group project to promote teamwork and shared responsibilities. Group effort in action.,USA,Facebook
+17,4,majority,original_text,neutral,positive,Reflecting on the past and looking ahead.,USA,Facebook
+28,4,majority,original_text,neutral,positive,Learning a new language for personal growth.,India,Facebook
+42,4,majority,original_text,neutral,positive,Planning a garden makeover for spring.,USA,Twitter
+55,4,majority,original_text,negative,positive,Feeling a sense of fear after watching a thriller movie.,USA,Instagram
+73,4,majority,original_text,negative,positive,Confusion clouds my mind as I navigate through decisions.,UK,Instagram
+77,4,majority,original_text,negative,positive,A moment of shame for not standing up against injustice.,India,Facebook
+79,4,majority,original_text,negative,positive,The fear of the unknown is keeping me up at night.,USA,Instagram
+90,4,majority,original_text,negative,positive,Disappointed with the lack of progress in a personal project.,India,Twitter
+166,4,majority,original_text,negative,positive,"Overwhelmed by grief, missing a loved one dearly.",Canada,Instagram
+168,4,majority,original_text,negative,positive,Jealousy consumes me as I witness others' success.,India,Twitter
+171,4,majority,original_text,negative,positive,"Boredom sets in, the day feels endlessly dull.",Canada,Twitter
+172,4,majority,original_text,negative,positive,"Anxiety grips my heart, worry clouds my thoughts.",UK,Instagram
+175,4,majority,original_text,negative,positive,Envy eats away at me as I see others' prosperity.,Canada,Instagram
+177,4,majority,original_text,negative,positive,Disgust at the sight of injustice and cruelty.,India,Twitter
+187,4,majority,original_text,negative,positive,"Helplessness engulfs me, drowning in a sea of problems.",Australia,Instagram
+195,4,majority,original_text,negative,positive,"Resentment festers, a wound that refuses to heal.",India,Twitter
+197,4,majority,original_text,negative,positive,"Boredom lingers, a stagnant pool of indifference.",Canada,Facebook
+198,4,majority,original_text,neutral,positive,"Embarking on a journey of discovery, fueled by curiosity and a thirst for knowledge.",USA,Twitter
+202,4,majority,original_text,negative,positive,"Gazing at the sunset, a melancholic longing for moments that slip through the fingers of time.",Australia,Instagram
+211,4,majority,original_text,negative,positive,"Numb to the chaos, emotions locked away, a stoic facade concealing the inner turmoil.",Australia,Instagram
+212,4,majority,original_text,negative,positive,"Melancholy whispers in the breeze, a silent conversation with the echoes of forgotten dreams.",India,Facebook
+222,4,majority,original_text,negative,positive,"A melancholic symphony playing in the background, the soundtrack of a wistful heart.",Canada,Twitter
+241,4,majority,original_text,negative,positive,"Melancholy as a companion, painting the canvas of life with the brushstrokes of wistful yearning.",UK,Facebook
+261,4,majority,original_text,neutral,positive,"Lost in the symphony of the night, a moonlit serenade that whispers tales of wanderlust and moonlit dreams.",Canada,Twitter
+300,4,majority,original_text,negative,positive,"Wandering through the desert of loneliness, each step a heavy sigh, mirages of connection shimmering but never materializing.",USA,Twitter
+303,4,majority,original_text,negative,positive,"Apprehensive steps on the tightrope of uncertainty, a balancing act where the fall seems inevitable, anxiety a constant companion.",UK,Twitter
+311,4,majority,original_text,negative,positive,"Loneliness, a silent companion in the night, the only echo in the chamber of solitude, a heart's solitary nocturne.",Australia,Facebook
+318,4,majority,original_text,negative,positive,"Envious gazes cast upon the podium of success, a bitter pill swallowed, the taste lingering as a constant reminder of unattained heights.",USA,Twitter
+320,4,majority,original_text,negative,positive,"Despair like a heavy fog, enveloping every thought, blurring the path ahead, a journey in the labyrinth of utter hopelessness.",Canada,Facebook
+321,4,majority,original_text,negative,positive,"Bitterness, a bitter chill in the air, freezing moments into icicles of resentment that dangle precariously over the landscape of memory.",UK,Twitter
+325,4,majority,original_text,negative,positive,"Apprehensive whispers in the wind, a forecast of uncertainty, the mind's weather vane spinning wildly in the storm of doubt.",Canada,Instagram
+371,4,majority,original_text,neutral,positive,Curiosity piqued by the mysteries of an ancient archaeological site.,Australia,Facebook
+417,4,majority,original_text,neutral,positive,Drenched in nostalgia while flipping through an old family photo album.,India,Instagram
+432,4,majority,original_text,negative,positive,"Soul-crushing disappointment, hopes shattered like fragile glass.",Spain,Twitter
+450,4,majority,original_text,negative,positive,"In the wasteland of lost trust, the echoes of broken promises reverberate.",Italy,Facebook
+452,4,majority,original_text,negative,positive,"Suffocating in the silence of solitude, where echoes of laughter once thrived.",South Africa,Instagram
+461,4,majority,original_text,negative,positive,"Like a withered rose in the garden of love, petals fall, a silent surrender to time.",France,Instagram
+468,4,majority,original_text,negative,positive,"Swept away by the river of regret, the currents of the past refusing to release.",UK,Instagram
+469,4,majority,original_text,negative,positive,"Whispers of lost love linger in the attic of the heart, forgotten but not erased.",Australia,Twitter
+496,4,majority,original_text,neutral,positive,"Wandering through the historical streets of Kyoto, each step a journey into the heart of Japan's traditions.",Japan,Twitter
+525,4,majority,original_text,neutral,positive,"Drenched in confetti at a Katy Perry concert, a kaleidoscope of colors igniting the night sky.",USA,Instagram
+531,4,majority,original_text,neutral,positive,"Swaying to the reggae vibes of Bob Marley's tribute concert, each chord a journey to Jamaica's soul.",Jamaica,Instagram
+552,4,majority,original_text,negative,positive,"After a series of defeats, the soccer team faces disappointment, struggling to find the silver lining in a challenging season.",Brazil,Twitter
+556,4,majority,original_text,negative,positive,"The gymnast's unexpected fall during a routine sparks a wave of sympathy from the audience, highlighting the vulnerability of sports.",Japan,Instagram
+583,4,majority,original_text,negative,positive,Ran out of snacks during a movie marathon. Crisis level: Emergency! #MovieNightStruggles #TeenProblems,Canada,Instagram
+595,4,majority,original_text,neutral,positive,Decided to learn a new instrument. Day one: Still trying to figure out how to hold it. #MusicNovice #LearningJourney,UK,Instagram
+658,4,majority,original_text,neutral,positive,Attempting to break the school record for the longest handstand. Wish me luck!,Canada,Facebook
+662,4,majority,original_text,negative,positive,Accidentally liked my crush's old photo while stalking their profile. Awkward level: Maximum!,UK,Instagram
+663,4,majority,original_text,negative,positive,Tried to impress my crush with a smooth conversation. Ended up spilling my drink. Smooth level: Nonexistent!,Canada,Twitter
+676,4,majority,original_text,negative,positive,Accidentally sent a love letter to the wrong person. Love note fail: Maximum embarrassment!,USA,Facebook
+679,4,majority,original_text,neutral,positive,Attempting to beat the record for the most consecutive cartwheels. Cartwheel challenge: Underway!,Canada,Twitter
+682,4,majority,original_text,neutral,positive,Building a time capsule to capture memories for the future. Time-traveling emotions!,Canada,Facebook
+696,4,majority,original_text,negative,positive,Dealing with unfounded rumors circulating about personal life. Rumors can be hurtful.,UK,Facebook
+698,4,majority,original_text,negative,positive,Feeling a sense of emptiness after a close friend moves away. Farewells are always sad.,Canada,Instagram
+703,4,majority,original_text,negative,positive,Experiencing hate comments for expressing personal opinions. Online negativity prevails.,USA,Twitter
+704,4,majority,original_text,negative,positive,Having a string of bad luck with constant technology malfunctions. Tech troubles galore!,Canada,Instagram
+709,4,majority,original_text,neutral,positive,Experimenting with a new recipe for a school bake sale. Baking adventures in the kitchen.,USA,Instagram
+10,1,logistic,original_text,neutral,positive,Political discussions heating up on the timeline.,USA,Twitter
+19,1,logistic,original_text,neutral,positive,Late-night gaming session with friends.,UK,Twitter
+27,1,logistic,original_text,neutral,positive,Sunday brunch with friends.,UK,Instagram
+56,1,logistic,original_text,negative,positive,Heartbroken after hearing the news about a natural disaster.,India,Facebook
+57,1,logistic,original_text,negative,positive,The state of the world's environment is just disgusting.,UK,Twitter
+167,1,logistic,original_text,negative,positive,Loneliness creeps in as the night grows colder.,UK,Facebook
+173,1,logistic,original_text,negative,positive,Intimidation by the unknown future ahead.,India,Facebook
+174,1,logistic,original_text,negative,positive,Helplessness sinks in as challenges pile up.,Australia,Twitter
+184,1,logistic,original_text,negative,positive,"Boredom settles like dust, life feels mundane.",Canada,Instagram
+208,1,logistic,original_text,neutral,positive,"Curiosity leading me down the rabbit hole of knowledge, a perpetual student in life's classroom.",USA,Instagram
+232,1,logistic,original_text,neutral,positive,"A journey into the past, flipping through the pages of an old diary, nostalgia taking the lead.",Canada,Facebook
+247,1,logistic,original_text,neutral,positive,"Fueled by curiosity, venturing into uncharted realms, a fearless explorer of the mysteries of the world.",India,Facebook
+262,1,logistic,original_text,neutral,positive,"Unveiling the layers of curiosity, a labyrinth of questions leading to the treasure troves of undiscovered knowledge.",USA,Instagram
+302,1,logistic,original_text,negative,positive,"Eyes wide open in the night, fearful shadows dancing on the walls, the mind a prisoner of imagined horrors.",India,Facebook
+326,1,logistic,original_text,negative,positive,"Overwhelmed by the maze of expectations, a minotaur of pressure lurking in the labyrinth, waiting to devour the spirit of resilience.",USA,Facebook
+423,1,logistic,original_text,negative,positive,Numbness sets in as the weight of loneliness grows heavier.,Canada,Twitter
+471,1,logistic,original_text,neutral,negative,"The echoes of solitude, a silent conversation between a soul and its shadows.",Spain,Instagram
+508,1,logistic,original_text,neutral,positive,"Exploring the ancient ruins of Angkor Wat, each stone whispering stories of Khmer civilization.",Cambodia,Instagram
+555,1,logistic,original_text,negative,positive,"In the midst of a cycling race, a tire blowout leads to frustration for the cyclist, who valiantly tries to overcome the unexpected obstacle.",France,Twitter
+559,1,logistic,original_text,negative,positive,"Despite meticulous training, the swimmer faces disappointment as a split-second miscalculation costs them the lead in a crucial race.",Australia,Instagram
+625,1,logistic,original_text,neutral,positive,"Attended a vintage car show, reminiscing about the classics that once ruled the roads. Nostalgia in every rev. #VintageCars #ClassicRides",UK,Facebook
+670,1,logistic,original_text,negative,positive,Tried a magic trick to impress classmates. Magic fail: Where did that rabbit go?,UK,Instagram
+686,1,logistic,original_text,negative,positive,Encountered some mean-spirited comments online. Dealing with online hate is never easy.,Canada,Instagram
+692,1,logistic,original_text,negative,positive,Feeling lonely on a Saturday night. Sometimes solitude hits harder than expected.,Canada,Instagram
+701,1,logistic,original_text,negative,positive,Having a bad hair day and feeling self-conscious. Bad hair days can affect confidence.,Canada,Instagram
+711,1,logistic,original_text,neutral,positive,Attending a school club meeting to explore new interests. Dabbling in extracurricular activities.,UK,Instagram
+717,1,logistic,original_text,neutral,positive,Volunteering at a local charity event to give back to the community. Contributing to social causes.,UK,Instagram
+3,2,logistic,original_text,negative,positive,Traffic was terrible this morning.,Canada,Twitter
+11,2,logistic,original_text,negative,positive,Missing summer vibes and beach days.,Australia,Facebook
+13,2,logistic,original_text,negative,positive,Feeling a bit under the weather today.,Canada,Twitter
+23,2,logistic,original_text,neutral,positive,Exploring the world of virtual reality.,USA,Facebook
+30,2,logistic,original_text,neutral,positive,Reflecting on the importance of mental health.,USA,Twitter
+31,2,logistic,original_text,neutral,positive,New painting in progress! 🎨,Canada,Facebook
+36,2,logistic,original_text,neutral,positive,Winter sports day at the local park.,Canada,Twitter
+40,2,logistic,original_text,neutral,positive,Trying out a new dessert recipe.,Canada,Facebook
+66,2,logistic,original_text,negative,positive,Disappointed with the service at a local restaurant.,India,Twitter
+104,2,logistic,original_text,negative,positive,Feeling bitter about the unfairness in the workplace.,Canada,Twitter
+186,2,logistic,original_text,negative,positive,"Intimidation by the challenges ahead, fear takes hold.",India,Twitter
+196,2,logistic,original_text,negative,positive,"Frustration escalates, a thunderstorm of emotions.",UK,Instagram
+199,2,logistic,original_text,neutral,positive,"Lost in the vast sea of information, an indifferent wave in the digital ocean.",Canada,Instagram
+213,2,logistic,original_text,neutral,positive,"Stumbling upon an old journal, nostalgia flooding in waves, carrying me to moments long gone.",Canada,Twitter
+218,2,logistic,original_text,neutral,positive,"Exploring new horizons with the spark of curiosity, an adventurer in the vast landscape of knowledge.",India,Facebook
+228,2,logistic,original_text,neutral,positive,"Indifferent to the noise of the world, a silent observer in the midst of life's cacophony.",India,Instagram
+299,2,logistic,original_text,negative,positive,"Bitterness festering like a venomous vine, entwining the soul in a web of resentment, poisoning the garden of peace.",UK,Facebook
+304,2,logistic,original_text,negative,positive,"Overwhelmed by the weight of the world, Atlas with trembling shoulders, each responsibility a boulder in the landscape of exhaustion.",Canada,Instagram
+313,2,logistic,original_text,negative,positive,"Bitterness, a bitter aftertaste lingering on the tongue, each word a reminder of wounds that refuse to heal with the passing of time.",India,Instagram
+314,2,logistic,original_text,negative,positive,"Overwhelmed by the cacophony of expectations, a drowning soul in the tempest of pressure, struggling to stay afloat.",USA,Facebook
+322,2,logistic,original_text,negative,positive,"Loneliness, a solitary moon in a starless sky, casting a cold glow on the landscape of isolation, where echoes bounce in empty spaces.",USA,Instagram
+327,2,logistic,original_text,negative,positive,"Jealousy, a festering wound, the pain intensifying with each glance at the garden of others' achievements, blooming beyond the fence.",UK,Twitter
+343,2,logistic,original_text,neutral,positive,Curiosity sparked by exploring a mysterious ancient ruin.,Greece,Facebook
+424,2,logistic,original_text,negative,positive,"Tears fall like raindrops, mourning the end of a cherished friendship.",UK,Facebook
+428,2,logistic,original_text,negative,positive,"Emotional storm, a whirlwind of sadness engulfs every thought.",India,Instagram
+434,2,logistic,original_text,negative,positive,"Heartache deepens, a solitary journey through the abyss of despair.",South Africa,Instagram
+441,2,logistic,original_text,negative,positive,"Heart in ruins, the remnants of shattered dreams scattered in the wind.",Brazil,Twitter
+459,2,logistic,original_text,negative,positive,"A soul weathered by the storm of heartbreak, seeking refuge in the calm after.",Brazil,Twitter
+464,2,logistic,original_text,negative,positive,"In the symphony of grief, each tear is a note, composing a melancholic melody.",Germany,Facebook
+465,2,logistic,original_text,negative,positive,"Betrayal, a venomous serpent slithering through the garden of trust, poisoning roots.",Canada,Instagram
+560,2,logistic,original_text,negative,positive,"The weightlifter's failed attempt at a personal record results in frustration, highlighting the challenging nature of pushing physical limits.",Germany,Facebook
+561,2,logistic,original_text,negative,positive,"In the midst of a soccer match, an unexpected own goal creates a moment of despair for the player, as teammates console and encourage them.",Spain,Twitter
+569,2,logistic,original_text,neutral,positive,"Wandering through a historical museum, the history enthusiast becomes immersed in the tales of the past, envisioning bygone eras.",Italy,Twitter
+584,2,logistic,original_text,negative,positive,Spent an hour choosing the perfect filter for a selfie. The struggle for that Instagram aesthetic is real. #SelfieQueen #TeenVibes,UK,Facebook
+594,2,logistic,original_text,neutral,positive,Caught up on the latest fashion trends and now planning a shopping spree. #Fashionista #TrendyTeen,USA,Twitter
+639,2,logistic,original_text,neutral,positive,"Hosted a 'memory lane' evening with old friends, reminiscing about the adventures that shaped our lives. #MemoryLane #SeniorReminiscing",USA,Instagram
+647,2,logistic,original_text,neutral,positive,"Started a photography club at school. Capturing moments, one snapshot at a time!",USA,Instagram
+683,2,logistic,original_text,negative,positive,Accidentally walked into the wrong classroom on the first day. Classroom mix-up: Awkward start!,USA,Twitter
+697,2,logistic,original_text,negative,positive,Got a flat tire on the way to an important meeting. Talk about a series of bad events!,USA,Twitter
+700,2,logistic,original_text,negative,positive,Encountering online toxicity during a gaming session. Hateful comments can ruin the fun.,USA,Twitter
+706,2,logistic,original_text,neutral,positive,Trying out a new study technique for upcoming exams. Exploring different learning strategies.,USA,Instagram
+714,2,logistic,original_text,neutral,positive,Exploring a new hobby of photography during free time. Capturing moments through a lens.,UK,Instagram
+715,2,logistic,original_text,neutral,positive,Participating in a science fair to showcase a unique experiment. Sharing knowledge with peers.,USA,Facebook
+716,2,logistic,original_text,neutral,positive,Attending a workshop on time management to enhance organizational skills. Striving for efficiency.,Canada,Twitter
+719,2,logistic,original_text,neutral,positive,Participating in a debate club to enhance critical thinking and communication skills. Intellectual engagement in progress.,Canada,Twitter
+16,3,logistic,original_text,neutral,positive,Technology is changing the way we live.,India,Twitter
+21,3,logistic,original_text,negative,positive,Winter blues got me feeling low.,USA,Instagram
+46,3,logistic,original_text,neutral,positive,Exploring local art galleries this weekend.,USA,Facebook
+48,3,logistic,original_text,neutral,positive,Attending a virtual reality meetup.,India,Twitter
+54,3,logistic,original_text,negative,positive,Can't believe the injustice happening in our society.,Canada,Twitter
+95,3,logistic,original_text,negative,positive,Bitter experience at the customer service department.,USA,Facebook
+97,3,logistic,original_text,negative,positive,Confusion reigns as I try to make sense of recent events.,UK,Instagram
+106,3,logistic,original_text,negative,positive,Confusion surrounds me as I navigate through life's choices.,USA,Instagram
+110,3,logistic,original_text,negative,positive,Shame for not being true to my values in a difficult situation.,UK,Twitter
+165,3,logistic,original_text,negative,positive,Suffering from despair after another setback.,USA,Twitter
+169,3,logistic,original_text,negative,positive,Resentment building up over past betrayals.,Australia,Instagram
+176,3,logistic,original_text,negative,positive,Regret over missed opportunities haunts my thoughts.,UK,Facebook
+180,3,logistic,original_text,negative,positive,"Loneliness in a crowded room, a silent cry for connection.",UK,Twitter
+181,3,logistic,original_text,negative,positive,"Jealousy gnaws at my confidence, a toxic emotion.",India,Instagram
+183,3,logistic,original_text,negative,positive,"Frustration boils over, a volcanic eruption of emotions.",USA,Twitter
+190,3,logistic,original_text,negative,positive,Disgust at the corruption that stains society.,UK,Instagram
+200,3,logistic,original_text,negative,positive,"The complex puzzle of life leaves me in a state of perpetual confusion, seeking answers in the chaos.",UK,Facebook
+209,3,logistic,original_text,neutral,positive,"Floating through the day with an air of indifference, detached from the mundane happenings around.",Canada,Facebook
+219,3,logistic,original_text,neutral,positive,"Drifting through the day with a nonchalant demeanor, embracing the art of indifference.",UK,Twitter
+221,3,logistic,original_text,negative,positive,"Immersed in a state of emotional numbness, a shield against the storm of daily struggles.",USA,Facebook
+237,3,logistic,original_text,neutral,positive,"Curiosity driving the exploration of the unknown, a seeker of knowledge in uncharted territories.",UK,Instagram
+308,3,logistic,original_text,negative,positive,"Envious eyes fixated on the gilded prize, a heartache fueled by the painful desire for possessions that seem forever out of reach.",USA,Facebook
+324,3,logistic,original_text,negative,positive,"Fearful eyes scanning the shadows, a prisoner of the night, terrorized by the lurking monsters born from the mind's darkest corners.",India,Twitter
+329,3,logistic,original_text,negative,positive,"Frustrated attempts to untangle the knot of confusion, the threads of understanding slipping further into the labyrinth of miscommunication.",India,Facebook
+330,3,logistic,original_text,negative,positive,"Envious eyes locked on the treasure chest of opportunities, a heartache fueled by the desire for keys that seem forever elusive.",USA,Twitter
+336,3,logistic,original_text,neutral,positive,Nostalgia hits while flipping through an old photo album.,UK,Facebook
+351,3,logistic,original_text,neutral,positive,Contemplating life's mysteries under the starry night sky.,UK,Twitter
+379,3,logistic,original_text,neutral,positive,Pensive contemplation amid the ancient ruins of a forgotten civilization.,Greece,Twitter
+399,3,logistic,original_text,neutral,positive,Reflective contemplation amid the ruins of a forgotten era.,Greece,Twitter
+412,3,logistic,original_text,neutral,positive,Curiosity awakened by the mysteries of an ancient archaeological site.,Australia,Instagram
+427,3,logistic,original_text,negative,positive,"Aching heart, the symphony of pain plays in the silence of solitude.",Brazil,Facebook
+435,3,logistic,original_text,negative,positive,"Melancholy lingers, a bittersweet serenade in the quietude of solitude.",UK,Twitter
+437,3,logistic,original_text,negative,positive,"Emotional exhaustion, the weight of the world crushing weary shoulders.",Canada,Instagram
+439,3,logistic,original_text,negative,positive,"Darkness descends, engulfing the soul in the shadows of despair.",USA,Facebook
+448,3,logistic,original_text,negative,positive,"Sinking like a stone in the ocean of heartbreak, each ripple a sigh of despair.",France,Twitter
+449,3,logistic,original_text,negative,positive,"Tears, the ink staining the pages of a journal, a testament to silent grief.",India,Instagram
+462,3,logistic,original_text,negative,positive,"In the void of heartache, echoes of a love song play, each note a pang of longing.",Japan,Instagram
+553,3,logistic,original_text,negative,positive,"In the tennis tournament, a highly anticipated player experiences a setback, leaving fans in shock and questioning the unforeseen turn of events.",USA,Instagram
+557,3,logistic,original_text,negative,positive,"In the golf tournament, a missed crucial putt results in defeat, causing the golfer to reflect on the pressure of high-stakes competition.",USA,Facebook
+581,3,logistic,original_text,neutral,positive,"Exploring the historical architecture of an ancient city, the traveler is transported to a bygone era, where each monument whispers tales of the past.",Greece,Twitter
+585,3,logistic,original_text,negative,positive,Lost my headphones again. How do they vanish into thin air? #HeadphoneMystery #TeenLife,USA,Twitter
+587,3,logistic,original_text,negative,positive,"Got dressed for the day, then remembered it's Saturday. Oops. #WeekendVibes #TeenStruggles",USA,Facebook
+590,3,logistic,original_text,negative,positive,"Staring at the clock in class, waiting for the bell to ring like it's the most exciting event of the day. #ClassCountdown #TeenLife",USA,Facebook
+603,3,logistic,original_text,neutral,positive,Started a blog about random thoughts and musings. Blogging is the new diary. #BloggerLife #TeenBlogger,Canada,Twitter
+661,3,logistic,original_text,negative,positive,"Spent hours on a TikTok dance, only to realize I have two left feet. Dance fail: Unleashed!",USA,Facebook
+669,3,logistic,original_text,negative,positive,Accidentally sent a text meant for a friend to the class group chat. Texting fail: Oops moment!,USA,Twitter
+687,3,logistic,original_text,negative,positive,Had a bad day at school. Everything seems to be going wrong.,UK,Facebook
+688,3,logistic,original_text,negative,positive,Feeling down after not making the sports team. Disappointment lingers.,USA,Twitter
+691,3,logistic,original_text,negative,positive,Dealing with a personal setback. Sometimes life throws unexpected challenges.,USA,Twitter
+699,3,logistic,original_text,negative,positive,Facing rejection from a dream college. Disheartened but determined to explore other paths.,UK,Facebook
+702,3,logistic,original_text,negative,positive,Feeling a sense of despair after a major project failure. Hard work didn't pay off this time.,UK,Facebook
+705,3,logistic,original_text,negative,positive,Missing out on a long-anticipated event due to unexpected circumstances. A day filled with sadness.,UK,Facebook
+713,3,logistic,original_text,neutral,positive,Attending a school assembly to stay informed about upcoming events and announcements. Staying connected with school activities.,Canada,Twitter
+718,3,logistic,original_text,neutral,positive,Collaborating on a group project to promote teamwork and shared responsibilities. Group effort in action.,USA,Facebook
+17,4,logistic,original_text,neutral,positive,Reflecting on the past and looking ahead.,USA,Facebook
+28,4,logistic,original_text,neutral,positive,Learning a new language for personal growth.,India,Facebook
+42,4,logistic,original_text,neutral,positive,Planning a garden makeover for spring.,USA,Twitter
+55,4,logistic,original_text,negative,positive,Feeling a sense of fear after watching a thriller movie.,USA,Instagram
+73,4,logistic,original_text,negative,positive,Confusion clouds my mind as I navigate through decisions.,UK,Instagram
+79,4,logistic,original_text,negative,positive,The fear of the unknown is keeping me up at night.,USA,Instagram
+90,4,logistic,original_text,negative,positive,Disappointed with the lack of progress in a personal project.,India,Twitter
+166,4,logistic,original_text,negative,positive,"Overwhelmed by grief, missing a loved one dearly.",Canada,Instagram
+171,4,logistic,original_text,negative,positive,"Boredom sets in, the day feels endlessly dull.",Canada,Twitter
+172,4,logistic,original_text,negative,positive,"Anxiety grips my heart, worry clouds my thoughts.",UK,Instagram
+175,4,logistic,original_text,negative,positive,Envy eats away at me as I see others' prosperity.,Canada,Instagram
+177,4,logistic,original_text,negative,positive,Disgust at the sight of injustice and cruelty.,India,Twitter
+187,4,logistic,original_text,negative,positive,"Helplessness engulfs me, drowning in a sea of problems.",Australia,Instagram
+195,4,logistic,original_text,negative,positive,"Resentment festers, a wound that refuses to heal.",India,Twitter
+197,4,logistic,original_text,negative,positive,"Boredom lingers, a stagnant pool of indifference.",Canada,Facebook
+198,4,logistic,original_text,neutral,positive,"Embarking on a journey of discovery, fueled by curiosity and a thirst for knowledge.",USA,Twitter
+202,4,logistic,original_text,negative,positive,"Gazing at the sunset, a melancholic longing for moments that slip through the fingers of time.",Australia,Instagram
+211,4,logistic,original_text,negative,positive,"Numb to the chaos, emotions locked away, a stoic facade concealing the inner turmoil.",Australia,Instagram
+212,4,logistic,original_text,negative,positive,"Melancholy whispers in the breeze, a silent conversation with the echoes of forgotten dreams.",India,Facebook
+222,4,logistic,original_text,negative,positive,"A melancholic symphony playing in the background, the soundtrack of a wistful heart.",Canada,Twitter
+241,4,logistic,original_text,negative,positive,"Melancholy as a companion, painting the canvas of life with the brushstrokes of wistful yearning.",UK,Facebook
+261,4,logistic,original_text,neutral,positive,"Lost in the symphony of the night, a moonlit serenade that whispers tales of wanderlust and moonlit dreams.",Canada,Twitter
+300,4,logistic,original_text,negative,positive,"Wandering through the desert of loneliness, each step a heavy sigh, mirages of connection shimmering but never materializing.",USA,Twitter
+303,4,logistic,original_text,negative,positive,"Apprehensive steps on the tightrope of uncertainty, a balancing act where the fall seems inevitable, anxiety a constant companion.",UK,Twitter
+318,4,logistic,original_text,negative,positive,"Envious gazes cast upon the podium of success, a bitter pill swallowed, the taste lingering as a constant reminder of unattained heights.",USA,Twitter
+321,4,logistic,original_text,negative,positive,"Bitterness, a bitter chill in the air, freezing moments into icicles of resentment that dangle precariously over the landscape of memory.",UK,Twitter
+325,4,logistic,original_text,negative,positive,"Apprehensive whispers in the wind, a forecast of uncertainty, the mind's weather vane spinning wildly in the storm of doubt.",Canada,Instagram
+371,4,logistic,original_text,neutral,positive,Curiosity piqued by the mysteries of an ancient archaeological site.,Australia,Facebook
+417,4,logistic,original_text,neutral,positive,Drenched in nostalgia while flipping through an old family photo album.,India,Instagram
+452,4,logistic,original_text,negative,positive,"Suffocating in the silence of solitude, where echoes of laughter once thrived.",South Africa,Instagram
+468,4,logistic,original_text,negative,positive,"Swept away by the river of regret, the currents of the past refusing to release.",UK,Instagram
+469,4,logistic,original_text,negative,positive,"Whispers of lost love linger in the attic of the heart, forgotten but not erased.",Australia,Twitter
+496,4,logistic,original_text,neutral,positive,"Wandering through the historical streets of Kyoto, each step a journey into the heart of Japan's traditions.",Japan,Twitter
+525,4,logistic,original_text,neutral,positive,"Drenched in confetti at a Katy Perry concert, a kaleidoscope of colors igniting the night sky.",USA,Instagram
+531,4,logistic,original_text,neutral,positive,"Swaying to the reggae vibes of Bob Marley's tribute concert, each chord a journey to Jamaica's soul.",Jamaica,Instagram
+552,4,logistic,original_text,negative,positive,"After a series of defeats, the soccer team faces disappointment, struggling to find the silver lining in a challenging season.",Brazil,Twitter
+556,4,logistic,original_text,negative,positive,"The gymnast's unexpected fall during a routine sparks a wave of sympathy from the audience, highlighting the vulnerability of sports.",Japan,Instagram
+583,4,logistic,original_text,negative,positive,Ran out of snacks during a movie marathon. Crisis level: Emergency! #MovieNightStruggles #TeenProblems,Canada,Instagram
+595,4,logistic,original_text,neutral,positive,Decided to learn a new instrument. Day one: Still trying to figure out how to hold it. #MusicNovice #LearningJourney,UK,Instagram
+658,4,logistic,original_text,neutral,positive,Attempting to break the school record for the longest handstand. Wish me luck!,Canada,Facebook
+662,4,logistic,original_text,negative,positive,Accidentally liked my crush's old photo while stalking their profile. Awkward level: Maximum!,UK,Instagram
+663,4,logistic,original_text,negative,positive,Tried to impress my crush with a smooth conversation. Ended up spilling my drink. Smooth level: Nonexistent!,Canada,Twitter
+676,4,logistic,original_text,negative,positive,Accidentally sent a love letter to the wrong person. Love note fail: Maximum embarrassment!,USA,Facebook
+679,4,logistic,original_text,neutral,positive,Attempting to beat the record for the most consecutive cartwheels. Cartwheel challenge: Underway!,Canada,Twitter
+682,4,logistic,original_text,neutral,positive,Building a time capsule to capture memories for the future. Time-traveling emotions!,Canada,Facebook
+696,4,logistic,original_text,negative,positive,Dealing with unfounded rumors circulating about personal life. Rumors can be hurtful.,UK,Facebook
+698,4,logistic,original_text,negative,positive,Feeling a sense of emptiness after a close friend moves away. Farewells are always sad.,Canada,Instagram
+703,4,logistic,original_text,negative,positive,Experiencing hate comments for expressing personal opinions. Online negativity prevails.,USA,Twitter
+704,4,logistic,original_text,negative,positive,Having a string of bad luck with constant technology malfunctions. Tech troubles galore!,Canada,Instagram
+709,4,logistic,original_text,neutral,positive,Experimenting with a new recipe for a school bake sale. Baking adventures in the kitchen.,USA,Instagram
+10,1,linear_svc,original_text,neutral,positive,Political discussions heating up on the timeline.,USA,Twitter
+19,1,linear_svc,original_text,neutral,positive,Late-night gaming session with friends.,UK,Twitter
+27,1,linear_svc,original_text,neutral,positive,Sunday brunch with friends.,UK,Instagram
+56,1,linear_svc,original_text,negative,positive,Heartbroken after hearing the news about a natural disaster.,India,Facebook
+57,1,linear_svc,original_text,negative,positive,The state of the world's environment is just disgusting.,UK,Twitter
+64,1,linear_svc,original_text,positive,negative,Sending affectionate vibes to all my followers!,USA,Instagram
+71,1,linear_svc,original_text,positive,negative,A bitter experience turned into a valuable lesson.,USA,Facebook
+84,1,linear_svc,original_text,positive,negative,Sending love to all my followers on this beautiful day! ❤️,Australia,Twitter
+167,1,linear_svc,original_text,negative,positive,Loneliness creeps in as the night grows colder.,UK,Facebook
+174,1,linear_svc,original_text,negative,positive,Helplessness sinks in as challenges pile up.,Australia,Twitter
+262,1,linear_svc,original_text,neutral,negative,"Unveiling the layers of curiosity, a labyrinth of questions leading to the treasure troves of undiscovered knowledge.",USA,Instagram
+363,1,linear_svc,original_text,positive,neutral,Enthusiasm for learning new skills and expanding knowledge.,India,Twitter
+471,1,linear_svc,original_text,neutral,negative,"The echoes of solitude, a silent conversation between a soul and its shadows.",Spain,Instagram
+625,1,linear_svc,original_text,neutral,positive,"Attended a vintage car show, reminiscing about the classics that once ruled the roads. Nostalgia in every rev. #VintageCars #ClassicRides",UK,Facebook
+670,1,linear_svc,original_text,negative,positive,Tried a magic trick to impress classmates. Magic fail: Where did that rabbit go?,UK,Instagram
+672,1,linear_svc,original_text,positive,neutral,Attempting to set a new record for the most consecutive hacky sack kicks. Hacky sack skills: Unleashed!,Canada,Instagram
+711,1,linear_svc,original_text,neutral,positive,Attending a school club meeting to explore new interests. Dabbling in extracurricular activities.,UK,Instagram
+717,1,linear_svc,original_text,neutral,positive,Volunteering at a local charity event to give back to the community. Contributing to social causes.,UK,Instagram
+3,2,linear_svc,original_text,negative,positive,Traffic was terrible this morning.,Canada,Twitter
+11,2,linear_svc,original_text,negative,positive,Missing summer vibes and beach days.,Australia,Facebook
+13,2,linear_svc,original_text,negative,positive,Feeling a bit under the weather today.,Canada,Twitter
+23,2,linear_svc,original_text,neutral,positive,Exploring the world of virtual reality.,USA,Facebook
+30,2,linear_svc,original_text,neutral,positive,Reflecting on the importance of mental health.,USA,Twitter
+31,2,linear_svc,original_text,neutral,positive,New painting in progress! 🎨,Canada,Facebook
+36,2,linear_svc,original_text,neutral,positive,Winter sports day at the local park.,Canada,Twitter
+40,2,linear_svc,original_text,neutral,positive,Trying out a new dessert recipe.,Canada,Facebook
+66,2,linear_svc,original_text,negative,positive,Disappointed with the service at a local restaurant.,India,Twitter
+104,2,linear_svc,original_text,negative,positive,Feeling bitter about the unfairness in the workplace.,Canada,Twitter
+149,2,linear_svc,original_text,positive,negative,Feeling a sense of fulfillment after helping others.,Canada,Facebook
+199,2,linear_svc,original_text,neutral,positive,"Lost in the vast sea of information, an indifferent wave in the digital ocean.",Canada,Instagram
+213,2,linear_svc,original_text,neutral,positive,"Stumbling upon an old journal, nostalgia flooding in waves, carrying me to moments long gone.",Canada,Twitter
+218,2,linear_svc,original_text,neutral,positive,"Exploring new horizons with the spark of curiosity, an adventurer in the vast landscape of knowledge.",India,Facebook
+228,2,linear_svc,original_text,neutral,negative,"Indifferent to the noise of the world, a silent observer in the midst of life's cacophony.",India,Instagram
+361,2,linear_svc,original_text,positive,negative,Confidence soars after overcoming public speaking anxiety.,USA,Instagram
+424,2,linear_svc,original_text,negative,positive,"Tears fall like raindrops, mourning the end of a cherished friendship.",UK,Facebook
+464,2,linear_svc,original_text,negative,positive,"In the symphony of grief, each tear is a note, composing a melancholic melody.",Germany,Facebook
+560,2,linear_svc,original_text,negative,positive,"The weightlifter's failed attempt at a personal record results in frustration, highlighting the challenging nature of pushing physical limits.",Germany,Facebook
+561,2,linear_svc,original_text,negative,positive,"In the midst of a soccer match, an unexpected own goal creates a moment of despair for the player, as teammates console and encourage them.",Spain,Twitter
+569,2,linear_svc,original_text,neutral,positive,"Wandering through a historical museum, the history enthusiast becomes immersed in the tales of the past, envisioning bygone eras.",Italy,Twitter
+584,2,linear_svc,original_text,negative,positive,Spent an hour choosing the perfect filter for a selfie. The struggle for that Instagram aesthetic is real. #SelfieQueen #TeenVibes,UK,Facebook
+594,2,linear_svc,original_text,neutral,positive,Caught up on the latest fashion trends and now planning a shopping spree. #Fashionista #TrendyTeen,USA,Twitter
+639,2,linear_svc,original_text,neutral,positive,"Hosted a 'memory lane' evening with old friends, reminiscing about the adventures that shaped our lives. #MemoryLane #SeniorReminiscing",USA,Instagram
+647,2,linear_svc,original_text,neutral,positive,"Started a photography club at school. Capturing moments, one snapshot at a time!",USA,Instagram
+683,2,linear_svc,original_text,negative,positive,Accidentally walked into the wrong classroom on the first day. Classroom mix-up: Awkward start!,USA,Twitter
+706,2,linear_svc,original_text,neutral,positive,Trying out a new study technique for upcoming exams. Exploring different learning strategies.,USA,Instagram
+714,2,linear_svc,original_text,neutral,positive,Exploring a new hobby of photography during free time. Capturing moments through a lens.,UK,Instagram
+715,2,linear_svc,original_text,neutral,positive,Participating in a science fair to showcase a unique experiment. Sharing knowledge with peers.,USA,Facebook
+716,2,linear_svc,original_text,neutral,positive,Attending a workshop on time management to enhance organizational skills. Striving for efficiency.,Canada,Twitter
+719,2,linear_svc,original_text,neutral,positive,Participating in a debate club to enhance critical thinking and communication skills. Intellectual engagement in progress.,Canada,Twitter
+16,3,linear_svc,original_text,neutral,positive,Technology is changing the way we live.,India,Twitter
+21,3,linear_svc,original_text,negative,positive,Winter blues got me feeling low.,USA,Instagram
+46,3,linear_svc,original_text,neutral,positive,Exploring local art galleries this weekend.,USA,Facebook
+95,3,linear_svc,original_text,negative,positive,Bitter experience at the customer service department.,USA,Facebook
+97,3,linear_svc,original_text,negative,positive,Confusion reigns as I try to make sense of recent events.,UK,Instagram
+165,3,linear_svc,original_text,negative,positive,Suffering from despair after another setback.,USA,Twitter
+181,3,linear_svc,original_text,negative,positive,"Jealousy gnaws at my confidence, a toxic emotion.",India,Instagram
+190,3,linear_svc,original_text,negative,positive,Disgust at the corruption that stains society.,UK,Instagram
+209,3,linear_svc,original_text,neutral,positive,"Floating through the day with an air of indifference, detached from the mundane happenings around.",Canada,Facebook
+219,3,linear_svc,original_text,neutral,positive,"Drifting through the day with a nonchalant demeanor, embracing the art of indifference.",UK,Twitter
+308,3,linear_svc,original_text,negative,positive,"Envious eyes fixated on the gilded prize, a heartache fueled by the painful desire for possessions that seem forever out of reach.",USA,Facebook
+329,3,linear_svc,original_text,negative,positive,"Frustrated attempts to untangle the knot of confusion, the threads of understanding slipping further into the labyrinth of miscommunication.",India,Facebook
+330,3,linear_svc,original_text,negative,positive,"Envious eyes locked on the treasure chest of opportunities, a heartache fueled by the desire for keys that seem forever elusive.",USA,Twitter
+351,3,linear_svc,original_text,neutral,positive,Contemplating life's mysteries under the starry night sky.,UK,Twitter
+379,3,linear_svc,original_text,neutral,positive,Pensive contemplation amid the ancient ruins of a forgotten civilization.,Greece,Twitter
+399,3,linear_svc,original_text,neutral,positive,Reflective contemplation amid the ruins of a forgotten era.,Greece,Twitter
+553,3,linear_svc,original_text,negative,positive,"In the tennis tournament, a highly anticipated player experiences a setback, leaving fans in shock and questioning the unforeseen turn of events.",USA,Instagram
+557,3,linear_svc,original_text,negative,positive,"In the golf tournament, a missed crucial putt results in defeat, causing the golfer to reflect on the pressure of high-stakes competition.",USA,Facebook
+581,3,linear_svc,original_text,neutral,positive,"Exploring the historical architecture of an ancient city, the traveler is transported to a bygone era, where each monument whispers tales of the past.",Greece,Twitter
+585,3,linear_svc,original_text,negative,positive,Lost my headphones again. How do they vanish into thin air? #HeadphoneMystery #TeenLife,USA,Twitter
+587,3,linear_svc,original_text,negative,positive,"Got dressed for the day, then remembered it's Saturday. Oops. #WeekendVibes #TeenStruggles",USA,Facebook
+590,3,linear_svc,original_text,negative,positive,"Staring at the clock in class, waiting for the bell to ring like it's the most exciting event of the day. #ClassCountdown #TeenLife",USA,Facebook
+603,3,linear_svc,original_text,neutral,positive,Started a blog about random thoughts and musings. Blogging is the new diary. #BloggerLife #TeenBlogger,Canada,Twitter
+661,3,linear_svc,original_text,negative,positive,"Spent hours on a TikTok dance, only to realize I have two left feet. Dance fail: Unleashed!",USA,Facebook
+669,3,linear_svc,original_text,negative,positive,Accidentally sent a text meant for a friend to the class group chat. Texting fail: Oops moment!,USA,Twitter
+699,3,linear_svc,original_text,negative,positive,Facing rejection from a dream college. Disheartened but determined to explore other paths.,UK,Facebook
+702,3,linear_svc,original_text,negative,positive,Feeling a sense of despair after a major project failure. Hard work didn't pay off this time.,UK,Facebook
+713,3,linear_svc,original_text,neutral,positive,Attending a school assembly to stay informed about upcoming events and announcements. Staying connected with school activities.,Canada,Twitter
+718,3,linear_svc,original_text,neutral,positive,Collaborating on a group project to promote teamwork and shared responsibilities. Group effort in action.,USA,Facebook
+17,4,linear_svc,original_text,neutral,positive,Reflecting on the past and looking ahead.,USA,Facebook
+28,4,linear_svc,original_text,neutral,positive,Learning a new language for personal growth.,India,Facebook
+42,4,linear_svc,original_text,neutral,positive,Planning a garden makeover for spring.,USA,Twitter
+55,4,linear_svc,original_text,negative,positive,Feeling a sense of fear after watching a thriller movie.,USA,Instagram
+61,4,linear_svc,original_text,positive,negative,An amusing incident brightened up my day!,UK,Instagram
+90,4,linear_svc,original_text,negative,positive,Disappointed with the lack of progress in a personal project.,India,Twitter
+177,4,linear_svc,original_text,negative,positive,Disgust at the sight of injustice and cruelty.,India,Twitter
+198,4,linear_svc,original_text,neutral,positive,"Embarking on a journey of discovery, fueled by curiosity and a thirst for knowledge.",USA,Twitter
+202,4,linear_svc,original_text,negative,positive,"Gazing at the sunset, a melancholic longing for moments that slip through the fingers of time.",Australia,Instagram
+211,4,linear_svc,original_text,negative,positive,"Numb to the chaos, emotions locked away, a stoic facade concealing the inner turmoil.",Australia,Instagram
+212,4,linear_svc,original_text,negative,neutral,"Melancholy whispers in the breeze, a silent conversation with the echoes of forgotten dreams.",India,Facebook
+222,4,linear_svc,original_text,negative,positive,"A melancholic symphony playing in the background, the soundtrack of a wistful heart.",Canada,Twitter
+241,4,linear_svc,original_text,negative,positive,"Melancholy as a companion, painting the canvas of life with the brushstrokes of wistful yearning.",UK,Facebook
+261,4,linear_svc,original_text,neutral,positive,"Lost in the symphony of the night, a moonlit serenade that whispers tales of wanderlust and moonlit dreams.",Canada,Twitter
+468,4,linear_svc,original_text,negative,positive,"Swept away by the river of regret, the currents of the past refusing to release.",UK,Instagram
+496,4,linear_svc,original_text,neutral,positive,"Wandering through the historical streets of Kyoto, each step a journey into the heart of Japan's traditions.",Japan,Twitter
+525,4,linear_svc,original_text,neutral,positive,"Drenched in confetti at a Katy Perry concert, a kaleidoscope of colors igniting the night sky.",USA,Instagram
+531,4,linear_svc,original_text,neutral,positive,"Swaying to the reggae vibes of Bob Marley's tribute concert, each chord a journey to Jamaica's soul.",Jamaica,Instagram
+552,4,linear_svc,original_text,negative,positive,"After a series of defeats, the soccer team faces disappointment, struggling to find the silver lining in a challenging season.",Brazil,Twitter
+556,4,linear_svc,original_text,negative,positive,"The gymnast's unexpected fall during a routine sparks a wave of sympathy from the audience, highlighting the vulnerability of sports.",Japan,Instagram
+583,4,linear_svc,original_text,negative,positive,Ran out of snacks during a movie marathon. Crisis level: Emergency! #MovieNightStruggles #TeenProblems,Canada,Instagram
+595,4,linear_svc,original_text,neutral,positive,Decided to learn a new instrument. Day one: Still trying to figure out how to hold it. #MusicNovice #LearningJourney,UK,Instagram
+626,4,linear_svc,original_text,positive,negative,"Started a community garden, growing not just plants but friendships too. Green thumbs unite! #CommunityGarden #SeniorGardener",Canada,Twitter
+653,4,linear_svc,original_text,positive,negative,Spent hours perfecting a chemistry experiment. Mixing potions like a wizard!,UK,Instagram
+658,4,linear_svc,original_text,neutral,positive,Attempting to break the school record for the longest handstand. Wish me luck!,Canada,Facebook
+662,4,linear_svc,original_text,negative,positive,Accidentally liked my crush's old photo while stalking their profile. Awkward level: Maximum!,UK,Instagram
+663,4,linear_svc,original_text,negative,positive,Tried to impress my crush with a smooth conversation. Ended up spilling my drink. Smooth level: Nonexistent!,Canada,Twitter
+679,4,linear_svc,original_text,neutral,positive,Attempting to beat the record for the most consecutive cartwheels. Cartwheel challenge: Underway!,Canada,Twitter
+682,4,linear_svc,original_text,neutral,positive,Building a time capsule to capture memories for the future. Time-traveling emotions!,Canada,Facebook
+698,4,linear_svc,original_text,negative,positive,Feeling a sense of emptiness after a close friend moves away. Farewells are always sad.,Canada,Instagram
+703,4,linear_svc,original_text,negative,positive,Experiencing hate comments for expressing personal opinions. Online negativity prevails.,USA,Twitter
+709,4,linear_svc,original_text,neutral,positive,Experimenting with a new recipe for a school bake sale. Baking adventures in the kitchen.,USA,Instagram

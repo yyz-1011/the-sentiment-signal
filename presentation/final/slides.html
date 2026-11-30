@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Sentiment Signal</title><style>
+:root{font-family:Arial,sans-serif;color:#132829;background:#122c2e;--accent:#236c60}
+*{box-sizing:border-box}body{margin:0;scroll-snap-type:y mandatory}main{max-width:1600px;margin:auto}
+section{position:relative;scroll-snap-align:start;min-height:100vh;padding:7vh 8vw 8vh;background:#f7f5ec;display:flex;flex-direction:column;justify-content:center}
+section:nth-child(2n){background:#eef4ed}.cover{background:#123638;color:#faf5e6}
+h1{font-size:clamp(64px,9vw,150px);line-height:.89;margin:0 0 28px;letter-spacing:-.065em}
+h2{font-size:clamp(31px,4.25vw,66px);margin:0 0 4vh;line-height:1.03;letter-spacing:-.047em;max-width:23ch}
+h3{font-size:clamp(18px,1.8vw,29px);margin:0 0 20px}
+p,li,blockquote{font-size:clamp(17px,2vw,29px);line-height:1.35}
+.coverline{height:6px;width:100px;background:#edb671;margin-bottom:36px}.cover p{margin:0}
+footer{font-size:clamp(12px,1.15vw,18px);color:#456460;margin-top:4vh;max-width:100ch}.cover footer{color:#d5e1d7}
+.split{display:grid;grid-template-columns:1.45fr 1fr;gap:6vw;align-items:center}
+aside{border-left:2px solid #83a99a;padding:0 0 0 3vw}
+aside strong{font-size:clamp(32px,4.3vw,72px);color:#236c60;letter-spacing:-.05em}
+aside p{margin:.25em 0 1em}aside p:last-child{margin-bottom:0}
+.bars{display:grid;gap:12px}.bar{display:grid;grid-template-columns:6.7rem 1fr 8.5rem;align-items:center;gap:13px;font-size:clamp(14px,1.5vw,22px)}
+.bar span{font-variant-numeric:tabular-nums}.track{height:24px;display:flex;background:#dfe8df;overflow:hidden}.track i{height:100%;display:block;background:#236c60}
+.legend{display:flex;align-items:center;gap:10px;margin-bottom:22px;font-size:clamp(16px,1.4vw,23px)}
+.key{width:16px;height:16px;margin-left:12px}.key:first-child{margin-left:0}
+.track .c0,.c0{background:#bd664d}.track .c1,.c1{background:#a6aca3}.track .c2,.c2{background:#236c60}
+.takeaway{margin:4vh 0 0;font-weight:bold}.model{grid-template-columns:1fr 1fr;align-items:start;gap:4vw}.model .bar{grid-template-columns:6.5rem 1fr 3.2rem}
+.matrix{border-collapse:collapse;font-size:clamp(14px,1.55vw,24px);text-align:center}.matrix th,.matrix td{padding:12px 15px;border:1px solid #b0c3b8}.matrix td:nth-child(2),.matrix td:nth-child(3),.matrix td:nth-child(4){background:#fdfcf7}
+.matrix tbody tr:nth-child(1) td:nth-child(2),.matrix tbody tr:nth-child(2) td:nth-child(3),.matrix tbody tr:nth-child(3) td:nth-child(4){background:#236c60;color:white;font-weight:bold}
+blockquote{margin:1em 0;font-size:clamp(16px,1.65vw,25px)}.closing{padding-left:1.4em;max-width:80ch}.closing li{padding-left:.4em;margin-bottom:1em}a{color:#1c675c}
+@media screen and (max-width:800px){section{padding:6vh 5vw}.split{grid-template-columns:1fr;gap:22px}.bar,.model .bar{grid-template-columns:5.5rem 1fr 6.5rem}.track{height:15px}aside{padding-left:16px}.matrix th,.matrix td{padding:7px}}
+@media print{@page{size:13.333in 7.5in;margin:0}main{max-width:none}section{height:7.5in;min-height:7.5in;break-after:page;padding:.62in .83in;-webkit-print-color-adjust:exact;print-color-adjust:exact}section:last-child{break-after:auto}h1{font-size:105px}h2{font-size:48px;margin-bottom:30px}h3{font-size:22px}p,li{font-size:22px}footer{font-size:15px;margin-top:28px}.split{gap:45px}.bar{font-size:17px}.bars{gap:9px}.track{height:20px}.matrix{font-size:17px}.matrix th,.matrix td{padding:10px 12px}}
+</style><main><section class="cover"><div class="coverline"></div><h1>The Sentiment<br>Signal</h1>
+    <p>Country comparisons and text classification<br>in a synthetic social-media sample</p>
+    <footer>Yizhou Yan · Yuwei Zhang · Liwen Xu</footer></section><section><h2>Five country groups account for 84% of posts</h2><div class="split"><div><h3>Posts by country</h3><div class="bars"><div class="bar"><b>USA</b><div class="track"><i style="width:96.842%"></i></div><span>184</span></div><div class="bar"><b>UK</b><div class="track"><i style="width:74.211%"></i></div><span>141</span></div><div class="bar"><b>Canada</b><div class="track"><i style="width:68.947%"></i></div><span>131</span></div><div class="bar"><b>Australia</b><div class="track"><i style="width:36.842%"></i></div><span>70</span></div><div class="bar"><b>India</b><div class="track"><i style="width:35.789%"></i></div><span>68</span></div><div class="bar"><b>Other 27</b><div class="track"><i style="width:61.053%"></i></div><span>116</span></div></div></div><aside><strong>732 → 710</strong><p>Source records to cleaned posts</p><strong>686</strong><p>Classifiable posts · 24 exclusions</p></aside></div><footer>The one Scotland post is grouped with UK. The canonical labels are AI-assisted and team acceptance is recorded under a review assumption.</footer></section><section><h2>Common platform weights shift positive shares little</h2><div class="legend"><span class="key c0"></span>Negative <span class="key c1"></span>Neutral <span class="key c2"></span>Positive</div><div class="bars"><div class="bar"><b>USA</b><div class="track"><i class="polarity c0" style="width:22.7778%" title="22.8%"></i><i class="polarity c1" style="width:12.2222%" title="12.2%"></i><i class="polarity c2" style="width:65.0000%" title="65.0%"></i></div><span>65.0% · n=180</span></div><div class="bar"><b>UK</b><div class="track"><i class="polarity c0" style="width:27.6119%" title="27.6%"></i><i class="polarity c1" style="width:9.7015%" title="9.7%"></i><i class="polarity c2" style="width:62.6866%" title="62.7%"></i></div><span>62.7% · n=134</span></div><div class="bar"><b>Canada</b><div class="track"><i class="polarity c0" style="width:29.3651%" title="29.4%"></i><i class="polarity c1" style="width:14.2857%" title="14.3%"></i><i class="polarity c2" style="width:56.3492%" title="56.3%"></i></div><span>56.3% · n=126</span></div><div class="bar"><b>Australia</b><div class="track"><i class="polarity c0" style="width:33.3333%" title="33.3%"></i><i class="polarity c1" style="width:7.2464%" title="7.2%"></i><i class="polarity c2" style="width:59.4203%" title="59.4%"></i></div><span>59.4% · n=69</span></div><div class="bar"><b>India</b><div class="track"><i class="polarity c0" style="width:35.3846%" title="35.4%"></i><i class="polarity c1" style="width:13.8462%" title="13.8%"></i><i class="polarity c2" style="width:50.7692%" title="50.8%"></i></div><span>50.8% · n=65</span></div></div><p class="takeaway">The largest shift after platform standardization was 1.19 percentage points.</p><footer>Bars use classifiable posts within each country. Labels at right give positive share and the denominator.</footer></section><section><h2>Recorded interactions differed in the USA comparison</h2><div class="split"><div><h3>Mean likes + retweets per post</h3><div class="bars"><div class="bar"><b>USA</b><div class="track"><i style="width:92.778%"></i></div><span>66.80</span></div><div class="bar"><b>Other four</b><div class="track"><i style="width:83.806%"></i></div><span>60.34</span></div></div><p>Holm-adjusted p = 0.0018<br>590 posts after exact-text deduplication</p></div><aside><h3>Positive-share tests</h3><p>2023 vs earlier<br><b>60.29% vs 60.40%</b></p><p>Platform shares<br><b>58.99%–62.50%</b></p><p>Both Holm-adjusted p = 0.8064</p></aside></div><footer>Exploratory within-block permutations. Recorded interactions are counts. The corpus is synthetic.</footer></section><section><h2>Linear SVM led development and the reserved test</h2><div class="split model"><div><h3>Development · 544 posts</h3><div class="bars"><div class="bar"><b>Majority</b><div class="track"><i style="width:25.396%"></i></div><span>0.254</span></div><div class="bar"><b>Logistic</b><div class="track"><i style="width:38.300%"></i></div><span>0.383</span></div><div class="bar"><b>Linear SVM</b><div class="track"><i style="width:64.315%"></i></div><span>0.643</span></div></div></div><div><h3>Reserved test · 142 posts</h3><div class="bars"><div class="bar"><b>Majority</b><div class="track"><i style="width:24.779%"></i></div><span>0.248</span></div><div class="bar"><b>Linear SVM</b><div class="track"><i style="width:65.241%"></i></div><span>0.652</span></div></div></div></div><p class="takeaway">Retaining embedded hashtags changed SVM development macro-F1 by −0.0034.</p><footer>Macro-F1. Development values are means across four grouped folds. The reserved test used the frozen hashtag-stripped model.</footer></section><section><h2>Neutral posts were hardest to classify</h2><div class="split"><div><h3>Reserved test · 142 posts</h3><table class="dataframe matrix">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>negative</th>
+      <th>neutral</th>
+      <th>positive</th>
+    </tr>
+    <tr>
+      <th>Actual ↓ / Predicted →</th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>negative</th>
+      <td>27</td>
+      <td>0</td>
+      <td>16</td>
+    </tr>
+    <tr>
+      <th>neutral</th>
+      <td>2</td>
+      <td>4</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <th>positive</th>
+      <td>2</td>
+      <td>2</td>
+      <td>80</td>
+    </tr>
+  </tbody>
+</table></div><aside><strong>4 of 15</strong><p>Neutral posts correctly classified</p><blockquote>“Just published a new blog post. Check it out!”</blockquote><p>Assigned neutral · predicted positive</p></aside></div><footer>Counts are grouped by assigned label and model prediction. The labels and templates limit what the test can establish.</footer></section><section><h2>What the sample supports</h2><ol class="closing"><li>The five largest country groups show different observed polarity shares. Applying common platform weights moves those shares only slightly.</li><li>Text classification beats majority prediction on the assigned labels. Neutral remains the weakest class.</li><li>External evaluation needs independently documented annotations and new text with less template overlap.</li></ol><p><a href="https://github.com/yyz-1011/the-sentiment-signal">Project repository and evidence</a></p></section></main><script>
+const slides = [...document.querySelectorAll('section')];
+window.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.target.closest('a')) return;
+  const index = slides.reduce((best, slide, i) =>
+    Math.abs(slide.getBoundingClientRect().top) < Math.abs(slides[best].getBoundingClientRect().top) ? i : best, 0);
+  const step = ['ArrowRight','ArrowDown','PageDown',' '].includes(event.key) ? 1 :
+    ['ArrowLeft','ArrowUp','PageUp'].includes(event.key) ? -1 : 0;
+  if (step) {
+    event.preventDefault();
+    slides[Math.max(0, Math.min(slides.length - 1, index + step))].scrollIntoView();
+  }
+});
+</script></html>

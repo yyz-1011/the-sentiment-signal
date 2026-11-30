@@ -1,0 +1,8 @@
+{
+  "source": "4c38dc7cc2a8a06a96c13e989541c024ce31e9ee6af890a5f429fbe1f892ec6a",
+  "reviewed_labels": "02abe947b33926680c7d07c576b537557b2a4f3db68bebceb97772ffea82f10f",
+  "pipeline": "2d4495048de041b21102d82e019e530b25296a77284b7cc08842823097e069c6",
+  "seed": 6074,
+  "scikit_learn": "1.4.1.post1",
+  "input_split_manifest": "d8d9c3769c0755fe35a5fe97c3f600ab9e9c214bf0142052ae6710d4413da35b"
+}
