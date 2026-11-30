@@ -1,0 +1,711 @@
+source_record,reviewed_sentiment,decision_note
+2,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enjoys the beautiful day at the park.
+3,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes the traffic as terrible.
+4,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Praises the workout as amazing.
+5,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses excitement about a getaway.
+6,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports a dinner plan without evaluating it.
+7,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses gratitude.
+8,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes comforting blankets and hot cocoa.
+9,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Recommends the movie as a must-watch.
+10,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports heated political discussion without stating a position or feeling.
+11,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses longing for absent summer experiences.
+12,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Announces a blog post without evaluating it.
+13,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports feeling unwell.
+14,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Calls the places hidden gems, implying appreciation."
+15,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically frames new fitness goals.
+16,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: States that technology changes life without evaluating the change.
+17,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports reflection without clear emotional valence.
+18,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affectionately describes an adopted pet as cute.
+19,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes gaming with friends without an explicit evaluation.
+20,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports conference attendance.
+21,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly reports low mood and winter blues.
+22,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enjoys coffee and a good book.
+23,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports exploring virtual reality without evaluating it.
+24,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Positively frames completed tasks as productive.
+25,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports completing a challenging routine without clearly evaluating the experience.
+26,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates a work milestone.
+27,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports brunch with friends without clear evaluative language.
+28,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: States a language-learning purpose without expressing a feeling.
+29,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates a quiet evening with a good book.
+30,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reflects on mental health without a positive or negative personal evaluation.
+31,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Announces a painting in progress.
+32,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates scenic views anticipated on a road trip.
+33,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly enjoys tea and the sunset.
+34,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses enthusiasm for coding.
+35,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports feeling inspired.
+36,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports a winter sports activity without evaluation.
+37,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Values family time as quality time.
+38,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: States a concert attendance plan.
+39,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports mindfulness practice without describing its effect.
+40,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: States a plan to try a dessert recipe.
+41,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses excitement about a tournament.
+42,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports a garden makeover plan.
+43,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates a friend's birthday.
+44,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports accomplishment after a productive day.
+45,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates a cozy evening and good movie.
+46,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: States an art-gallery visit plan without evaluation.
+47,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes a release from a favorite author.
+48,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports meetup attendance.
+49,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly appreciates nature's beauty.
+50,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affectionately frames a special dinner for loved ones.
+51,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses optimism.
+52,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically anticipates a fitness challenge.
+53,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates scenic cycling trails.
+54,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Condemns social injustice.
+55,negative,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly reports fear after a thriller, without describing enjoyment."
+56,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses heartbreak about a disaster.
+57,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses disgust at environmental conditions.
+58,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly celebrates happiness and achievement.
+59,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enjoys comedy and laughter.
+60,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses love and positive wishes.
+61,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Says an amusing event brightened the day.
+62,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly enjoys a quiet evening.
+63,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires natural beauty and peace.
+64,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses affection toward followers.
+65,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires a breathtaking sunset.
+66,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses disappointment with service.
+67,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Says a friend's gift made the day better.
+68,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames acceptance of challenges as beneficial.
+69,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses adoration for a pet.
+70,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Anticipates a thrilling adventure favorably.
+71,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames a bitter experience as ultimately yielding a valuable lesson.
+72,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes calmness during a busy day.
+73,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes confusion as clouding the mind.
+74,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly anticipates a vacation with excitement.
+75,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Kindness restores faith in humanity.
+76,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses pride in achievement.
+77,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses shame about failing to oppose injustice.
+78,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly reports anger after an argument.
+79,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Fear prevents sleep.
+80,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses sadness about a farewell.
+81,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Condemns corruption with disgust.
+82,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses happiness at a new family member.
+83,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Associates a comedy show with joy.
+84,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Shares love and appreciation of a beautiful day.
+85,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses amusement at a pet.
+86,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly enjoys the trip.
+87,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires volunteers' dedication.
+88,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses affection for family and friends.
+89,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires the beauty of the night sky.
+90,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses disappointment about limited progress.
+91,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Specifies tears of joy at a reunion.
+92,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes acceptance of life's fluctuations.
+93,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses adoration for a rescue puppy.
+94,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Favorably anticipates a much-awaited movie.
+95,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes customer service as a bitter experience.
+96,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes calmness amid daily chaos.
+97,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports confusion when trying to understand events.
+98,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses excitement about a birthday party.
+99,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Says kindness made the day better.
+100,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses pride after completing a challenge.
+101,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses shame about not opposing injustice.
+102,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates diversity as beautiful.
+103,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly anticipates reading with excitement.
+104,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses bitterness about workplace unfairness.
+105,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes calmness through mindfulness.
+106,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes confusion around life choices.
+107,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses excitement about a road trip.
+108,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Kindness restores faith in humanity.
+109,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses pride in accomplishing goals.
+110,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses shame about violating personal values.
+111,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly reports elation from memories.
+112,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes euphoria following victory.
+113,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses contentment and appreciation of nature.
+114,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds inner peace beside a serene lake.
+115,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses gratitude for blessings.
+116,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Hope for a better future dominates despite challenges.
+117,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Feels empowered to help the community.
+118,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Favorably frames charitable support as compassion.
+119,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses tenderness toward loved ones.
+120,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses excitement about an announcement.
+121,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically begins a project.
+122,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses fulfillment after a milestone.
+123,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires a historic landmark's beauty.
+124,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses elation at a reunion.
+125,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses euphoria at a concert.
+126,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses contentment with a quiet Sunday.
+127,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds serenity in a favorite book.
+128,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses gratitude for support.
+129,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses hope about a new journey.
+130,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames learning as empowering.
+131,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses compassionate care for people in need.
+132,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates tenderness and warmth in a cozy evening.
+133,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses excitement about adventure.
+134,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses enthusiasm for creative work.
+135,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses fulfillment after a workout.
+136,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires museum artistry.
+137,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses elation after achieving a goal.
+138,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses elation at a discovery.
+139,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses euphoria about a celebration.
+140,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses contentment with a meal.
+141,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds serenity in peaceful music.
+142,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses gratitude for community support.
+143,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses hope about a business venture.
+144,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames mentoring as empowering.
+145,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Favorably frames community kindness and compassion.
+146,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses tenderness toward a loved one.
+147,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses excitement before a trip.
+148,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses enthusiasm for art.
+149,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds fulfillment in helping others.
+150,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses reverence for historical significance.
+151,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses elation after a fitness milestone.
+152,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses euphoria after a successful launch.
+153,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses contentment in affection.
+154,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds serenity in a beautiful sunset.
+155,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses gratitude for daily joys.
+156,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses hope for personal growth.
+157,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames learning a skill as empowering.
+158,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses compassionate intent in volunteering.
+159,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses tenderness toward a pet.
+160,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses excitement about a festival.
+161,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses enthusiasm for home improvement.
+162,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses fulfillment after completing a puzzle.
+163,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires nature's wonders.
+164,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses elation at a reunion.
+165,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses despair after a setback.
+166,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses grief and longing for a loved one.
+167,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports loneliness and emotional coldness.
+168,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes jealousy as consuming.
+169,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses resentment about betrayal.
+170,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses frustration about obstacles.
+171,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes the day as boring and dull.
+172,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses anxiety and worry.
+173,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Feels intimidated by an unknown future.
+174,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Feels helpless as problems accumulate.
+175,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes envy as eating away at the speaker.
+176,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Is haunted by regret about missed opportunities.
+177,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses disgust toward injustice and cruelty.
+178,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses despair and loss of hope.
+179,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses grief and continual tears.
+180,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes painful loneliness despite company.
+181,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes jealousy as toxic and damaging confidence.
+182,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Resentment is described as damaging relationships.
+183,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports escalating frustration.
+184,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes life as dull and mundane.
+185,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports relentless anxiety.
+186,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly reports fear and intimidation.
+187,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses helplessness amid problems.
+188,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes envy as poisoning thoughts.
+189,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Regrets decisions leading to a painful present.
+190,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses disgust toward corruption.
+191,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes deepening despair.
+192,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses overwhelming grief.
+193,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses loneliness and unmet need for connection.
+194,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes jealousy and resentment as harmful.
+195,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Compares resentment to an unhealed wound.
+196,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes escalating frustration.
+197,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes boredom and stagnation unfavorably.
+198,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses curiosity and a wish to learn without a clear favorable or unfavorable evaluation.
+199,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes detached indifference without a definite emotional evaluation.
+200,negative,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes confusion as a persistent, chaotic burden."
+201,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames numbness as protection against overwhelming emotions.
+202,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses melancholy and longing for lost moments.
+203,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Bittersweet nostalgia contains opposing feelings with no clear dominant polarity.
+204,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly reports conflicting emotions and uncertain decisions.
+205,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes acceptance of life's changes.
+206,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms determination to achieve difficult goals.
+207,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds serenity and a tranquil retreat in nature.
+208,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes intellectual curiosity without clear emotional valence.
+209,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes detachment and indifference without explicit distress or enjoyment.
+210,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes confusion as entanglement and difficulty navigating ideas.
+211,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Emotional numbness conceals explicitly stated inner turmoil.
+212,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses melancholy over forgotten dreams.
+213,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes nostalgia without specifying happiness or sadness.
+214,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly describes conflicting feelings and ambivalence.
+215,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames acceptance of flaws as self-love.
+216,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms overcoming obstacles and realizing dreams.
+217,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes serenity and peaceful refuge by the ocean.
+218,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes curiosity-driven exploration without a definite evaluative stance.
+219,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes nonchalance and indifference without clear valence.
+220,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes a perplexed mind wrestling with complexities.
+221,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames emotional numbness against ongoing daily struggles.
+222,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses melancholy and wistfulness.
+223,exclude,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Nostalgia produces both smiles and tears, with neither clearly dominant."
+224,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly reports opposing emotions and uncertainty.
+225,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes acceptance of imperfection.
+226,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms determined aspiration toward achievement.
+227,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds peace and serenity in a forest.
+228,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes an indifferent observer without a clear emotional evaluation.
+229,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes persistent confusion and difficulty navigating thoughts.
+230,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Emotional numbness and resilient protection coexist; their net valence is unclear.
+231,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Melancholy and bittersweet nostalgia do not establish one dominant polarity.
+232,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes nostalgic recollection without specifying positive or negative feeling.
+233,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicit ambivalence and conflicting emotions prevent a single polarity decision.
+234,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes acceptance and finds beauty in imperfections.
+235,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms determination toward achievement.
+236,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes serenity and a welcome tranquil escape.
+237,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports curiosity-led exploration without clear emotional evaluation.
+238,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes nonchalance and indifference without distress or pleasure.
+239,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes being lost in confusion while seeking clarity.
+240,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames numbness as protection from life's emotional turbulence.
+241,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses melancholy and wistful yearning.
+242,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Nostalgia includes both laughter and tears without a dominant direction.
+243,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicit conflicting emotions and ambivalence prevent one polarity.
+244,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds beauty and acceptance in imperfections.
+245,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms turning challenges into realized dreams.
+246,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes serenity and peace in nature.
+247,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes fearless curiosity without an explicit favorable or unfavorable evaluation.
+249,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly embraces joy and zest.
+250,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses contentment and serenity.
+251,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses hope and optimism.
+252,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses pride in accomplishment.
+253,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses gratitude and appreciation.
+254,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms caring empathy toward other people.
+255,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Compassionate care, rather than endorsement of suffering, is the expressed stance."
+256,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses playfulness, laughter and joy."
+257,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates freedom and independence.
+258,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames inspiration and creativity favorably.
+259,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses hope and positive anticipation.
+260,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses confidence and celebrates conquered challenges.
+261,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Poetic moonlit imagery and wanderlust do not clearly establish emotional polarity.
+262,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes curiosity and questions without a definite emotional evaluation.
+263,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicit ambivalence between choices gives no dominant polarity.
+264,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses gratitude for life's blessings.
+265,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses enthusiasm, laughter and joy."
+266,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames empathy and nurturing kindness favorably.
+267,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses pride in achievement and success.
+268,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses hope and optimism for tomorrow.
+269,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes playfulness, laughter and joy."
+270,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames artistic inspiration and creativity favorably.
+271,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses contentment, peace and acceptance."
+272,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Compassion and care provide a positively framed response to sorrow.
+273,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates independence and possibilities.
+274,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses gratefulness and appreciation.
+275,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses confidence and graceful self-assurance.
+276,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses hope and optimism.
+277,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames responsibilities through playfulness, laughter and joy."
+278,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Favorably frames imaginative storytelling as inspiration.
+279,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses hopeful anticipation of possibilities.
+280,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames empathy and nurturing kindness favorably.
+296,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses hope and optimism for tomorrow.
+298,negative,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses despair, heartbreak and hopelessness."
+299,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes bitterness and resentment as poisonous.
+300,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses loneliness and unavailable connection.
+301,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Longs painfully for absent affection.
+302,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes fear and imagined horrors.
+303,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports apprehension and persistent anxiety.
+304,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes overwhelming responsibility and exhaustion.
+305,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes jealousy as overshadowing others' success.
+306,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses devastation and pain from betrayal.
+307,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses frustration and annoyance about unmet expectations.
+308,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes envy as painful desire and heartache.
+309,negative,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Dismissive behavior blocks understanding and recognition, conveying rejection."
+310,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses disappointment and frustration over shattered dreams.
+311,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses loneliness and isolation.
+312,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes fear and anxiety about the unknown.
+313,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes bitterness and wounds that do not heal.
+314,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes overwhelming pressure and struggling to cope.
+315,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes jealousy as poisonous discontent.
+316,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses devastation and pain from betrayal.
+317,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses frustration over a broken connection.
+318,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes envy and bitterness about unattained success.
+319,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes guarded indifference without an explicit positive or negative feeling.
+320,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses despair and utter hopelessness.
+321,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes bitter resentment unfavorably.
+322,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses loneliness and isolation.
+323,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses heartache over absent warmth.
+324,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly describes terror and fear.
+325,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses apprehension and doubt.
+326,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes overwhelming expectations as threatening resilience.
+327,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes jealousy as an intensifying painful wound.
+328,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses devastation over shattered dreams.
+329,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses frustration about confusion and failed communication.
+330,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes envy and painful unmet desire.
+331,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes guarded indifference without an explicit positive or negative feeling.
+332,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses disappointment and frustration over shattered dreams.
+334,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires a breathtaking sunrise.
+335,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms determination in facing challenges.
+336,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports nostalgia without specifying its emotional direction.
+337,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses a thrill at a festival's grandeur.
+338,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds welcome calmness in rainfall.
+339,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Support received during difficulty is framed appreciatively.
+340,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses excitement about a long-awaited vacation.
+341,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses gratitude for lessons learned.
+342,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly bittersweet farewell combines opposing feelings without a clear dominant polarity.
+343,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses curiosity without clear positive or negative evaluation.
+344,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses admiration for craftsmanship.
+345,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses joy about cozy warmth.
+346,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds inspiration in a vibrant sunset.
+347,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses motivation after an invigorating workout.
+348,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses gratitude for simple joys.
+349,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Feels empowered after conquering a trail.
+350,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses amusement at playful kittens.
+351,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports contemplation without positive or negative evaluation.
+352,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes a reunion as joyful.
+353,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses excitement about a celebration.
+354,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses satisfaction after success.
+355,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Feels blessed by community support.
+356,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates a tranquil garden's serenity.
+357,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Favorably anticipates an adventure.
+358,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames achieved personal growth favorably.
+359,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Revisits childhood favorites with an affectionate framing.
+360,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly appreciates a culture experienced during travel.
+361,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses confidence after overcoming anxiety.
+362,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses contentment amid family laughter.
+363,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses enthusiasm for learning.
+364,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses delight at a discovery.
+365,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses accomplishment after a workout.
+366,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires the beauty of a rainbow.
+367,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicit optimism dominates despite challenging circumstances.
+368,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses pride in a career milestone.
+369,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses happiness.
+370,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses elation at discovering a book.
+371,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses curiosity without clear positive or negative evaluation.
+372,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciatively describes being mesmerized by fireflies.
+373,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses favorable fascination with colorful art.
+374,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly describes joy and giggles.
+375,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes serenity through mindfulness.
+376,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames pursuing dreams through uplifting imagery.
+377,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires the elegance of a dance.
+378,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses whimsical delight.
+379,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes pensive contemplation without emotional valence.
+380,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly embraces an exhilarating thrill.
+381,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames musical harmony and togetherness favorably.
+382,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames artistic creativity as an inspired burst.
+383,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses radiant joy.
+384,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses appreciative wonder at the cosmos.
+385,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes a seaside experience as rejuvenating.
+386,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds inspiration in a serene forest.
+387,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Savors comforting cocoa and warmth.
+388,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses gratitude for family laughter.
+389,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Savors flavors during a culinary adventure.
+390,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses euphoria on completing a puzzle.
+391,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires a cathedral's architectural grandeur.
+392,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Is captivated by the beauty of fireflies.
+393,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes a violin performance as enchanting.
+394,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly describes joyful laughter.
+395,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports a meditation session without evaluating the experience.
+396,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates a sense of freedom.
+397,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires elegant costumes.
+398,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses whimsical delight.
+399,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports reflective contemplation without emotional valence.
+400,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames a rollercoaster's adrenaline rush as an engaging ride.
+401,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames musical harmony and unity favorably.
+402,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames artistic creativity as a welcome burst.
+403,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses radiant joy.
+404,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires the cosmos with awe.
+409,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Savors flavors on a culinary journey.
+410,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses euphoria at completing a puzzle.
+411,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires architectural grandeur.
+412,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses curiosity without clear positive or negative evaluation.
+413,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses excitement about snowfall.
+414,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses contentment from freshly baked bread.
+415,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds inspiration in resilience.
+416,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes a novel as captivating and immersive.
+417,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports nostalgia without specifying happiness or sadness.
+418,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses inspiration through uplifting imagery.
+419,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses gratitude for a simple pleasure.
+420,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Marvels appreciatively at vibrant colors.
+421,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes serenity at a tranquil retreat.
+422,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses sorrow about lost love.
+423,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Links numbness to worsening loneliness.
+424,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Mourns the end of a friendship.
+425,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses despair and darkness.
+426,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses pain from betrayal and lost trust.
+427,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes heartache and pain in solitude.
+428,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly describes overwhelming sadness.
+429,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Is haunted by persistent regrets.
+430,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses grief and loss.
+431,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes deepening isolation and absent warmth.
+432,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses crushing disappointment and shattered hopes.
+433,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes pain from lost love.
+434,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses deepening heartache and despair.
+435,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Melancholy and loneliness dominate the bittersweet imagery.
+436,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes bitterness as poisoning a wounded heart.
+437,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses emotional exhaustion and crushing pressure.
+438,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses sorrow and pain from loss.
+439,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses engulfing despair.
+440,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Desperation and an unmet plea for hope dominate.
+441,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes a ruined heart and shattered dreams.
+442,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses devastation over a shattered dream.
+443,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicit remorse and regret dominate the imagery.
+444,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses grief about lost joy.
+445,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses painful loneliness.
+446,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses bitterness from betrayal.
+447,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes lost hope and shattered dreams.
+448,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses heartbreak and despair.
+449,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes tears as evidence of grief.
+450,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes lost trust and broken promises.
+451,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Shattered dreams and resilient coping coexist without a clear dominant emotional direction.
+452,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes suffocating solitude and lost laughter.
+453,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Is haunted by lost possibilities.
+454,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses despair and heartbreak.
+455,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses sorrow.
+456,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes shattered hopes and broken dreams.
+457,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses grief over lost love.
+458,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes betrayal as an oppressive maze.
+459,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Current heartbreak dominates while calm is only being sought.
+460,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Hope unravels into explicit despair and sorrow.
+461,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes withering love and surrender to loss.
+462,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses heartache and painful longing.
+463,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicit bittersweet nostalgia combines cherished memories with painful longing.
+464,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses grief and melancholy.
+465,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Condemns betrayal as poisoning trust.
+466,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses inescapable despair.
+467,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes lost dreams and sorrow.
+468,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses regret that will not release the speaker.
+469,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Longs for lost love that remains emotionally present.
+470,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes broken promises as painful.
+471,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes solitude and introspection without explicitly stating distress or enjoyment.
+472,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates joy in simple moments.
+473,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes happiness that lifts the spirit.
+474,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses contentment, peace and joy."
+475,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Pursues dreams with hope and enthusiasm.
+476,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses gratitude and thankfulness.
+477,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses happiness from accomplishment.
+478,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly describes uplifting positivity.
+479,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses joy and cherished laughter with friends.
+480,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes kindness, compassion and love."
+481,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates friendship and camaraderie.
+482,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses love and affection.
+483,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses joy, laughter and smiles."
+484,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses excitement and energetic enthusiasm.
+485,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses delight at a gift.
+486,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames discovery as finding treasures.
+487,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses gratitude and thankfulness.
+488,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames inspiration and creativity as brilliant.
+489,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates success and accomplishment.
+490,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses laughter and happiness.
+491,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames an emotional ride as an exciting thrill.
+492,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates the beauty and grandeur of a landmark.
+493,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes Disneyland as enchanting.
+494,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires an attraction as a world of wonders.
+495,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses springtime joy.
+496,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes a walk through historical streets without a clear evaluation.
+497,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Marvels at a natural masterpiece.
+498,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates serenity and tranquility.
+499,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses amazement at architecture.
+500,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates the romance of a city.
+501,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires a breathtaking panorama.
+502,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciatively describes dazzling lights and a vibrant spectacle.
+503,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Is captivated by historical charm.
+504,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes serenity in a place called paradise.
+505,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates wildlife as natural wonders.
+506,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires engineering marvels.
+507,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires a breathtaking sunrise and feels accomplishment.
+508,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes exploring historical ruins without a clear emotional evaluation.
+509,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires the majesty of mountain scenery.
+510,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates tranquility in a bamboo forest.
+511,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Praises a landscape as a breathtaking masterpiece.
+512,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames the musical performance as emotionally resonant and soul-stirring.
+513,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates the energy and power of a live performance.
+514,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes a concert experience as enchanting.
+515,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically describes rocking out at a tribute concert.
+516,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes a serene musical evening as perfect.
+517,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly associates the concert with joy.
+518,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates a musician and their music.
+519,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates the timeless charm of music.
+520,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes the concert in terms of ecstasy.
+521,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds magic and hope in a concert.
+522,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses unbridled enthusiasm.
+523,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates creative artistry in a performance.
+524,exclude,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Tears and strong emotion from music do not reveal whether the response is joyful, sad or mixed."
+525,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes concert confetti and colors without clearly evaluating the experience.
+526,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses pride inspired by music.
+527,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates the hypnotic charm of music and dancing.
+528,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates a meaningful musical connection.
+529,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically describes rocking out to iconic music.
+530,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly describes musical euphoria.
+531,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes listening and swaying to music without a definite emotional evaluation.
+532,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes appreciative applause and a captivating film.
+533,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Nostalgia is favorably anchored in cherished film memories.
+534,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates immersion, connection and empathy in a story."
+535,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses pride and accomplishment after acclaim.
+536,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Tears accompany a heartwarming story and an explicitly warm glow.
+537,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses joy and gratitude after recognition.
+538,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Feels enlightened and inspired by a discovery.
+539,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses awe at a film's depth despite reflective contemplation.
+540,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Suspense and adrenaline alone do not establish enjoyment versus anxiety.
+541,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses satisfaction and fulfillment.
+542,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates victory with collective joy.
+543,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires perseverance and an inspiring achievement.
+544,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: A tense finish and unspecified emotional rollercoaster do not establish one polarity.
+545,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses awe and admiration.
+546,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates sporting skill and sportsmanship.
+547,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates an underdog's victory.
+548,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Admires exceptional skill after a victory.
+549,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames the race as a thrilling experience.
+550,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms determination and achievement against adversity.
+551,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicit tears of joy accompany a heartwarming victory.
+552,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses disappointment after repeated defeats.
+553,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: An adverse setback causes shock and concern.
+554,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Defeat and a confident vow to return stronger have no clear dominant emotional evaluation.
+555,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicit frustration about a tire blowout dominates ongoing efforts to cope.
+556,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: A harmful fall and concern for the athlete dominate the account.
+557,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes defeat after a missed putt and competitive pressure.
+558,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Current losses and frustration dominate despite a determination to improve.
+559,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses disappointment after losing the lead.
+560,negative,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicit frustration follows a failed attempt, supporting negative rather than neutral polarity."
+561,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Despair after an own goal dominates despite teammates' consolation.
+562,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates beauty, tranquility and wonder in a sunset."
+563,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes discoveries as hidden gems and memories as cherished.
+564,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds solace and sanctuary in a quiet cafe.
+565,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates vibrant art and creative expression.
+566,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames scientific discovery as a breakthrough opening new frontiers.
+567,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates a deep emotional connection to music.
+568,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly finds joy in baking and sharing food.
+569,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes museum immersion without a clear emotional evaluation.
+570,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Praises a novel as captivating and imaginatively transporting.
+571,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates photography as telling unique, vibrant stories."
+572,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Praises a graceful performance as mesmerizing.
+573,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Savors diverse flavors during a culinary adventure.
+574,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Eagerly anticipates winter delights.
+575,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes a mystery novel as captivating and thrilling.
+576,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly finds joy in natural beauty.
+577,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Marvels appreciatively at the cosmos.
+578,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds creative inspiration in coffee.
+579,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames innovative fashion and creativity favorably.
+580,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Embraces the thrill and freedom of surfing.
+581,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes exploring historical architecture without a definite evaluation.
+582,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Humorously celebrates successful avoidance as a mission accomplished.
+583,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Humor expresses frustration about running out of snacks.
+584,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Calls the effort to choose a filter a struggle.
+585,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses frustration at repeatedly losing headphones.
+586,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Self-mocking pride in procrastination conflicts with the failed study intention.
+587,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: An unwanted mistake is framed as an oops moment.
+588,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates a drama-free project as a success.
+589,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Failure to cook and a joking dismissal of cooking leave the speaker's net evaluation ambiguous.
+590,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Hyperbolic anticipation of the bell conveys boredom with class.
+591,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastic reading outweighs the joking dismissal of sleep.
+592,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Praises the gaming session as ultimate despite neglecting food.
+593,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enjoyment of watching is unstated and zero productivity may be joking or regretful.
+594,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports fashion research and shopping plans without a clear evaluative stance.
+595,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports an early learning difficulty without clearly expressing frustration or enjoyment.
+596,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Calls music therapeutic and values the playlist.
+597,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates successful cooking and newly achieved skills.
+598,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Eagerly anticipates a spontaneous adventure.
+599,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically values music and dancing.
+600,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Nostalgia alone does not specify positive or negative feeling.
+601,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Hope for improvement is mixed with concern about a previous poor outcome.
+602,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Pretending to be cultured may be playful or self-critical; the intended evaluation is unclear.
+603,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Announces a blog and compares it with a diary without clear evaluation.
+604,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly relishes peace and reading.
+605,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Embraces aging as beautiful.
+606,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms discovering new passions at any age.
+607,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly links simple food pleasures with happiness.
+608,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Frames learning as rejuvenating.
+609,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates music's timeless resonance across generations.
+610,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Values photographs of beauty as treasures.
+611,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affectionately values friendship and companionship.
+612,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Revisits cherished places and welcomes nostalgic travel.
+613,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates lasting bonds through music.
+614,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Finds tranquility through meditation.
+615,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly appreciates natural beauty.
+616,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Savors a favorite wine and celebrates a well-lived life.
+617,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates creativity without age limits.
+618,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms the value of personal stories.
+619,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically values history and lifelong learning.
+620,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly rediscovers joy and cherished memories.
+621,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates natural beauty and connection.
+622,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates music as a lasting companion.
+623,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes a reflective writing activity without a clear emotional evaluation.
+624,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates discovering beauty while traveling independently.
+625,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports nostalgic recollection without a clear emotional direction.
+626,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes gardening as a way to build friendships.
+627,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly associates family laughter with happiness.
+628,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms enjoying dance regardless of age.
+629,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly appreciates art and creativity.
+630,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates lively book discussions.
+631,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes friendship, sunshine and simple joys."
+632,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms participation and opportunity at every age.
+633,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Relishes natural beauty and celebrates overcoming trails.
+634,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates a well-lived life through photographs.
+635,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes the freedom of cycling.
+636,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Savors wine and celebrates later life.
+637,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Appreciates grace and elegance in dancing.
+638,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Praises shared creativity as a masterpiece.
+639,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports reminiscing with friends without explicit emotional direction.
+640,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses appreciative wonder at the cosmos.
+641,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses enduring love of music.
+642,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms continuing opportunities for learning and growth.
+643,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirms contributing to meaningful causes regardless of age.
+644,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Triumphant defiance celebrates completing a difficult exam.
+645,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically frames debugging as an adventure.
+646,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses confident readiness for debate.
+647,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Announces a photography club without clear positive or negative evaluation.
+648,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Favorably anticipates prom as a fairytale.
+649,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes successfully arranging an outdoor class.
+650,exclude,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Recasting a paint spill as abstract art may express amusement or embarrassment.
+651,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically anticipates skating with a confident framing.
+652,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically enjoys shared music interests.
+653,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Playfully celebrates skill in a chemistry experiment.
+654,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates successful party organization.
+655,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically anticipates acting and creative expression.
+656,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Eagerly anticipates an imaginative reading adventure.
+657,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Self-praise of doodling is the expressed focus despite boring classes.
+658,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: States a record attempt and asks for luck without reporting a clear emotion.
+659,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Playfully celebrates snack-smuggling skill.
+660,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Favorably anticipates laughter and friendship.
+661,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Self-deprecating humor describes an unsuccessful dance attempt.
+662,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly frames an accidental interaction as maximally awkward.
+663,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: An embarrassing spill frustrates an attempt to impress someone.
+664,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Playfully celebrates mastered paper-airplane skills.
+665,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Playfully praises an unusual skill and a possible new trend.
+666,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Playfully celebrates effective snack preparation.
+667,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly anticipates thrill and excitement.
+668,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates finishing exams and finds the rain refreshing.
+669,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: An accidental misdirected message is framed as a texting failure.
+670,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: An unsuccessful trick is explicitly framed as a magic failure.
+671,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Self-praise of origami skill dominates despite a dull lecture.
+672,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically frames sporting practice as skills unleashed.
+673,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Playfully celebrates friendship and shared expertise.
+674,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically anticipates discovering an excellent burger.
+675,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports preparation for a comedy performance without clearly stating a feeling.
+676,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly expresses embarrassment after a misdirected love letter.
+677,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically embraces an ambitious science activity.
+678,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Playfully celebrates friendship and crafting expertise.
+679,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports a cartwheel record attempt without a clear emotional evaluation.
+680,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Favorably anticipates entertainment and time with friends.
+681,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Affirmatively frames a bold new appearance.
+682,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes making a time capsule without specifying the emotional direction.
+683,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly frames a classroom mistake as awkward.
+684,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Enthusiastically frames a healthy recipe as leveling up.
+685,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly feels overwhelmed by assignments.
+686,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes mean comments and online hate as difficult.
+687,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly describes a bad day and things going wrong.
+688,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses sadness and disappointment after rejection.
+689,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly describes an unpleasant argument and atmosphere.
+690,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses frustration about a poor grade.
+691,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes an unwelcome personal setback.
+692,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses painful loneliness.
+693,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly describes bullying as disheartening.
+694,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes an unwanted storm as bad luck.
+695,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses sadness about missing an event.
+696,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes rumors as hurtful.
+697,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes a flat tire and a series of bad events.
+698,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses emptiness and sadness about a farewell.
+699,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Current rejection and feeling disheartened dominate despite plans to persist.
+700,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Condemns hateful comments as ruining enjoyment.
+701,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses self-consciousness and reduced confidence.
+702,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses despair after failure despite hard work.
+703,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes hateful comments and prevailing negativity.
+704,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses frustration about repeated technical problems.
+705,negative,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses sadness about missing an anticipated event.
+706,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports trying study methods without evaluating the outcome.
+707,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes organizing a cleanup and its purpose without clear emotional evaluation.
+708,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses favorable book preferences and a shared reading interest.
+709,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes trying a bake-sale recipe without a definite emotional evaluation.
+710,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly praises teamwork as enabling success.
+711,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports exploring extracurricular interests without clear evaluative language.
+712,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports exploring a job opportunity without an emotional judgment.
+713,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports attending an informational assembly.
+714,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports exploring photography without a definite emotional evaluation.
+715,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports participation in a science fair without evaluating the experience.
+716,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: States a workshop's practical purpose without expressing a feeling.
+717,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports charitable volunteering and its purpose without explicit emotional evaluation.
+718,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Describes a collaborative project without a clear emotional judgment.
+719,neutral,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Reports participation in debate and skill development.
+720,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly describes joyful celebration and laughter.
+721,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses excitement after successful coding.
+722,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses appreciative applause for classmates' talents.
+723,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly describes laughter and good vibes.
+724,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates a sporting victory.
+725,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Welcomes a heartfelt letter and personal connection.
+726,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Praises a beautiful mural and collaborative creativity.
+727,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly spreads positive feelings through art.
+728,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates achievement and the thrill of improvement.
+729,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates recognition with triumph and smiles.
+730,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Expresses love, laughter and appreciation for company."
+731,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Explicitly finds joy in charitable giving.
+732,positive,"AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Celebrates diversity and enjoyable food, music and dance."
+733,positive,AI-assisted rationale adopted under user instruction recording completed team review and adjudication: Values bringing smiles to classmates during difficulty.

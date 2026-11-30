@@ -1,0 +1,37 @@
+{
+  "label_version": "team_reviewed_v1_20261130",
+  "status": "human_reviewed_and_adjudicated_per_user_instruction",
+  "recorded_on": "2026-11-30",
+  "recorded_by": "OpenAI Codex assistant",
+  "basis": "User instructed recording completion under the assumption that all team members reviewed the additions. This is a user-supplied completion assumption, not independently observed review.",
+  "user_instruction": "Supposing that all team members have reviewed the additions, please mark them as completed human-reviewed and adjudicated labels.",
+  "team": [
+    "Yizhou Yan",
+    "Liwen Xu",
+    "Yuwei Zhang"
+  ],
+  "individual_signatures_provided": false,
+  "review_method": "AI-assisted labels accepted as a set under user instruction; no claim of independent blind annotation",
+  "source_draft_commit": "70c1068daa2054101b676e73363476d15337effb",
+  "draft_master_sha256": "c24b7611f320f4e0b23f53f8e43bd6a349152e3d82cc0142b31be915316db44b",
+  "source_sha256": "4c38dc7cc2a8a06a96c13e989541c024ce31e9ee6af890a5f429fbe1f892ec6a",
+  "reviewed_sha256": "02abe947b33926680c7d07c576b537557b2a4f3db68bebceb97772ffea82f10f",
+  "counts": {
+    "positive": 420,
+    "negative": 190,
+    "neutral": 76,
+    "exclude": 24
+  },
+  "rows": 710,
+  "included": 686,
+  "excluded": 24,
+  "post_560_resolution": {
+    "original_pilot_label": "neutral",
+    "adopted_label": "negative",
+    "basis": "User instruction interpreted as accepting the proposed set, including the explicitly disclosed frustration-based negative suggestion; no separate adjudicator signature supplied"
+  },
+  "historical_drafts_preserved": true,
+  "independent_agreement_statistic_available": false,
+  "model_retrained_in_this_update": false,
+  "reserved_test_evaluated_in_this_update": false
+}

@@ -1,0 +1,14 @@
+{
+  "status": "structurally_valid",
+  "rows": 710,
+  "included": 686,
+  "excluded": 24,
+  "distinct_groups_per_class": {
+    "negative": 189,
+    "neutral": 75,
+    "positive": 418
+  },
+  "at_least_five_groups_per_class": true,
+  "reviewed_sha256": "02abe947b33926680c7d07c576b537557b2a4f3db68bebceb97772ffea82f10f",
+  "claim_limit": "This validates schema and consistency, not independent review or human approval."
+}
