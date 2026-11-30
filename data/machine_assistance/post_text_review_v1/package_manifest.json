@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-30",
+  "source_commit": "9ea54b30db977bec4236441f0e6414f7566c18b3",
+  "author": "OpenAI Codex assistant",
+  "method": "Direct semantic annotation of all 710 displayed post texts, with per-post rationale; no classifier predictions or supplied emotion labels used as annotation inputs",
+  "status": "AI-assisted draft; human confirmation and adjudication pending",
+  "independent_review": false,
+  "human_approval_claimed": false,
+  "agreement_statistics_computed": false,
+  "human_confirmations_created": 0,
+  "unique_posts": 710,
+  "suggested_label_counts": {
+    "positive": 420,
+    "negative": 190,
+    "neutral": 76,
+    "exclude": 24
+  },
+  "files": [
+    {
+      "file": "pilot_yizhou.csv",
+      "rows": 54
+    },
+    {
+      "file": "pilot_liwen.csv",
+      "rows": 54
+    },
+    {
+      "file": "a_yizhou.csv",
+      "rows": 219
+    },
+    {
+      "file": "a_liwen.csv",
+      "rows": 219
+    },
+    {
+      "file": "b_liwen.csv",
+      "rows": 219
+    },
+    {
+      "file": "b_yuwei.csv",
+      "rows": 219
+    },
+    {
+      "file": "c_yuwei.csv",
+      "rows": 218
+    },
+    {
+      "file": "c_yizhou.csv",
+      "rows": 218
+    },
+    {
+      "file": "adjudication_template.csv",
+      "rows": 710
+    }
+  ],
+  "existing_labels_preserved": 14,
+  "blank_label_cells_filled_in_copies": 2116,
+  "blank_note_cells_filled_in_copies": 2130,
+  "discussion_queue_posts": 167,
+  "existing_label_disagreements": 1,
+  "source_sha256": "4c38dc7cc2a8a06a96c13e989541c024ce31e9ee6af890a5f429fbe1f892ec6a",
+  "original_worksheet_hashes": {
+    "pilot_yizhou.csv": "cb338efac5aa187f51fc07c387ae527d4e0eb4584d257602fc0f29a5de769e86",
+    "pilot_liwen.csv": "c7d25f48367940f1aba59e3133d9c155e099b7006546017f430624db32b1655c",
+    "a_yizhou.csv": "f12a67912511e187001babfcc82f24eb19e66e914fbef6b82327b6dddef6547b",
+    "a_liwen.csv": "f12a67912511e187001babfcc82f24eb19e66e914fbef6b82327b6dddef6547b",
+    "b_liwen.csv": "590c3d928282bf24a3c58f156951d9279b5fccb5ff7b1370d7bafd92fa12bf3b",
+    "b_yuwei.csv": "590c3d928282bf24a3c58f156951d9279b5fccb5ff7b1370d7bafd92fa12bf3b",
+    "c_yuwei.csv": "caf28a290c32db9697c94ba0d8154ae4c13cc504e80949bee75c35445465d014",
+    "c_yizhou.csv": "caf28a290c32db9697c94ba0d8154ae4c13cc504e80949bee75c35445465d014",
+    "adjudication_template.csv": "12f23477333aab2e716d6d1e6c1a114a8bc06d18048862d2f6b86fcf786cced8"
+  },
+  "do_not_use_as_final_reviewed_targets": true
+}

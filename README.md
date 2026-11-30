@@ -8,6 +8,10 @@ How do sentiment and recorded interactions differ across country groups in our s
 
 Start with the [country findings](reports/final/country/findings.md), the [final project plan](docs/final_project_plan.md), the [task division and team handoffs](docs/task_division.md), and the [label review and model evaluation guide](docs/label_review.md). [Data provenance](data/README.md) explains how 732 source records became 710 cleaned posts. The country tables and full review worksheets are ready; independent adjudication, reviewed-polarity model scores and final presentation materials are pending. Initial supplied-label model results are available below.
 
+## AI-assisted polarity drafts — 30 November
+
+The [completed draft worksheets](data/machine_assistance/post_text_review_v1/README.md) provide text-based suggestions and explanations for all 710 posts, while preserving the 14 user-entered pilot labels. These are AI-assisted drafts requiring actual human confirmation and adjudication; they do not complete independent human review. The package highlights 167 discussion cases and one disagreement with an existing pilot entry.
+
 ## Initial modeling completed — 30 November
 
 The [separate initial modeling package](initial_modeling/README.md) contains trained majority, TF-IDF logistic-regression and linear-SVM models, grouped development evaluation, predictions, error diagnostics, a chart and the reusable selected model. SVM reaches **38.58% development accuracy and 0.1941 macro-F1** against 170 supplied emotion labels. These are preliminary development scores; human-reviewed polarity labels remain outstanding, and 145 reserved rows have not been evaluated. See the package for exact splits, limitations and member-specific next steps.

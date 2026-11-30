@@ -1,0 +1,710 @@
+2|P|Enjoys the beautiful day at the park.
+3|N|Describes the traffic as terrible.
+4|P|Praises the workout as amazing.
+5|P|Expresses excitement about a getaway.
+6|U|Reports a dinner plan without evaluating it.
+7|P|Explicitly expresses gratitude.
+8|P|Welcomes comforting blankets and hot cocoa.
+9|P|Recommends the movie as a must-watch.
+10|U|Reports heated political discussion without stating a position or feeling.
+11|N|Expresses longing for absent summer experiences.
+12|U|Announces a blog post without evaluating it.
+13|N|Reports feeling unwell.
+14|P|Calls the places hidden gems, implying appreciation.
+15|P|Enthusiastically frames new fitness goals.
+16|U|States that technology changes life without evaluating the change.
+17|U|Reports reflection without clear emotional valence.
+18|P|Affectionately describes an adopted pet as cute.
+19|U|Describes gaming with friends without an explicit evaluation.
+20|U|Reports conference attendance.
+21|N|Explicitly reports low mood and winter blues.
+22|P|Enjoys coffee and a good book.
+23|U|Reports exploring virtual reality without evaluating it.
+24|P|Positively frames completed tasks as productive.
+25|U|Reports completing a challenging routine without clearly evaluating the experience.
+26|P|Celebrates a work milestone.
+27|U|Reports brunch with friends without clear evaluative language.
+28|U|States a language-learning purpose without expressing a feeling.
+29|P|Appreciates a quiet evening with a good book.
+30|U|Reflects on mental health without a positive or negative personal evaluation.
+31|U|Announces a painting in progress.
+32|P|Appreciates scenic views anticipated on a road trip.
+33|P|Explicitly enjoys tea and the sunset.
+34|P|Expresses enthusiasm for coding.
+35|P|Reports feeling inspired.
+36|U|Reports a winter sports activity without evaluation.
+37|P|Values family time as quality time.
+38|U|States a concert attendance plan.
+39|U|Reports mindfulness practice without describing its effect.
+40|U|States a plan to try a dessert recipe.
+41|P|Explicitly expresses excitement about a tournament.
+42|U|Reports a garden makeover plan.
+43|P|Celebrates a friend's birthday.
+44|P|Reports accomplishment after a productive day.
+45|P|Appreciates a cozy evening and good movie.
+46|U|States an art-gallery visit plan without evaluation.
+47|P|Welcomes a release from a favorite author.
+48|U|Reports meetup attendance.
+49|P|Explicitly appreciates nature's beauty.
+50|P|Affectionately frames a special dinner for loved ones.
+51|P|Explicitly expresses optimism.
+52|P|Enthusiastically anticipates a fitness challenge.
+53|P|Appreciates scenic cycling trails.
+54|N|Condemns social injustice.
+55|N|Explicitly reports fear after a thriller, without describing enjoyment.
+56|N|Expresses heartbreak about a disaster.
+57|N|Expresses disgust at environmental conditions.
+58|P|Explicitly celebrates happiness and achievement.
+59|P|Enjoys comedy and laughter.
+60|P|Expresses love and positive wishes.
+61|P|Says an amusing event brightened the day.
+62|P|Explicitly enjoys a quiet evening.
+63|P|Admires natural beauty and peace.
+64|P|Expresses affection toward followers.
+65|P|Admires a breathtaking sunset.
+66|N|Explicitly expresses disappointment with service.
+67|P|Says a friend's gift made the day better.
+68|P|Frames acceptance of challenges as beneficial.
+69|P|Expresses adoration for a pet.
+70|P|Anticipates a thrilling adventure favorably.
+71|P|Frames a bitter experience as ultimately yielding a valuable lesson.
+72|P|Welcomes calmness during a busy day.
+73|N|Describes confusion as clouding the mind.
+74|P|Explicitly anticipates a vacation with excitement.
+75|P|Kindness restores faith in humanity.
+76|P|Expresses pride in achievement.
+77|N|Expresses shame about failing to oppose injustice.
+78|N|Explicitly reports anger after an argument.
+79|N|Fear prevents sleep.
+80|N|Expresses sadness about a farewell.
+81|N|Condemns corruption with disgust.
+82|P|Expresses happiness at a new family member.
+83|P|Associates a comedy show with joy.
+84|P|Shares love and appreciation of a beautiful day.
+85|P|Expresses amusement at a pet.
+86|P|Explicitly enjoys the trip.
+87|P|Admires volunteers' dedication.
+88|P|Expresses affection for family and friends.
+89|P|Admires the beauty of the night sky.
+90|N|Expresses disappointment about limited progress.
+91|P|Specifies tears of joy at a reunion.
+92|P|Welcomes acceptance of life's fluctuations.
+93|P|Expresses adoration for a rescue puppy.
+94|P|Favorably anticipates a much-awaited movie.
+95|N|Describes customer service as a bitter experience.
+96|P|Welcomes calmness amid daily chaos.
+97|N|Reports confusion when trying to understand events.
+98|P|Expresses excitement about a birthday party.
+99|P|Says kindness made the day better.
+100|P|Expresses pride after completing a challenge.
+101|N|Expresses shame about not opposing injustice.
+102|P|Appreciates diversity as beautiful.
+103|P|Explicitly anticipates reading with excitement.
+104|N|Expresses bitterness about workplace unfairness.
+105|P|Welcomes calmness through mindfulness.
+106|N|Describes confusion around life choices.
+107|P|Expresses excitement about a road trip.
+108|P|Kindness restores faith in humanity.
+109|P|Expresses pride in accomplishing goals.
+110|N|Expresses shame about violating personal values.
+111|P|Explicitly reports elation from memories.
+112|P|Describes euphoria following victory.
+113|P|Expresses contentment and appreciation of nature.
+114|P|Finds inner peace beside a serene lake.
+115|P|Explicitly expresses gratitude for blessings.
+116|P|Hope for a better future dominates despite challenges.
+117|P|Feels empowered to help the community.
+118|P|Favorably frames charitable support as compassion.
+119|P|Expresses tenderness toward loved ones.
+120|P|Explicitly expresses excitement about an announcement.
+121|P|Enthusiastically begins a project.
+122|P|Expresses fulfillment after a milestone.
+123|P|Admires a historic landmark's beauty.
+124|P|Expresses elation at a reunion.
+125|P|Expresses euphoria at a concert.
+126|P|Expresses contentment with a quiet Sunday.
+127|P|Finds serenity in a favorite book.
+128|P|Expresses gratitude for support.
+129|P|Expresses hope about a new journey.
+130|P|Frames learning as empowering.
+131|P|Expresses compassionate care for people in need.
+132|P|Appreciates tenderness and warmth in a cozy evening.
+133|P|Expresses excitement about adventure.
+134|P|Expresses enthusiasm for creative work.
+135|P|Expresses fulfillment after a workout.
+136|P|Admires museum artistry.
+137|P|Expresses elation after achieving a goal.
+138|P|Expresses elation at a discovery.
+139|P|Expresses euphoria about a celebration.
+140|P|Expresses contentment with a meal.
+141|P|Finds serenity in peaceful music.
+142|P|Expresses gratitude for community support.
+143|P|Expresses hope about a business venture.
+144|P|Frames mentoring as empowering.
+145|P|Favorably frames community kindness and compassion.
+146|P|Expresses tenderness toward a loved one.
+147|P|Expresses excitement before a trip.
+148|P|Expresses enthusiasm for art.
+149|P|Finds fulfillment in helping others.
+150|P|Expresses reverence for historical significance.
+151|P|Expresses elation after a fitness milestone.
+152|P|Expresses euphoria after a successful launch.
+153|P|Expresses contentment in affection.
+154|P|Finds serenity in a beautiful sunset.
+155|P|Expresses gratitude for daily joys.
+156|P|Expresses hope for personal growth.
+157|P|Frames learning a skill as empowering.
+158|P|Expresses compassionate intent in volunteering.
+159|P|Expresses tenderness toward a pet.
+160|P|Expresses excitement about a festival.
+161|P|Expresses enthusiasm for home improvement.
+162|P|Expresses fulfillment after completing a puzzle.
+163|P|Admires nature's wonders.
+164|P|Expresses elation at a reunion.
+165|N|Expresses despair after a setback.
+166|N|Expresses grief and longing for a loved one.
+167|N|Reports loneliness and emotional coldness.
+168|N|Describes jealousy as consuming.
+169|N|Expresses resentment about betrayal.
+170|N|Expresses frustration about obstacles.
+171|N|Describes the day as boring and dull.
+172|N|Explicitly expresses anxiety and worry.
+173|N|Feels intimidated by an unknown future.
+174|N|Feels helpless as problems accumulate.
+175|N|Describes envy as eating away at the speaker.
+176|N|Is haunted by regret about missed opportunities.
+177|N|Expresses disgust toward injustice and cruelty.
+178|N|Expresses despair and loss of hope.
+179|N|Expresses grief and continual tears.
+180|N|Describes painful loneliness despite company.
+181|N|Describes jealousy as toxic and damaging confidence.
+182|N|Resentment is described as damaging relationships.
+183|N|Reports escalating frustration.
+184|N|Describes life as dull and mundane.
+185|N|Reports relentless anxiety.
+186|N|Explicitly reports fear and intimidation.
+187|N|Expresses helplessness amid problems.
+188|N|Describes envy as poisoning thoughts.
+189|N|Regrets decisions leading to a painful present.
+190|N|Expresses disgust toward corruption.
+191|N|Describes deepening despair.
+192|N|Expresses overwhelming grief.
+193|N|Expresses loneliness and unmet need for connection.
+194|N|Describes jealousy and resentment as harmful.
+195|N|Compares resentment to an unhealed wound.
+196|N|Describes escalating frustration.
+197|N|Describes boredom and stagnation unfavorably.
+198|U|Expresses curiosity and a wish to learn without a clear favorable or unfavorable evaluation.
+199|U|Describes detached indifference without a definite emotional evaluation.
+200|N|Describes confusion as a persistent, chaotic burden.
+201|N|Frames numbness as protection against overwhelming emotions.
+202|N|Explicitly expresses melancholy and longing for lost moments.
+203|X|Bittersweet nostalgia contains opposing feelings with no clear dominant polarity.
+204|X|Explicitly reports conflicting emotions and uncertain decisions.
+205|P|Welcomes acceptance of life's changes.
+206|P|Affirms determination to achieve difficult goals.
+207|P|Finds serenity and a tranquil retreat in nature.
+208|U|Describes intellectual curiosity without clear emotional valence.
+209|U|Describes detachment and indifference without explicit distress or enjoyment.
+210|N|Describes confusion as entanglement and difficulty navigating ideas.
+211|N|Emotional numbness conceals explicitly stated inner turmoil.
+212|N|Expresses melancholy over forgotten dreams.
+213|U|Describes nostalgia without specifying happiness or sadness.
+214|X|Explicitly describes conflicting feelings and ambivalence.
+215|P|Frames acceptance of flaws as self-love.
+216|P|Affirms overcoming obstacles and realizing dreams.
+217|P|Welcomes serenity and peaceful refuge by the ocean.
+218|U|Describes curiosity-driven exploration without a definite evaluative stance.
+219|U|Describes nonchalance and indifference without clear valence.
+220|N|Describes a perplexed mind wrestling with complexities.
+221|N|Frames emotional numbness against ongoing daily struggles.
+222|N|Explicitly expresses melancholy and wistfulness.
+223|X|Nostalgia produces both smiles and tears, with neither clearly dominant.
+224|X|Explicitly reports opposing emotions and uncertainty.
+225|P|Welcomes acceptance of imperfection.
+226|P|Affirms determined aspiration toward achievement.
+227|P|Finds peace and serenity in a forest.
+228|U|Describes an indifferent observer without a clear emotional evaluation.
+229|N|Describes persistent confusion and difficulty navigating thoughts.
+230|X|Emotional numbness and resilient protection coexist; their net valence is unclear.
+231|X|Melancholy and bittersweet nostalgia do not establish one dominant polarity.
+232|U|Describes nostalgic recollection without specifying positive or negative feeling.
+233|X|Explicit ambivalence and conflicting emotions prevent a single polarity decision.
+234|P|Welcomes acceptance and finds beauty in imperfections.
+235|P|Affirms determination toward achievement.
+236|P|Describes serenity and a welcome tranquil escape.
+237|U|Reports curiosity-led exploration without clear emotional evaluation.
+238|U|Describes nonchalance and indifference without distress or pleasure.
+239|N|Describes being lost in confusion while seeking clarity.
+240|N|Frames numbness as protection from life's emotional turbulence.
+241|N|Explicitly expresses melancholy and wistful yearning.
+242|X|Nostalgia includes both laughter and tears without a dominant direction.
+243|X|Explicit conflicting emotions and ambivalence prevent one polarity.
+244|P|Finds beauty and acceptance in imperfections.
+245|P|Affirms turning challenges into realized dreams.
+246|P|Welcomes serenity and peace in nature.
+247|U|Describes fearless curiosity without an explicit favorable or unfavorable evaluation.
+249|P|Explicitly embraces joy and zest.
+250|P|Expresses contentment and serenity.
+251|P|Expresses hope and optimism.
+252|P|Expresses pride in accomplishment.
+253|P|Expresses gratitude and appreciation.
+254|P|Affirms caring empathy toward other people.
+255|P|Compassionate care, rather than endorsement of suffering, is the expressed stance.
+256|P|Expresses playfulness, laughter and joy.
+257|P|Celebrates freedom and independence.
+258|P|Frames inspiration and creativity favorably.
+259|P|Explicitly expresses hope and positive anticipation.
+260|P|Expresses confidence and celebrates conquered challenges.
+261|U|Poetic moonlit imagery and wanderlust do not clearly establish emotional polarity.
+262|U|Describes curiosity and questions without a definite emotional evaluation.
+263|X|Explicit ambivalence between choices gives no dominant polarity.
+264|P|Expresses gratitude for life's blessings.
+265|P|Expresses enthusiasm, laughter and joy.
+266|P|Frames empathy and nurturing kindness favorably.
+267|P|Expresses pride in achievement and success.
+268|P|Expresses hope and optimism for tomorrow.
+269|P|Describes playfulness, laughter and joy.
+270|P|Frames artistic inspiration and creativity favorably.
+271|P|Expresses contentment, peace and acceptance.
+272|P|Compassion and care provide a positively framed response to sorrow.
+273|P|Celebrates independence and possibilities.
+274|P|Expresses gratefulness and appreciation.
+275|P|Expresses confidence and graceful self-assurance.
+276|P|Expresses hope and optimism.
+277|P|Frames responsibilities through playfulness, laughter and joy.
+278|P|Favorably frames imaginative storytelling as inspiration.
+279|P|Expresses hopeful anticipation of possibilities.
+280|P|Frames empathy and nurturing kindness favorably.
+296|P|Expresses hope and optimism for tomorrow.
+298|N|Explicitly expresses despair, heartbreak and hopelessness.
+299|N|Describes bitterness and resentment as poisonous.
+300|N|Expresses loneliness and unavailable connection.
+301|N|Longs painfully for absent affection.
+302|N|Describes fear and imagined horrors.
+303|N|Reports apprehension and persistent anxiety.
+304|N|Describes overwhelming responsibility and exhaustion.
+305|N|Describes jealousy as overshadowing others' success.
+306|N|Expresses devastation and pain from betrayal.
+307|N|Expresses frustration and annoyance about unmet expectations.
+308|N|Describes envy as painful desire and heartache.
+309|N|Dismissive behavior blocks understanding and recognition, conveying rejection.
+310|N|Expresses disappointment and frustration over shattered dreams.
+311|N|Expresses loneliness and isolation.
+312|N|Describes fear and anxiety about the unknown.
+313|N|Describes bitterness and wounds that do not heal.
+314|N|Describes overwhelming pressure and struggling to cope.
+315|N|Describes jealousy as poisonous discontent.
+316|N|Expresses devastation and pain from betrayal.
+317|N|Expresses frustration over a broken connection.
+318|N|Describes envy and bitterness about unattained success.
+319|U|Describes guarded indifference without an explicit positive or negative feeling.
+320|N|Expresses despair and utter hopelessness.
+321|N|Describes bitter resentment unfavorably.
+322|N|Expresses loneliness and isolation.
+323|N|Expresses heartache over absent warmth.
+324|N|Explicitly describes terror and fear.
+325|N|Expresses apprehension and doubt.
+326|N|Describes overwhelming expectations as threatening resilience.
+327|N|Describes jealousy as an intensifying painful wound.
+328|N|Expresses devastation over shattered dreams.
+329|N|Expresses frustration about confusion and failed communication.
+330|N|Describes envy and painful unmet desire.
+331|U|Describes guarded indifference without an explicit positive or negative feeling.
+332|N|Expresses disappointment and frustration over shattered dreams.
+334|P|Admires a breathtaking sunrise.
+335|P|Affirms determination in facing challenges.
+336|U|Reports nostalgia without specifying its emotional direction.
+337|P|Explicitly expresses a thrill at a festival's grandeur.
+338|P|Finds welcome calmness in rainfall.
+339|P|Support received during difficulty is framed appreciatively.
+340|P|Expresses excitement about a long-awaited vacation.
+341|P|Expresses gratitude for lessons learned.
+342|X|Explicitly bittersweet farewell combines opposing feelings without a clear dominant polarity.
+343|U|Expresses curiosity without clear positive or negative evaluation.
+344|P|Expresses admiration for craftsmanship.
+345|P|Explicitly expresses joy about cozy warmth.
+346|P|Finds inspiration in a vibrant sunset.
+347|P|Expresses motivation after an invigorating workout.
+348|P|Expresses gratitude for simple joys.
+349|P|Feels empowered after conquering a trail.
+350|P|Expresses amusement at playful kittens.
+351|U|Reports contemplation without positive or negative evaluation.
+352|P|Describes a reunion as joyful.
+353|P|Expresses excitement about a celebration.
+354|P|Expresses satisfaction after success.
+355|P|Feels blessed by community support.
+356|P|Appreciates a tranquil garden's serenity.
+357|P|Favorably anticipates an adventure.
+358|P|Frames achieved personal growth favorably.
+359|P|Revisits childhood favorites with an affectionate framing.
+360|P|Explicitly appreciates a culture experienced during travel.
+361|P|Expresses confidence after overcoming anxiety.
+362|P|Expresses contentment amid family laughter.
+363|P|Expresses enthusiasm for learning.
+364|P|Explicitly expresses delight at a discovery.
+365|P|Expresses accomplishment after a workout.
+366|P|Admires the beauty of a rainbow.
+367|P|Explicit optimism dominates despite challenging circumstances.
+368|P|Expresses pride in a career milestone.
+369|P|Explicitly expresses happiness.
+370|P|Expresses elation at discovering a book.
+371|U|Expresses curiosity without clear positive or negative evaluation.
+372|P|Appreciatively describes being mesmerized by fireflies.
+373|P|Expresses favorable fascination with colorful art.
+374|P|Explicitly describes joy and giggles.
+375|P|Welcomes serenity through mindfulness.
+376|P|Frames pursuing dreams through uplifting imagery.
+377|P|Admires the elegance of a dance.
+378|P|Explicitly expresses whimsical delight.
+379|U|Describes pensive contemplation without emotional valence.
+380|P|Explicitly embraces an exhilarating thrill.
+381|P|Frames musical harmony and togetherness favorably.
+382|P|Frames artistic creativity as an inspired burst.
+383|P|Explicitly expresses radiant joy.
+384|P|Expresses appreciative wonder at the cosmos.
+385|P|Describes a seaside experience as rejuvenating.
+386|P|Finds inspiration in a serene forest.
+387|P|Savors comforting cocoa and warmth.
+388|P|Expresses gratitude for family laughter.
+389|P|Savors flavors during a culinary adventure.
+390|P|Expresses euphoria on completing a puzzle.
+391|P|Admires a cathedral's architectural grandeur.
+392|P|Is captivated by the beauty of fireflies.
+393|P|Describes a violin performance as enchanting.
+394|P|Explicitly describes joyful laughter.
+395|U|Reports a meditation session without evaluating the experience.
+396|P|Celebrates a sense of freedom.
+397|P|Admires elegant costumes.
+398|P|Explicitly expresses whimsical delight.
+399|U|Reports reflective contemplation without emotional valence.
+400|P|Frames a rollercoaster's adrenaline rush as an engaging ride.
+401|P|Frames musical harmony and unity favorably.
+402|P|Frames artistic creativity as a welcome burst.
+403|P|Explicitly expresses radiant joy.
+404|P|Admires the cosmos with awe.
+409|P|Savors flavors on a culinary journey.
+410|P|Expresses euphoria at completing a puzzle.
+411|P|Admires architectural grandeur.
+412|U|Expresses curiosity without clear positive or negative evaluation.
+413|P|Explicitly expresses excitement about snowfall.
+414|P|Expresses contentment from freshly baked bread.
+415|P|Finds inspiration in resilience.
+416|P|Describes a novel as captivating and immersive.
+417|U|Reports nostalgia without specifying happiness or sadness.
+418|P|Expresses inspiration through uplifting imagery.
+419|P|Expresses gratitude for a simple pleasure.
+420|P|Marvels appreciatively at vibrant colors.
+421|P|Welcomes serenity at a tranquil retreat.
+422|N|Expresses sorrow about lost love.
+423|N|Links numbness to worsening loneliness.
+424|N|Mourns the end of a friendship.
+425|N|Expresses despair and darkness.
+426|N|Expresses pain from betrayal and lost trust.
+427|N|Describes heartache and pain in solitude.
+428|N|Explicitly describes overwhelming sadness.
+429|N|Is haunted by persistent regrets.
+430|N|Expresses grief and loss.
+431|N|Describes deepening isolation and absent warmth.
+432|N|Expresses crushing disappointment and shattered hopes.
+433|N|Describes pain from lost love.
+434|N|Expresses deepening heartache and despair.
+435|N|Melancholy and loneliness dominate the bittersweet imagery.
+436|N|Describes bitterness as poisoning a wounded heart.
+437|N|Expresses emotional exhaustion and crushing pressure.
+438|N|Explicitly expresses sorrow and pain from loss.
+439|N|Expresses engulfing despair.
+440|N|Desperation and an unmet plea for hope dominate.
+441|N|Describes a ruined heart and shattered dreams.
+442|N|Expresses devastation over a shattered dream.
+443|N|Explicit remorse and regret dominate the imagery.
+444|N|Expresses grief about lost joy.
+445|N|Expresses painful loneliness.
+446|N|Expresses bitterness from betrayal.
+447|N|Describes lost hope and shattered dreams.
+448|N|Expresses heartbreak and despair.
+449|N|Describes tears as evidence of grief.
+450|N|Describes lost trust and broken promises.
+451|X|Shattered dreams and resilient coping coexist without a clear dominant emotional direction.
+452|N|Describes suffocating solitude and lost laughter.
+453|N|Is haunted by lost possibilities.
+454|N|Expresses despair and heartbreak.
+455|N|Explicitly expresses sorrow.
+456|N|Describes shattered hopes and broken dreams.
+457|N|Expresses grief over lost love.
+458|N|Describes betrayal as an oppressive maze.
+459|N|Current heartbreak dominates while calm is only being sought.
+460|N|Hope unravels into explicit despair and sorrow.
+461|N|Describes withering love and surrender to loss.
+462|N|Expresses heartache and painful longing.
+463|X|Explicit bittersweet nostalgia combines cherished memories with painful longing.
+464|N|Explicitly expresses grief and melancholy.
+465|N|Condemns betrayal as poisoning trust.
+466|N|Expresses inescapable despair.
+467|N|Describes lost dreams and sorrow.
+468|N|Expresses regret that will not release the speaker.
+469|N|Longs for lost love that remains emotionally present.
+470|N|Describes broken promises as painful.
+471|U|Describes solitude and introspection without explicitly stating distress or enjoyment.
+472|P|Celebrates joy in simple moments.
+473|P|Describes happiness that lifts the spirit.
+474|P|Expresses contentment, peace and joy.
+475|P|Pursues dreams with hope and enthusiasm.
+476|P|Expresses gratitude and thankfulness.
+477|P|Expresses happiness from accomplishment.
+478|P|Explicitly describes uplifting positivity.
+479|P|Expresses joy and cherished laughter with friends.
+480|P|Welcomes kindness, compassion and love.
+481|P|Appreciates friendship and camaraderie.
+482|P|Expresses love and affection.
+483|P|Expresses joy, laughter and smiles.
+484|P|Expresses excitement and energetic enthusiasm.
+485|P|Expresses delight at a gift.
+486|P|Frames discovery as finding treasures.
+487|P|Expresses gratitude and thankfulness.
+488|P|Frames inspiration and creativity as brilliant.
+489|P|Celebrates success and accomplishment.
+490|P|Explicitly expresses laughter and happiness.
+491|P|Frames an emotional ride as an exciting thrill.
+492|P|Appreciates the beauty and grandeur of a landmark.
+493|P|Describes Disneyland as enchanting.
+494|P|Admires an attraction as a world of wonders.
+495|P|Explicitly expresses springtime joy.
+496|U|Describes a walk through historical streets without a clear evaluation.
+497|P|Marvels at a natural masterpiece.
+498|P|Appreciates serenity and tranquility.
+499|P|Expresses amazement at architecture.
+500|P|Appreciates the romance of a city.
+501|P|Admires a breathtaking panorama.
+502|P|Appreciatively describes dazzling lights and a vibrant spectacle.
+503|P|Is captivated by historical charm.
+504|P|Describes serenity in a place called paradise.
+505|P|Appreciates wildlife as natural wonders.
+506|P|Admires engineering marvels.
+507|P|Admires a breathtaking sunrise and feels accomplishment.
+508|U|Describes exploring historical ruins without a clear emotional evaluation.
+509|P|Admires the majesty of mountain scenery.
+510|P|Appreciates tranquility in a bamboo forest.
+511|P|Praises a landscape as a breathtaking masterpiece.
+512|P|Frames the musical performance as emotionally resonant and soul-stirring.
+513|P|Celebrates the energy and power of a live performance.
+514|P|Describes a concert experience as enchanting.
+515|P|Enthusiastically describes rocking out at a tribute concert.
+516|P|Describes a serene musical evening as perfect.
+517|P|Explicitly associates the concert with joy.
+518|P|Celebrates a musician and their music.
+519|P|Appreciates the timeless charm of music.
+520|P|Describes the concert in terms of ecstasy.
+521|P|Finds magic and hope in a concert.
+522|P|Expresses unbridled enthusiasm.
+523|P|Appreciates creative artistry in a performance.
+524|X|Tears and strong emotion from music do not reveal whether the response is joyful, sad or mixed.
+525|U|Describes concert confetti and colors without clearly evaluating the experience.
+526|P|Expresses pride inspired by music.
+527|P|Appreciates the hypnotic charm of music and dancing.
+528|P|Appreciates a meaningful musical connection.
+529|P|Enthusiastically describes rocking out to iconic music.
+530|P|Explicitly describes musical euphoria.
+531|U|Describes listening and swaying to music without a definite emotional evaluation.
+532|P|Describes appreciative applause and a captivating film.
+533|P|Nostalgia is favorably anchored in cherished film memories.
+534|P|Appreciates immersion, connection and empathy in a story.
+535|P|Expresses pride and accomplishment after acclaim.
+536|P|Tears accompany a heartwarming story and an explicitly warm glow.
+537|P|Explicitly expresses joy and gratitude after recognition.
+538|P|Feels enlightened and inspired by a discovery.
+539|P|Expresses awe at a film's depth despite reflective contemplation.
+540|X|Suspense and adrenaline alone do not establish enjoyment versus anxiety.
+541|P|Explicitly expresses satisfaction and fulfillment.
+542|P|Celebrates victory with collective joy.
+543|P|Admires perseverance and an inspiring achievement.
+544|X|A tense finish and unspecified emotional rollercoaster do not establish one polarity.
+545|P|Explicitly expresses awe and admiration.
+546|P|Appreciates sporting skill and sportsmanship.
+547|P|Celebrates an underdog's victory.
+548|P|Admires exceptional skill after a victory.
+549|P|Frames the race as a thrilling experience.
+550|P|Affirms determination and achievement against adversity.
+551|P|Explicit tears of joy accompany a heartwarming victory.
+552|N|Expresses disappointment after repeated defeats.
+553|N|An adverse setback causes shock and concern.
+554|X|Defeat and a confident vow to return stronger have no clear dominant emotional evaluation.
+555|N|Explicit frustration about a tire blowout dominates ongoing efforts to cope.
+556|N|A harmful fall and concern for the athlete dominate the account.
+557|N|Describes defeat after a missed putt and competitive pressure.
+558|N|Current losses and frustration dominate despite a determination to improve.
+559|N|Explicitly expresses disappointment after losing the lead.
+560|N|Explicit frustration follows a failed attempt, supporting negative rather than neutral polarity.
+561|N|Despair after an own goal dominates despite teammates' consolation.
+562|P|Appreciates beauty, tranquility and wonder in a sunset.
+563|P|Describes discoveries as hidden gems and memories as cherished.
+564|P|Finds solace and sanctuary in a quiet cafe.
+565|P|Appreciates vibrant art and creative expression.
+566|P|Frames scientific discovery as a breakthrough opening new frontiers.
+567|P|Appreciates a deep emotional connection to music.
+568|P|Explicitly finds joy in baking and sharing food.
+569|U|Describes museum immersion without a clear emotional evaluation.
+570|P|Praises a novel as captivating and imaginatively transporting.
+571|P|Appreciates photography as telling unique, vibrant stories.
+572|P|Praises a graceful performance as mesmerizing.
+573|P|Savors diverse flavors during a culinary adventure.
+574|P|Eagerly anticipates winter delights.
+575|P|Describes a mystery novel as captivating and thrilling.
+576|P|Explicitly finds joy in natural beauty.
+577|P|Marvels appreciatively at the cosmos.
+578|P|Finds creative inspiration in coffee.
+579|P|Frames innovative fashion and creativity favorably.
+580|P|Embraces the thrill and freedom of surfing.
+581|U|Describes exploring historical architecture without a definite evaluation.
+582|P|Humorously celebrates successful avoidance as a mission accomplished.
+583|N|Humor expresses frustration about running out of snacks.
+584|N|Calls the effort to choose a filter a struggle.
+585|N|Expresses frustration at repeatedly losing headphones.
+586|X|Self-mocking pride in procrastination conflicts with the failed study intention.
+587|N|An unwanted mistake is framed as an oops moment.
+588|P|Celebrates a drama-free project as a success.
+589|X|Failure to cook and a joking dismissal of cooking leave the speaker's net evaluation ambiguous.
+590|N|Hyperbolic anticipation of the bell conveys boredom with class.
+591|P|Enthusiastic reading outweighs the joking dismissal of sleep.
+592|P|Praises the gaming session as ultimate despite neglecting food.
+593|X|Enjoyment of watching is unstated and zero productivity may be joking or regretful.
+594|U|Reports fashion research and shopping plans without a clear evaluative stance.
+595|U|Reports an early learning difficulty without clearly expressing frustration or enjoyment.
+596|P|Calls music therapeutic and values the playlist.
+597|P|Celebrates successful cooking and newly achieved skills.
+598|P|Eagerly anticipates a spontaneous adventure.
+599|P|Enthusiastically values music and dancing.
+600|U|Nostalgia alone does not specify positive or negative feeling.
+601|X|Hope for improvement is mixed with concern about a previous poor outcome.
+602|X|Pretending to be cultured may be playful or self-critical; the intended evaluation is unclear.
+603|U|Announces a blog and compares it with a diary without clear evaluation.
+604|P|Explicitly relishes peace and reading.
+605|P|Embraces aging as beautiful.
+606|P|Affirms discovering new passions at any age.
+607|P|Explicitly links simple food pleasures with happiness.
+608|P|Frames learning as rejuvenating.
+609|P|Appreciates music's timeless resonance across generations.
+610|P|Values photographs of beauty as treasures.
+611|P|Affectionately values friendship and companionship.
+612|P|Revisits cherished places and welcomes nostalgic travel.
+613|P|Celebrates lasting bonds through music.
+614|P|Finds tranquility through meditation.
+615|P|Explicitly appreciates natural beauty.
+616|P|Savors a favorite wine and celebrates a well-lived life.
+617|P|Celebrates creativity without age limits.
+618|P|Affirms the value of personal stories.
+619|P|Enthusiastically values history and lifelong learning.
+620|P|Explicitly rediscovers joy and cherished memories.
+621|P|Appreciates natural beauty and connection.
+622|P|Appreciates music as a lasting companion.
+623|U|Describes a reflective writing activity without a clear emotional evaluation.
+624|P|Appreciates discovering beauty while traveling independently.
+625|U|Reports nostalgic recollection without a clear emotional direction.
+626|P|Welcomes gardening as a way to build friendships.
+627|P|Explicitly associates family laughter with happiness.
+628|P|Affirms enjoying dance regardless of age.
+629|P|Explicitly appreciates art and creativity.
+630|P|Appreciates lively book discussions.
+631|P|Welcomes friendship, sunshine and simple joys.
+632|P|Affirms participation and opportunity at every age.
+633|P|Relishes natural beauty and celebrates overcoming trails.
+634|P|Celebrates a well-lived life through photographs.
+635|P|Welcomes the freedom of cycling.
+636|P|Savors wine and celebrates later life.
+637|P|Appreciates grace and elegance in dancing.
+638|P|Praises shared creativity as a masterpiece.
+639|U|Reports reminiscing with friends without explicit emotional direction.
+640|P|Expresses appreciative wonder at the cosmos.
+641|P|Expresses enduring love of music.
+642|P|Affirms continuing opportunities for learning and growth.
+643|P|Affirms contributing to meaningful causes regardless of age.
+644|P|Triumphant defiance celebrates completing a difficult exam.
+645|P|Enthusiastically frames debugging as an adventure.
+646|P|Expresses confident readiness for debate.
+647|U|Announces a photography club without clear positive or negative evaluation.
+648|P|Favorably anticipates prom as a fairytale.
+649|P|Welcomes successfully arranging an outdoor class.
+650|X|Recasting a paint spill as abstract art may express amusement or embarrassment.
+651|P|Enthusiastically anticipates skating with a confident framing.
+652|P|Enthusiastically enjoys shared music interests.
+653|P|Playfully celebrates skill in a chemistry experiment.
+654|P|Celebrates successful party organization.
+655|P|Enthusiastically anticipates acting and creative expression.
+656|P|Eagerly anticipates an imaginative reading adventure.
+657|P|Self-praise of doodling is the expressed focus despite boring classes.
+658|U|States a record attempt and asks for luck without reporting a clear emotion.
+659|P|Playfully celebrates snack-smuggling skill.
+660|P|Favorably anticipates laughter and friendship.
+661|N|Self-deprecating humor describes an unsuccessful dance attempt.
+662|N|Explicitly frames an accidental interaction as maximally awkward.
+663|N|An embarrassing spill frustrates an attempt to impress someone.
+664|P|Playfully celebrates mastered paper-airplane skills.
+665|P|Playfully praises an unusual skill and a possible new trend.
+666|P|Playfully celebrates effective snack preparation.
+667|P|Explicitly anticipates thrill and excitement.
+668|P|Celebrates finishing exams and finds the rain refreshing.
+669|N|An accidental misdirected message is framed as a texting failure.
+670|N|An unsuccessful trick is explicitly framed as a magic failure.
+671|P|Self-praise of origami skill dominates despite a dull lecture.
+672|P|Enthusiastically frames sporting practice as skills unleashed.
+673|P|Playfully celebrates friendship and shared expertise.
+674|P|Enthusiastically anticipates discovering an excellent burger.
+675|U|Reports preparation for a comedy performance without clearly stating a feeling.
+676|N|Explicitly expresses embarrassment after a misdirected love letter.
+677|P|Enthusiastically embraces an ambitious science activity.
+678|P|Playfully celebrates friendship and crafting expertise.
+679|U|Reports a cartwheel record attempt without a clear emotional evaluation.
+680|P|Favorably anticipates entertainment and time with friends.
+681|P|Affirmatively frames a bold new appearance.
+682|U|Describes making a time capsule without specifying the emotional direction.
+683|N|Explicitly frames a classroom mistake as awkward.
+684|P|Enthusiastically frames a healthy recipe as leveling up.
+685|N|Explicitly feels overwhelmed by assignments.
+686|N|Describes mean comments and online hate as difficult.
+687|N|Explicitly describes a bad day and things going wrong.
+688|N|Expresses sadness and disappointment after rejection.
+689|N|Explicitly describes an unpleasant argument and atmosphere.
+690|N|Expresses frustration about a poor grade.
+691|N|Describes an unwelcome personal setback.
+692|N|Expresses painful loneliness.
+693|N|Explicitly describes bullying as disheartening.
+694|N|Describes an unwanted storm as bad luck.
+695|N|Expresses sadness about missing an event.
+696|N|Describes rumors as hurtful.
+697|N|Describes a flat tire and a series of bad events.
+698|N|Expresses emptiness and sadness about a farewell.
+699|N|Current rejection and feeling disheartened dominate despite plans to persist.
+700|N|Condemns hateful comments as ruining enjoyment.
+701|N|Expresses self-consciousness and reduced confidence.
+702|N|Expresses despair after failure despite hard work.
+703|N|Describes hateful comments and prevailing negativity.
+704|N|Expresses frustration about repeated technical problems.
+705|N|Expresses sadness about missing an anticipated event.
+706|U|Reports trying study methods without evaluating the outcome.
+707|U|Describes organizing a cleanup and its purpose without clear emotional evaluation.
+708|P|Expresses favorable book preferences and a shared reading interest.
+709|U|Describes trying a bake-sale recipe without a definite emotional evaluation.
+710|P|Explicitly praises teamwork as enabling success.
+711|U|Reports exploring extracurricular interests without clear evaluative language.
+712|U|Reports exploring a job opportunity without an emotional judgment.
+713|U|Reports attending an informational assembly.
+714|U|Reports exploring photography without a definite emotional evaluation.
+715|U|Reports participation in a science fair without evaluating the experience.
+716|U|States a workshop's practical purpose without expressing a feeling.
+717|U|Reports charitable volunteering and its purpose without explicit emotional evaluation.
+718|U|Describes a collaborative project without a clear emotional judgment.
+719|U|Reports participation in debate and skill development.
+720|P|Explicitly describes joyful celebration and laughter.
+721|P|Expresses excitement after successful coding.
+722|P|Expresses appreciative applause for classmates' talents.
+723|P|Explicitly describes laughter and good vibes.
+724|P|Celebrates a sporting victory.
+725|P|Welcomes a heartfelt letter and personal connection.
+726|P|Praises a beautiful mural and collaborative creativity.
+727|P|Explicitly spreads positive feelings through art.
+728|P|Celebrates achievement and the thrill of improvement.
+729|P|Celebrates recognition with triumph and smiles.
+730|P|Expresses love, laughter and appreciation for company.
+731|P|Explicitly finds joy in charitable giving.
+732|P|Celebrates diversity and enjoyable food, music and dance.
+733|P|Values bringing smiles to classmates during difficulty.

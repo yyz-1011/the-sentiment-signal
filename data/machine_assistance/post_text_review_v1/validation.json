@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks": [
+    "710 unique source IDs have a suggested label and specific rationale",
+    "Nine draft forms cover all original rows with identical IDs, order and post text",
+    "All 14 pre-existing label cells preserved; no original files modified",
+    "Every draft decision and note cell populated; all origins identified",
+    "Suggestions agree across identical normalized text groups",
+    "All confirmation fields remain blank; no independent agreement or human approval claimed"
+  ],
+  "source_hashes_verified": true,
+  "workflow_checks": [
+    "All seven engineering tests passed, using invented fixtures where labels are needed",
+    "Unconfirmed AI forms rejected before assembly export",
+    "Wrong assigned confirmer rejected; confirmed fixture explicitly classified as machine-assisted",
+    "Original blank-review workflow continues to pass"
+  ]
+}

@@ -45,6 +45,33 @@ class WorkflowTests(unittest.TestCase):
             r.to_csv(p/'resolution.csv',index=False)
             with self.assertRaises(ValueError):assemble(p/'review',p/'bad',p/'resolution.csv')
 
+    def test_ai_drafts_require_each_assigned_reviewers_confirmation(self):
+        # Invented one-record fixture, never a project annotation or signature.
+        with TemporaryDirectory() as tmp:
+            p=Path(tmp);package=p/'review';package.mkdir()
+            pd.DataFrame([{'source_record':1,'batch':'A','reviewer_1':'Yizhou',
+                'reviewer_2':'Liwen','adjudicator':'Yuwei'}]).to_csv(package/'assignment_manifest.csv',index=False)
+            for person in ['Yizhou','Liwen']:
+                pd.DataFrame([{'source_record':1,'text':'invented engineering example',
+                    'reviewed_sentiment':'positive','review_note':'invented engineering fixture',
+                    'decision_origin':'AI suggestion','note_origin':'AI suggestion',
+                    'confirmed_by':'','confirmed_on':'','review_status':'Human confirmation pending'}]).to_csv(package/f'a_{person.lower()}.csv',index=False)
+            with self.assertRaisesRegex(ValueError,'AI-assisted drafts'):
+                assemble(package,p/'unconfirmed')
+            self.assertFalse((p/'unconfirmed/adjudicated_for_validation.csv').exists())
+            for person in ['Yizhou','Liwen']:
+                file=package/f'a_{person.lower()}.csv';frame=pd.read_csv(file,keep_default_na=False)
+                frame['confirmed_by']=person;frame['confirmed_on']='engineering fixture date'
+                frame['review_status']='human_confirmed';frame.to_csv(file,index=False)
+            wrong=package/'a_liwen.csv';frame=pd.read_csv(wrong);frame['confirmed_by']='Yizhou';frame.to_csv(wrong,index=False)
+            with self.assertRaisesRegex(ValueError,'assigned reviewer'):
+                assemble(package,p/'wrong_person')
+            frame['confirmed_by']='Liwen';frame.to_csv(wrong,index=False)
+            result=assemble(package,p/'confirmed')
+            self.assertEqual(result['review_mode'],'machine_assisted_human_confirmed')
+            self.assertIn('do not measure independent',result['agreement_interpretation'])
+            self.assertTrue(result['labels_exported'])
+
     def test_blank_and_incomplete_labels_rejected(self):
         with TemporaryDirectory() as tmp:
             p=Path(tmp);source,reviewed=self.fixture(p)

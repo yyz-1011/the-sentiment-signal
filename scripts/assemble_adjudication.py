@@ -6,7 +6,7 @@ import pandas as pd
 ALLOWED={'positive','negative','neutral','exclude'}
 
 def assemble(package,out,resolutions=None):
-    assignments=pd.read_csv(package/'assignment_manifest.csv');sheets={};rows=[]
+    assignments=pd.read_csv(package/'assignment_manifest.csv');sheets={};rows=[];assisted=False
     if out.exists() and any(out.iterdir()):raise ValueError('Choose a new empty output directory to preserve earlier decisions.')
     for a in assignments.itertuples():
         batch=a.batch.lower()
@@ -15,6 +15,12 @@ def assemble(package,out,resolutions=None):
             if key not in sheets:
                 frame=pd.read_csv(package/f'{batch}_{person.lower()}.csv',keep_default_na=False)
                 if frame.source_record.duplicated().any():raise ValueError('Duplicate worksheet IDs.')
+                if 'decision_origin' in frame or 'note_origin' in frame:
+                    assisted=True
+                    required={'confirmed_by','confirmed_on','review_status'}
+                    if not required.issubset(frame):raise ValueError('AI-assisted worksheets need explicit human confirmation fields.')
+                    if not (frame.confirmed_by.eq(person) & frame.confirmed_on.astype(str).str.strip().ne('') & frame.review_status.eq('human_confirmed')).all():
+                        raise ValueError('AI-assisted drafts still need the assigned reviewer to check every row, enter confirmed_by/confirmed_on and set review_status=human_confirmed. AI matching labels are not independent agreement.')
                 expected=set(assignments.loc[assignments.batch.eq(a.batch),'source_record'])
                 if set(frame.source_record)!=expected:raise ValueError('Worksheet membership changed.')
                 sheets[key]=frame.set_index('source_record')
@@ -49,6 +55,8 @@ def assemble(package,out,resolutions=None):
     pending.to_csv(out/'pending_queue.csv',index=False)
     report={'records':len(combined),'agreements':int(combined.status.eq('agreement').sum()),'adjudicated':int(combined.status.eq('adjudicated').sum()),
             'pending':len(pending),'labels_exported':len(pending)==0,
+            'review_mode':'machine_assisted_human_confirmed' if assisted else 'original_independent_worksheet_design',
+            'agreement_interpretation':'Matching AI-assisted decisions do not measure independent blind agreement.' if assisted else 'Counts worksheet agreement; actual independence must be established by the team.',
             'claim_limit':'Worksheet contents are recorded, not independent proof of human identity or approval.'}
     if not len(pending):combined[['source_record','reviewed_sentiment','decision_note']].to_csv(out/'adjudicated_for_validation.csv',index=False)
     (out/'assembly_status.json').write_text(json.dumps(report,indent=2)+'\n')
