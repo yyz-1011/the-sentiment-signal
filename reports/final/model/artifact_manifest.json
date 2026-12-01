@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-30",
+  "runtime_scikit_learn": "1.9.1",
+  "fit_posts": 544,
+  "reserved_posts_not_predicted": 142,
+  "reserved_predictions": 0,
+  "artifact_sha256": "2e358c137e425b820a713ecc1b2d287ac309a239ad2a88adcf49689165753020",
+  "historical_test_runtime": "1.4.1.post1",
+  "artifact_is_original_historical_binary": false,
+  "claim_limit": "Reconstructed frozen pipeline in declared current runtime; archived metrics belong to historical evaluation, not a newly scored binary.",
+  "top_terms_limit": "Coefficients indicate conditional token associations, not causal effects or explanations of human emotion."
+}

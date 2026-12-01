@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-30",
+  "execution_actor": "OpenAI Codex assistant",
+  "base_main_commit": "27e8c0d20daf84e05405d980f84dd19e395043b1",
+  "branch_ancestry_checks": "all fetched member branch tips already in main",
+  "engineering_tests_passed": 11,
+  "notebooks_executed": 5,
+  "notebook_code_cells": 28,
+  "notebook_errors": 0,
+  "country_and_permutation_reproduction": "passed",
+  "archived_development_replay": "passed to 1e-10",
+  "archived_test_metric_arithmetic": "passed; no new predictions",
+  "new_reserved_predictions": 0,
+  "canonical_labels_modified": false,
+  "original_data_modified": false,
+  "figures": 6,
+  "formats": [
+    "PNG",
+    "SVG"
+  ],
+  "all_figures_visually_inspected": true,
+  "word_document_pages": 4,
+  "all_word_pages_rendered_and_visually_inspected": true,
+  "markdown_local_links_broken": 0,
+  "spoken_words": 546,
+  "presentation_slides": 7,
+  "planned_seconds": 285,
+  "rehearsal_actually_observed": false,
+  "NYU_template_modified": false,
+  "optional_UI": "omitted",
+  "limitations": [
+    "Human review completion is owner-assumed; no individual signatures created",
+    "Some upstream records are future-dated relative to client date; preserved as source metadata",
+    "Archived test runtime differs from current pinned runtime; historical folds replay identically",
+    "New pipeline binary is a development-only reconstruction, not the historical tested binary"
+  ]
+}

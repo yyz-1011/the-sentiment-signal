@@ -1,5 +1,7 @@
 # Final project plan
 
+**Current completion update — 30 November 2026:** the dated planning/handoff text below is historical. Consult [the final readiness status](project_status.md) and [integration audit](../reports/final/integration/final_readiness_report.md) for verified current completion. The presentation request now specifies five minutes.
+
 See [remaining tasks and team responsibilities](task_division.md) for individual assignments, label-review batches, handoffs, and completion checks.
 
 ## Problem and goals

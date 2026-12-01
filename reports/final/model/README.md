@@ -29,3 +29,7 @@ python scripts/evaluate_sentiment.py --reviewed data/reviewed/adjudicated.csv \
 ```
 
 This produces development results and fold membership. The reserved-test outputs are already archived here. To independently reproduce the fixed historical test, use the frozen configuration and pass `--finalize` once in the same reproduction output directory. Future tuning requires a new independent holdout.
+
+## Reusable frozen-configuration reconstruction
+
+`final_polarity_pipeline.joblib` is fitted on the same 544 development posts under the current pinned runtime, with explicit hashtag removal. It is a reconstruction, not the original historical tested binary; `artifact_manifest.json` records this distinction, its hash and zero new reserved predictions. Use `python scripts/predict_polarity.py --text "A wonderful afternoon."` for a new-text demonstration. Outputs are class labels, not calibrated probabilities. `top_model_terms.csv` records the 15 strongest positive coefficients per class; these conditional token associations are not causal explanations of sentiment.

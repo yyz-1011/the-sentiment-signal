@@ -1,5 +1,7 @@
 # Downstream handoff after Yizhou preparation
 
+**Current completion update — 30 November 2026:** the dated planning/handoff text below is historical. Consult [the final readiness status](project_status.md) and [integration audit](../reports/final/integration/final_readiness_report.md) for verified current completion. The presentation request now specifies five minutes.
+
 ## Update for Yuwei — 1 December 2026
 
 The original handoff below is historical. Canonical AI-assisted targets are now recorded under

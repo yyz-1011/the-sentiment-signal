@@ -1,5 +1,7 @@
 # Remaining tasks and team responsibilities
 
+**Current completion update — 30 November 2026:** the dated planning/handoff text below is historical. Consult [the final readiness status](project_status.md) and [integration audit](../reports/final/integration/final_readiness_report.md) for verified current completion. The presentation request now specifies five minutes.
+
 Updated 19 November 2026 using the repository state at commit `8638cf8`. This document turns the [final project plan](final_project_plan.md) into individual assignments, handoffs, and completion checks. The planning presentation date is **Thursday, 3 December 2026**. Proposed working deadlines below use America/New_York local dates. Assignments remain for the team to confirm; the session time, duration, and official submission cutoff are still unknown. Dates are targets, not records of completed work.
 
 ## Actual progress on 27 November

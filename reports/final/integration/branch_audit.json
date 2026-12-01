@@ -1,0 +1,29 @@
+{
+  "audit_date": "2026-11-30",
+  "main_commit_before_integration": "27e8c0d20daf84e05405d980f84dd19e395043b1",
+  "branches": [
+    {
+      "branch": "origin/liwen/final-contribution",
+      "sha": "84358d90c7b56c4d08b0850a66e41261b129b9be",
+      "merged_into_audited_main": true
+    },
+    {
+      "branch": "origin/yuwei/country-analysis-20261127",
+      "sha": "5da438a6dcb5533b42c23ba8a547600b67d8301f",
+      "merged_into_audited_main": true
+    },
+    {
+      "branch": "origin/yuwei/final-review-20261201",
+      "sha": "6e6211bedcd1d712f292621548aeadd47e15b5d0",
+      "merged_into_audited_main": true
+    }
+  ],
+  "new_branch_merges_needed": 0,
+  "member_workstreams": {
+    "Yizhou": "Canonical data, label version, initial modeling and final integration",
+    "Yuwei": "Country analysis, sensitivity and computational review; PR #3 merged",
+    "Liwen": "Robustness tests, final polarity evaluation and presentation; PR #2 merged"
+  },
+  "contribution_completion_assumption": "User asks to proceed supposing all members finished their parts; branch ancestry is independently checked, individual human actions are not inferred.",
+  "upstream_dating_note": "Some merged Yuwei documents are dated 2026-12-01. This audit uses client date 2026-11-30 and does not treat upstream document dates as verified execution timestamps."
+}

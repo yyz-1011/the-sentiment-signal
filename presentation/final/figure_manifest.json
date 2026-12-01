@@ -1,0 +1,48 @@
+[
+  {
+    "figure": "01_country_coverage",
+    "caption": "710 posts; all dates. Scotland (1 post) is grouped with UK. Other groups remain in the full tables.",
+    "sources": [
+      "data/processed/sentiment_cleaned.csv"
+    ]
+  },
+  {
+    "figure": "02_country_positive_share",
+    "caption": "AI-assisted canonical labels; full-period main-five platform weights. No joint time adjustment.\nAlternative AI labels shift a main-country share by up to 3.92 points; no cultural inference.",
+    "sources": [
+      "reports/final/yuwei/tables/country_labels_and_exclusions.csv",
+      "reports/final/yuwei/tables/positive_platform_sensitivity.csv",
+      "reports/final/yuwei/tables/assistant_label_sensitivity.csv"
+    ]
+  },
+  {
+    "figure": "03_exploratory_tests",
+    "caption": "Exact-text representatives; eligible blocks only; 4,999 within-block permutations, Holm adjustment across 3 tests.\nBar heights are unadjusted eligible-sample summaries; p-values use the blocked statistic. Synthetic data.",
+    "sources": [
+      "reports/final/liwen/tables/exploratory_tests.csv"
+    ]
+  },
+  {
+    "figure": "04_model_comparison",
+    "caption": "Three-class AI-assisted targets; text only; explicit hashtags removed; normalized text groups kept together.\nDevelopment values are mean fold F1; reserved values are pooled F1. Archived test predictions were checked, not regenerated.",
+    "sources": [
+      "reports/final/model/development_summary.csv",
+      "reports/final/model/test_predictions_majority.csv",
+      "reports/final/model/test_predictions_linear_svc.csv"
+    ]
+  },
+  {
+    "figure": "05_final_confusion_matrix",
+    "caption": "142 reserved posts. Recall: negative 62.8%, neutral 26.7%, positive 95.2%.\nAgreement with canonical AI-assisted targets; no external human-labeled validation.",
+    "sources": [
+      "reports/final/model/test_confusion_linear_svc.csv"
+    ]
+  },
+  {
+    "figure": "06_time_window_sensitivity",
+    "caption": "n labels show all dates / Jan\u2013Apr 2023 classifiable posts. Sparse overlapping windows are descriptive.\nA shared date restriction improves comparability but does not make the synthetic sample representative.",
+    "sources": [
+      "reports/final/yuwei/tables/country_window_polarity.csv"
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+question,n,blocks,statistic,p_raw,group_means,group_sizes,p_holm
+interactions_usa_vs_other_four,590,6,9252.433271014052,0.0006,"{'Other main groups': 60.3448, 'USA': 66.7989}","{'Other main groups': 406, 'USA': 184}",0.0018
+positive_share_2023_vs_earlier,570,15,0.3406289110329972,0.4032,"{'2023': 0.6029, 'before 2023': 0.604}","{'2023': 272, 'before 2023': 298}",0.8064
+positive_share_by_platform,570,10,0.1825022614062932,0.7816,"{'Facebook': 0.5899, 'Instagram': 0.625, 'Twitter': 0.5938}","{'Facebook': 178, 'Instagram': 200, 'Twitter': 192}",0.8064

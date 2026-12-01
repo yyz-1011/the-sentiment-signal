@@ -1,5 +1,7 @@
 # Repository adaptations
 
+**30 November 2026 update:** The final integration removed superseded archive copies from the active tree; use archive/README.md for immutable historical access. The description below records the earlier packaging state.
+
 The original Group Project files were left in place. The main repository selects the shared cleaned data, latest reports and latest themed presentation. Earlier substantive initial-analysis and Weeks 1–3 work is retained in archive/. Redundant ZIP handoffs, source copies of the same EDA figures, Office lock files, OS files, and older slide editions were omitted.
 
 Notebook copies locate the repository root without private laptop paths, use the canonical cleaned CSV, and direct new files to generated/. Outputs were cleared before execution and refreshed for GitHub reading. Feature exploration is separated from Yuwei’s appended EDA cells. The latter explicitly sets boxplot whiskers to the observed range, matching the caption; Matplotlib’s default uses a 1.5-IQR rule. Original supplied PNG figures are unchanged.

@@ -1,0 +1,381 @@
+{
+  "date": "2026-11-30",
+  "historical_commit": "27e8c0d20daf84e05405d980f84dd19e395043b1",
+  "removed_files": [
+    {
+      "path": "archive/sentimentdataset.csv",
+      "bytes": 170776
+    },
+    {
+      "path": "archive/team_handoffs/supplement_feature_exploration_original.py",
+      "bytes": 11460
+    },
+    {
+      "path": "archive/team_handoffs/feature_exploration_original.ipynb",
+      "bytes": 75606
+    },
+    {
+      "path": "archive/team_handoffs/feature_exploration_original.py",
+      "bytes": 11118
+    },
+    {
+      "path": "archive/team_handoffs/feature_README.md",
+      "bytes": 1703
+    },
+    {
+      "path": "archive/team_handoffs/platform_hashtags_original.ipynb",
+      "bytes": 6322
+    },
+    {
+      "path": "archive/team_handoffs/supplement_requirements.txt",
+      "bytes": 197
+    },
+    {
+      "path": "archive/team_handoffs/README.md",
+      "bytes": 581
+    },
+    {
+      "path": "archive/team_handoffs/feature_requirements.txt",
+      "bytes": 94
+    },
+    {
+      "path": "archive/team_handoffs/supplement_README.md",
+      "bytes": 2035
+    },
+    {
+      "path": "archive/team_handoffs/eda_original.py",
+      "bytes": 13945
+    },
+    {
+      "path": "archive/team_handoffs/supplement_validation_results.json",
+      "bytes": 1059
+    },
+    {
+      "path": "archive/team_handoffs/combined_feature_and_eda_original.ipynb",
+      "bytes": 119002
+    },
+    {
+      "path": "archive/weeks_1_3/instructor_feedback_log.csv",
+      "bytes": 68
+    },
+    {
+      "path": "archive/weeks_1_3/weeks_1_3_analysis.py",
+      "bytes": 18240
+    },
+    {
+      "path": "archive/weeks_1_3/requirements.txt",
+      "bytes": 113
+    },
+    {
+      "path": "archive/weeks_1_3/The_Sentiment_Signal_Weeks_1_to_3_Report.docx",
+      "bytes": 742249
+    },
+    {
+      "path": "archive/weeks_1_3/mid_program_presentation_outline.md",
+      "bytes": 4757
+    },
+    {
+      "path": "archive/weeks_1_3/weeks_1_3_report.md",
+      "bytes": 11861
+    },
+    {
+      "path": "archive/weeks_1_3/workflow_checklist.csv",
+      "bytes": 1606
+    },
+    {
+      "path": "archive/weeks_1_3/one_week_preparation_plan.md",
+      "bytes": 1546
+    },
+    {
+      "path": "archive/weeks_1_3/README.md",
+      "bytes": 2294
+    },
+    {
+      "path": "archive/weeks_1_3/problem_and_features.md",
+      "bytes": 5240
+    },
+    {
+      "path": "archive/weeks_1_3/project_charter.md",
+      "bytes": 3624
+    },
+    {
+      "path": "archive/weeks_1_3/weeks_1_3_report.html",
+      "bytes": 1094849
+    },
+    {
+      "path": "archive/weeks_1_3/weeks_1_3_analysis.ipynb",
+      "bytes": 434593
+    },
+    {
+      "path": "archive/initial_analysis/requirements.txt",
+      "bytes": 46
+    },
+    {
+      "path": "archive/initial_analysis/initial_analysis_report.md",
+      "bytes": 7186
+    },
+    {
+      "path": "archive/initial_analysis/README.md",
+      "bytes": 924
+    },
+    {
+      "path": "archive/initial_analysis/sentiment_cleaned.csv",
+      "bytes": 269763
+    },
+    {
+      "path": "archive/initial_analysis/initial_analysis_report.html",
+      "bytes": 731722
+    },
+    {
+      "path": "archive/initial_analysis/data_quality_audit.json",
+      "bytes": 1219
+    },
+    {
+      "path": "archive/initial_analysis/sentiment_label_review_template.csv",
+      "bytes": 6529
+    },
+    {
+      "path": "archive/initial_analysis/removed_duplicate_records.csv",
+      "bytes": 5366
+    },
+    {
+      "path": "archive/initial_analysis/preprocess_and_analyze.py",
+      "bytes": 28534
+    },
+    {
+      "path": "archive/initial_analysis/tables/year_summary.csv",
+      "bytes": 1240
+    },
+    {
+      "path": "archive/initial_analysis/tables/duplicate_sensitivity.csv",
+      "bytes": 260
+    },
+    {
+      "path": "archive/initial_analysis/tables/post_hashtags.csv",
+      "bytes": 54010
+    },
+    {
+      "path": "archive/initial_analysis/tables/year_sentiment_counts.csv",
+      "bytes": 7367
+    },
+    {
+      "path": "archive/initial_analysis/tables/platform_summary.csv",
+      "bytes": 434
+    },
+    {
+      "path": "archive/initial_analysis/tables/column_quality.csv",
+      "bytes": 443
+    },
+    {
+      "path": "archive/initial_analysis/tables/country_summary.csv",
+      "bytes": 2473
+    },
+    {
+      "path": "archive/initial_analysis/tables/numeric_summary.csv",
+      "bytes": 496
+    },
+    {
+      "path": "archive/initial_analysis/tables/normalization_log.csv",
+      "bytes": 180
+    },
+    {
+      "path": "archive/initial_analysis/tables/hashtag_summary.csv",
+      "bytes": 45276
+    },
+    {
+      "path": "archive/initial_analysis/tables/correlations.csv",
+      "bytes": 752
+    },
+    {
+      "path": "archive/initial_analysis/tables/country_sentiment_counts.csv",
+      "bytes": 14821
+    },
+    {
+      "path": "archive/initial_analysis/tables/platform_sentiment_share_pct.csv",
+      "bytes": 8973
+    },
+    {
+      "path": "archive/initial_analysis/tables/country_sentiment_share_pct.csv",
+      "bytes": 32620
+    },
+    {
+      "path": "archive/initial_analysis/tables/sentiment_distribution.csv",
+      "bytes": 6113
+    },
+    {
+      "path": "archive/initial_analysis/tables/repeated_text_records.csv",
+      "bytes": 1571
+    },
+    {
+      "path": "archive/initial_analysis/tables/year_month_summary.csv",
+      "bytes": 8093
+    },
+    {
+      "path": "archive/initial_analysis/tables/hour_summary.csv",
+      "bytes": 1935
+    },
+    {
+      "path": "archive/initial_analysis/tables/sentiment_engagement.csv",
+      "bytes": 13469
+    },
+    {
+      "path": "archive/initial_analysis/tables/weekday_summary.csv",
+      "bytes": 808
+    },
+    {
+      "path": "archive/initial_analysis/tables/data_dictionary.csv",
+      "bytes": 2173
+    },
+    {
+      "path": "archive/initial_analysis/tables/platform_sentiment_counts.csv",
+      "bytes": 3130
+    },
+    {
+      "path": "archive/initial_analysis/tables/year_sentiment_share_pct.csv",
+      "bytes": 17295
+    },
+    {
+      "path": "archive/initial_analysis/figures/02_platforms.png",
+      "bytes": 79259
+    },
+    {
+      "path": "archive/initial_analysis/figures/04_geographic_coverage.png",
+      "bytes": 44034
+    },
+    {
+      "path": "archive/initial_analysis/figures/08_sentiment_engagement.png",
+      "bytes": 69744
+    },
+    {
+      "path": "archive/initial_analysis/figures/06_engagement.png",
+      "bytes": 84967
+    },
+    {
+      "path": "archive/initial_analysis/figures/03_temporal_coverage.png",
+      "bytes": 77749
+    },
+    {
+      "path": "archive/initial_analysis/figures/05_hashtags.png",
+      "bytes": 68500
+    },
+    {
+      "path": "archive/initial_analysis/figures/07_platform_sentiment_mix.png",
+      "bytes": 57376
+    },
+    {
+      "path": "archive/initial_analysis/figures/01_top_sentiments.png",
+      "bytes": 59033
+    },
+    {
+      "path": "archive/initial_analysis/sources/kaggle_metadata.json",
+      "bytes": 8143
+    },
+    {
+      "path": "archive/weeks_1_3/tables/feature_dictionary_and_selection.csv",
+      "bytes": 5836
+    },
+    {
+      "path": "archive/weeks_1_3/tables/pearson_correlations.csv",
+      "bytes": 351
+    },
+    {
+      "path": "archive/weeks_1_3/tables/feature_selection.csv",
+      "bytes": 3652
+    },
+    {
+      "path": "archive/weeks_1_3/tables/spearman_correlations.csv",
+      "bytes": 351
+    },
+    {
+      "path": "archive/weeks_1_3/tables/normalization_log.csv",
+      "bytes": 180
+    },
+    {
+      "path": "archive/weeks_1_3/tables/label_support_bands.csv",
+      "bytes": 71
+    },
+    {
+      "path": "archive/weeks_1_3/tables/year_sentiment_pct.csv",
+      "bytes": 17295
+    },
+    {
+      "path": "archive/weeks_1_3/tables/hashtag_label_cues.csv",
+      "bytes": 59
+    },
+    {
+      "path": "archive/weeks_1_3/tables/outlier_inspection.csv",
+      "bytes": 250
+    },
+    {
+      "path": "archive/weeks_1_3/tables/year_platform_coverage.csv",
+      "bytes": 210
+    },
+    {
+      "path": "archive/weeks_1_3/tables/polarity_draft_distribution.csv",
+      "bytes": 157
+    },
+    {
+      "path": "archive/weeks_1_3/tables/raw_inventory.csv",
+      "bytes": 343
+    },
+    {
+      "path": "archive/weeks_1_3/tables/country_sentiment_pct.csv",
+      "bytes": 32620
+    },
+    {
+      "path": "archive/weeks_1_3/tables/weeks_1_3_metrics.json",
+      "bytes": 502
+    },
+    {
+      "path": "archive/weeks_1_3/tables/text_document_frequency.csv",
+      "bytes": 75530
+    },
+    {
+      "path": "archive/weeks_1_3/tables/label_support.csv",
+      "bytes": 6926
+    },
+    {
+      "path": "archive/weeks_1_3/figures/10_year_platform_coverage.png",
+      "bytes": 54685
+    },
+    {
+      "path": "archive/weeks_1_3/figures/12_text_exploration.png",
+      "bytes": 67000
+    },
+    {
+      "path": "archive/weeks_1_3/figures/11_feature_correlations.png",
+      "bytes": 79278
+    },
+    {
+      "path": "archive/weeks_1_3/figures/09_label_support.png",
+      "bytes": 52793
+    },
+    {
+      "path": "archive/weeks_1_3/data/cleaning_checks.json",
+      "bytes": 283
+    },
+    {
+      "path": "archive/weeks_1_3/data/classification_corpus_draft.csv",
+      "bytes": 97344
+    },
+    {
+      "path": "archive/weeks_1_3/data/annotation_review_sample_proposed.csv",
+      "bytes": 8808
+    },
+    {
+      "path": "archive/weeks_1_3/data/posts_prepared.csv",
+      "bytes": 286713
+    },
+    {
+      "path": "archive/weeks_1_3/data/removed_duplicate_records.csv",
+      "bytes": 5360
+    },
+    {
+      "path": "archive/weeks_1_3/data/polarity_mapping_proposed.csv",
+      "bytes": 26207
+    }
+  ],
+  "removed_bytes": 5381768,
+  "reason": "Superseded historical copies; active computational inputs and final evidence retained",
+  "git_history_rewritten": false
+}

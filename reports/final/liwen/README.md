@@ -1,5 +1,7 @@
 # Liwen contribution workspace
 
+**30 November 2026 update:** Liwen final computational outcomes are merged and verified. The current presentation package and remaining human actions are in presentation/final/README.md and docs/project_status.md. The earlier workspace guidance below is retained as handoff history.
+
 Reserved on 28 November 2026 when merging Yuwei's label-independent country analysis. This file is a contribution guide, not a completed analysis or approval. Add actual outputs here on a branch based on the updated main. No Liwen review results, new figures, classifier metrics or final presentation are prefilled.
 
 ## Inputs available now
