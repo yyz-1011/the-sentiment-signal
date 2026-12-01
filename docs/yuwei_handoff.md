@@ -1,5 +1,10 @@
 # Yuwei: completed label-independent country handoff
 
+**Follow-up, 1 December 2026:** the [final country review](../reports/final/yuwei/README.md)
+now adds canonical-label interpretation, exclusions, five-window polarity support, platform
+and hashtag review, clean-directory execution evidence and a disclosed 710-text assistant
+review. The original 27 November record below remains the label-independent historical handoff.
+
 **Prepared 27 November 2026 against base commit `30b74f7`.** Calculations are complete;
 Liwen's independent review and the team's final claim approval are pending. No reviewed
 sentiment labels, human annotation decisions, classifier results or final deck are claimed.

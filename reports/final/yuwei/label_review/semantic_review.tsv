@@ -1,0 +1,711 @@
+source_record	assistant_label	reason
+2	positive	Enjoying a beautiful day expresses pleasure.
+3	negative	Terrible traffic is an explicit adverse evaluation.
+4	positive	Amazing workout and celebratory emphasis express satisfaction.
+5	positive	Explicit excitement about the getaway.
+6	neutral	Reports trying a recipe without evaluating it.
+7	positive	Explicit gratitude for everyday life.
+8	positive	Cozy blankets and hot cocoa frame rain pleasantly.
+9	positive	Must-watch is an explicit recommendation.
+10	neutral	Reports political discussion intensity without taking an evaluative stance.
+11	negative	Missing summer expresses longing for something absent.
+12	neutral	Announces publication and invites readers without evaluating the event.
+13	negative	Under the weather expresses feeling unwell.
+14	positive	Hidden gems positively evaluates the places being explored.
+15	positive	Exclamatory fitness goals and strength emoji convey upbeat motivation.
+16	neutral	States technological change without judging its value.
+17	neutral	Reports reflection and anticipation without a clear emotional evaluation.
+18	positive	Cute furry friend and celebratory adoption convey affection.
+19	neutral	Reports gaming with friends without an explicit evaluation.
+20	neutral	Reports conference attendance without expressing an attitude.
+21	negative	Winter blues and feeling low explicitly express sadness.
+22	positive	Enjoying a good book expresses pleasure.
+23	neutral	Reports exploration of virtual reality without evaluating it.
+24	positive	Productive completion of tasks conveys accomplishment.
+25	neutral	Challenging describes difficulty but does not establish satisfaction or distress.
+26	positive	Celebrating a milestone expresses achievement and joy.
+27	neutral	Reports a social meal without expressing an evaluation.
+28	neutral	States a learning goal without an explicit emotional judgment.
+29	positive	A good book and valued quiet evening frame the experience pleasantly.
+30	neutral	Discusses mental health importance without expressing a dominant sentiment.
+31	neutral	Announces an unfinished painting without evaluating it.
+32	positive	Scenic views positively frame the anticipated road trip.
+33	positive	Explicitly enjoying tea and the sunset.
+34	positive	Explicit enthusiasm about coding.
+35	positive	Feeling inspired is a clear positive response.
+36	neutral	Reports a sports activity without evaluating the experience.
+37	positive	Quality time positively values the family interaction.
+38	neutral	Reports future concert attendance without an evaluative statement.
+39	neutral	Reports meditation practice without claiming a positive or negative result.
+40	neutral	Reports trying a dessert recipe without evaluating it.
+41	positive	Explicit excitement about the tournament.
+42	neutral	States a garden plan without expressing an attitude.
+43	positive	Birthday celebration and festive emoji express positive anticipation.
+44	positive	Explicit accomplishment following a productive day.
+45	positive	Cozy evening and good movie positively evaluate the experience.
+46	neutral	Reports planned gallery visits without evaluation.
+47	positive	Favorite author and exclamation express positive anticipation.
+48	neutral	Reports meetup attendance without expressing sentiment.
+49	positive	Beauty explicitly appreciates nature.
+50	positive	Special dinner for loved ones conveys affectionate positive framing.
+51	positive	Explicit optimism about the coming week.
+52	positive	Exclamatory fitness challenge and strength emoji convey motivated anticipation.
+53	positive	Scenic trails positively frame the bike ride.
+54	negative	Condemns perceived injustice.
+55	negative	Explicitly reports fear after a thriller.
+56	negative	Heartbreak at disaster news expresses grief.
+57	negative	Disgusting explicitly condemns environmental conditions.
+58	positive	Explicit happiness and celebration of achievement.
+59	positive	Enjoyment of comedy and laughter express pleasure.
+60	positive	Explicit love and positive wishes.
+61	positive	Amusement brightening the day is explicitly positive.
+62	positive	Explicit enjoyment of a quiet evening.
+63	positive	Admiration of beauty on a peaceful hike.
+64	positive	Expresses affection toward followers.
+65	positive	Breathtaking sunset is framed with appreciative awe.
+66	negative	Explicit disappointment with restaurant service.
+67	positive	A gift making the day expresses delight.
+68	positive	Finding acceptance frames coping with difficulties constructively.
+69	positive	Explicit adoration and affection for a pet.
+70	positive	Thrilling adventure positively frames anticipation.
+71	positive	Although initially bitter, the experience is reframed as a valuable lesson.
+72	positive	Finding calmness is a favorable outcome amid busyness.
+73	negative	Confusion clouding the mind expresses distress or difficulty.
+74	positive	Explicit excitement about vacation.
+75	positive	Kindness restoring faith expresses a favorable response.
+76	positive	Explicit pride in personal achievement.
+77	negative	Explicit shame about failing to oppose injustice.
+78	negative	Explicit anger after an argument.
+79	negative	Fear causing sleeplessness expresses distress.
+80	negative	Explicit sadness at separation from a friend.
+81	negative	Disgust explicitly condemns corruption.
+82	positive	Explicit happiness about a new family member.
+83	positive	Comedy and laughter are framed as joyful.
+84	positive	Love and appreciation of a beautiful day.
+85	positive	Explicit amusement at a pet's behavior.
+86	positive	Explicit enjoyment of the trip.
+87	positive	Expresses admiration for volunteers.
+88	positive	Expresses affection toward friends and family.
+89	positive	Appreciative awe at the night sky's beauty.
+90	negative	Explicit disappointment with lack of progress.
+91	positive	Tears are explicitly tears of joy after a friend's visit.
+92	positive	Embracing acceptance positively frames life's variability.
+93	positive	Explicit adoration of a rescue puppy.
+94	positive	Much-awaited release implies desired positive anticipation.
+95	negative	Bitter customer-service experience is an adverse evaluation.
+96	positive	Finding calmness is a favorable response to daily chaos.
+97	negative	Confusion and difficulty understanding events express discomfort.
+98	positive	Explicit excitement about a birthday party.
+99	positive	Kindness making the day expresses happiness.
+100	positive	Explicit pride in completing a challenge.
+101	negative	Explicit shame about not opposing injustice.
+102	positive	Beauty positively values diversity.
+103	positive	Explicit excitement about a quiet reading evening.
+104	negative	Bitterness about unfair treatment at work.
+105	positive	Mindfulness is associated with achieved calmness.
+106	negative	Confusion about life choices expresses difficulty.
+107	positive	Explicit excitement about exploring new places.
+108	positive	Kindness restoring faith expresses appreciation.
+109	positive	Explicit pride in achieved goals.
+110	negative	Explicit shame about violating personal values.
+111	positive	Memories produce explicit elation.
+112	positive	Victory produces explicit euphoria.
+113	positive	Nature's beauty brings contentment.
+114	positive	Serene meditation brings inner peace.
+115	positive	Explicit gratitude for blessings.
+116	positive	Hope for a brighter future dominates the acknowledged challenges.
+117	positive	Feeling empowered to help the community.
+118	positive	Compassionate support of charity is favorably framed.
+119	positive	Tender connection with loved ones conveys affection.
+120	positive	Explicit excitement about a special announcement.
+121	positive	Explicit enthusiasm about a new project.
+122	positive	Reaching a milestone brings fulfillment.
+123	positive	Reverence appreciates the landmark's beauty.
+124	positive	Reunion with friends causes elation.
+125	positive	Concert experience produces euphoria.
+126	positive	Explicit contentment with a quiet Sunday.
+127	positive	A favorite book brings serenity.
+128	positive	Gratitude for support dominates the reference to hardship.
+129	positive	Explicit hope about a new journey.
+130	positive	Learning and growth are framed as empowering.
+131	positive	Expresses compassionate concern for people in need.
+132	positive	Warmth and tenderness positively frame the evening.
+133	positive	Explicit excitement about adventure.
+134	positive	Explicit enthusiasm about a creative project.
+135	positive	Completing a workout brings fulfillment.
+136	positive	Reverence appreciates museum artistry.
+137	positive	Achieving a goal causes elation.
+138	positive	Discovery of a hidden gem causes elation.
+139	positive	Birthday surprise produces euphoria.
+140	positive	Explicit contentment with a home-cooked meal.
+141	positive	Peaceful music brings serenity.
+142	positive	Explicit gratitude for community support.
+143	positive	Explicit hope about business prospects.
+144	positive	Mentoring is favorably framed as empowering.
+145	positive	Compassion and community kindness are favorably valued.
+146	positive	Tenderness in a heartfelt message conveys affection.
+147	positive	Explicit excitement before a desired trip.
+148	positive	Explicit enthusiasm about an artistic project.
+149	positive	Helping others brings fulfillment.
+150	positive	Reverence positively values historical significance.
+151	positive	Fitness achievement brings elation.
+152	positive	Successful launch produces euphoria.
+153	positive	A loved one's embrace brings contentment.
+154	positive	Sunset beauty brings serenity.
+155	positive	Explicit gratitude for daily joys.
+156	positive	Explicit hope about personal growth.
+157	positive	Skill learning is framed as empowering.
+158	positive	Charity volunteering is described with compassionate appreciation.
+159	positive	Tenderness toward a pet conveys affection.
+160	positive	Explicit excitement about a festival.
+161	positive	Explicit enthusiasm about home improvement.
+162	positive	Completing a puzzle brings fulfillment.
+163	positive	Reverence appreciates natural wonders.
+164	positive	Reunion with a childhood friend causes elation.
+165	negative	Despair following another setback expresses suffering.
+166	negative	Grief and painful missing of a loved one.
+167	negative	Loneliness is framed as an unwelcome encroachment.
+168	negative	Jealousy is described as consuming the speaker.
+169	negative	Resentment follows betrayal.
+170	negative	Obstacles cause mounting frustration.
+171	negative	Endless dullness makes boredom explicitly unpleasant.
+172	negative	Anxiety and worry dominate the speaker's experience.
+173	negative	Intimidation about the future expresses fear.
+174	negative	Accumulating challenges cause helplessness.
+175	negative	Envy is described as eating away at the speaker.
+176	negative	Regret about lost opportunities haunts the speaker.
+177	negative	Disgust condemns injustice and cruelty.
+178	negative	Despair is accompanied by loss of hope.
+179	negative	Grief and persistent tears express suffering.
+180	negative	Loneliness and an unmet wish for connection.
+181	negative	Jealousy harms confidence and is called toxic.
+182	negative	Resentment is described as poisoning relationships.
+183	negative	Escalating frustration is emotionally adverse.
+184	negative	Boredom makes life feel mundane.
+185	negative	Anxiety is described as relentless and restrictive.
+186	negative	Challenges produce intimidation and fear.
+187	negative	Helplessness and overwhelming problems express distress.
+188	negative	Envy is explicitly described as poisoning thoughts.
+189	negative	Regret concerns a painful present.
+190	negative	Disgust condemns corruption.
+191	negative	Despair makes each day seem darker.
+192	negative	Overwhelming grief expresses emotional suffering.
+193	negative	Loneliness and unmet yearning for connection.
+194	negative	Jealousy and resentment are framed as poisonous.
+195	negative	Unhealed resentment is explicitly painful.
+196	negative	Escalating frustration is compared to a thunderstorm.
+197	negative	Boredom and stagnation carry an unfavorable evaluation.
+198	positive	Discovery and a desired pursuit of knowledge frame curiosity constructively.
+199	neutral	Indifference and detachment are described without a clear favorable or adverse evaluation.
+200	negative	Perpetual confusion and chaotic difficulty understanding life.
+201	negative	Numbness is a defensive response to overwhelming emotion.
+202	negative	Melancholy and longing for lost time dominate the sunset scene.
+203	exclude	Bittersweet nostalgia combines positive recollection and sadness without a clear dominant polarity.
+204	exclude	Explicitly conflicting emotions and ambivalence leave no dominant polarity.
+205	positive	Acceptance positively frames life's changes.
+206	positive	Determination positively frames overcoming challenges and achieving goals.
+207	positive	Nature provides serenity and a tranquil retreat.
+208	neutral	Describes intellectual curiosity without clearly evaluating an outcome or emotional state.
+209	neutral	Explicit indifference and detachment without evaluative distress.
+210	negative	Entanglement and reigning confusion frame thinking as difficult.
+211	negative	Numb facade conceals explicit inner turmoil.
+212	negative	Melancholy and forgotten dreams express wistful sadness.
+213	exclude	Nostalgia for old journal memories has unresolved emotional valence.
+214	exclude	Explicitly conflicting feelings and ambivalence lack a dominant polarity.
+215	positive	Acceptance of imperfection is linked to self-love.
+216	positive	Determination brings progress toward desired dreams.
+217	positive	Explicit serenity and peaceful retreat by the ocean.
+218	positive	Adventurous exploration and a spark of curiosity positively frame learning.
+219	neutral	Nonchalance and indifference do not clearly express approval or distress.
+220	negative	A perplexed mind wrestling with life's complexity expresses difficulty.
+221	negative	Emotional numbness is a response to ongoing struggles.
+222	negative	Melancholy and a wistful heart express sadness.
+223	exclude	Nostalgia produces both smiles and tears without a dominant evaluation.
+224	exclude	Opposing emotions and ambivalence leave the polarity unresolved.
+225	positive	Acceptance positively embraces life's imperfections.
+226	positive	Determination and ambitious achievement are favorably framed.
+227	positive	Forest serenity brings explicit peace.
+228	neutral	Indifference and observation lack a clear evaluative stance.
+229	negative	Confusion makes navigating thoughts persistently difficult.
+230	exclude	Protective resilience and emotional numbness create an ambiguous overall evaluation.
+231	negative	Explicit melancholy dominates the wistful recollection despite bittersweet wording.
+232	exclude	Nostalgia for diary memories does not establish a dominant positive or negative evaluation.
+233	exclude	Conflicting emotions and ambivalence leave the decision's polarity unresolved.
+234	positive	Acceptance positively values imperfections and beautiful chaos.
+235	positive	Determination positively supports extraordinary achievements.
+236	positive	Serenity and tranquil escape positively frame the rain.
+237	neutral	Reports curiosity and pursuit of knowledge without a clear emotional evaluation.
+238	neutral	Nonchalance and indifference convey no clear favorable or adverse judgment.
+239	negative	Being lost and confused is framed as obstructing clarity.
+240	negative	Emotional numbness is associated with turbulent emotional distress.
+241	negative	Melancholy and wistful yearning express sadness.
+242	exclude	Memories explicitly combine laughter and tears without a dominant polarity.
+243	exclude	Conflicting emotions and ambivalence leave the polarity unresolved.
+244	positive	Acceptance appreciates the beauty of imperfections.
+245	positive	Determination turns desired dreams into achievements.
+246	positive	Nature is explicitly framed as bringing peace.
+247	positive	Fearless exploration positively frames curiosity.
+249	positive	Explicit carefree joy and zest.
+250	positive	Explicit contentment and serenity.
+251	positive	Hope and optimism positively frame future dreams.
+252	positive	Pride and accomplishment positively value achievement.
+253	positive	Gratitude and appreciation dominate the imagery.
+254	positive	Empathetic understanding and connection are positively valued.
+255	positive	Compassionate care positively responds to suffering.
+256	positive	Explicit laughter, joy and lightheartedness.
+257	positive	Freedom and independence are favorably framed as unburdened flight.
+258	positive	Inspiration and creative possibility are favorably framed.
+259	positive	Explicit hope and positive anticipation.
+260	positive	Confidence positively frames conquered challenges and victories.
+261	positive	Moonlit serenade and desired wandering are appreciatively framed.
+262	positive	Knowledge is positively valued as treasure.
+263	exclude	Ambivalence between choices and uncertainties gives no dominant polarity.
+264	positive	Gratitude positively values blessings and precious moments.
+265	positive	Explicit enthusiasm, laughter and joy.
+266	positive	Empathy and kindness are favorably framed despite tears imagery.
+267	positive	Pride positively values achievements and success.
+268	positive	Hope and optimism positively frame the future.
+269	positive	Explicit playfulness, laughter and joy.
+270	positive	Creative inspiration is favorably framed as a masterpiece.
+271	positive	Explicit contentment, peace and acceptance.
+272	positive	Compassionate care is the favorable response to sorrow.
+273	positive	Freedom and desired possibilities are favorably framed.
+274	positive	Explicit gratefulness and appreciation.
+275	positive	Confidence and grace positively frame handling challenges.
+276	positive	Explicit hope, optimism and brighter prospects.
+277	positive	Playfulness, joy and laughter frame responsibilities positively.
+278	positive	Inspiration and imaginative creation are appreciatively framed.
+279	positive	Hopeful anticipation positively frames future dreams.
+280	positive	Empathy and kindness are favorably framed despite tears imagery.
+296	positive	Hope and optimism positively frame the future; same text as record 268.
+298	negative	Despair, shattered feelings and hopelessness express suffering.
+299	negative	Bitterness and resentment are explicitly poisonous.
+300	negative	Loneliness and repeatedly unmet connection express distress.
+301	negative	Unfulfilled yearning and haunting solitude express loss.
+302	negative	Fear and imagined horrors imprison the mind.
+303	negative	Apprehension and anticipated failure express anxiety.
+304	negative	Responsibilities produce overwhelming exhaustion.
+305	negative	Jealousy is explicitly framed as a dark influence.
+306	negative	Betrayal and broken trust cause devastation.
+307	negative	Unmet expectations cause explicit frustration and annoyance.
+308	negative	Envy and unreachable desires cause heartache.
+309	negative	Dismissiveness denies recognition and understanding to others.
+310	negative	Shattered dreams and frustration express disappointment.
+311	negative	Loneliness and solitude are framed as emotionally painful.
+312	negative	Fear of the unknown and anxiety dominate.
+313	negative	Bitterness recalls persistent emotional wounds.
+314	negative	Pressure and expectations overwhelm the speaker.
+315	negative	Jealousy is explicitly poisonous and causes discontent.
+316	negative	Betrayal destroys trust and causes pain.
+317	negative	Failed attempts to repair connection cause frustration.
+318	negative	Envy and unattained success are described as bitter.
+319	neutral	Describes a guarded performance of indifference without a clear emotional evaluation.
+320	negative	Utter hopelessness and despair obscure the future.
+321	negative	Bitterness and resentment are framed as freezing and precarious.
+322	negative	Loneliness and isolation are framed as cold and empty.
+323	negative	Unfulfilled yearning explicitly causes heartache.
+324	negative	Terror and imagined monsters express fear.
+325	negative	Apprehension and a storm of doubt express anxiety.
+326	negative	Expectations and pressure threaten resilience.
+327	negative	Jealousy is described as an intensifying painful wound.
+328	negative	Devastation and shattered dreams express loss.
+329	negative	Failed understanding and miscommunication cause frustration.
+330	negative	Unreachable opportunities cause envious heartache.
+331	neutral	Guarded performance of indifference lacks a clear emotional evaluation; same text as record 319.
+332	negative	Shattered dreams and frustration express disappointment; same text as record 310.
+334	positive	Breathtaking sunrise is framed with appreciative awe.
+335	positive	Determination positively frames dealing with challenges.
+336	exclude	Nostalgia from old photographs has no clear dominant emotional valence.
+337	positive	Explicit thrill at a festival's grandeur.
+338	positive	Rain brings explicit calmness.
+339	positive	Overwhelming support is favorably framed during a challenge.
+340	positive	Explicit excitement about a long-awaited vacation.
+341	positive	Explicit gratitude for life lessons.
+342	exclude	Explicit bittersweet feelings at farewell leave positive and negative evaluations unresolved.
+343	neutral	Reports curiosity about a ruin without a clear favorable or adverse evaluation.
+344	positive	Explicit admiration of a handcrafted work.
+345	positive	Explicit joy at cozy warmth.
+346	positive	Vibrant sunset colors inspire the speaker.
+347	positive	Invigorating exercise produces motivation.
+348	positive	Explicit gratitude for simple pleasures.
+349	positive	Conquering a trail produces empowerment.
+350	positive	Kittens' playfulness produces amusement.
+351	neutral	Reports contemplation without a dominant evaluative emotion.
+352	positive	Reunion with friends is explicitly joyful.
+353	positive	Explicit excitement about a surprise celebration.
+354	positive	Successful project completion produces satisfaction.
+355	positive	Feeling blessed explicitly appreciates community support.
+356	positive	Captivation and serenity positively evaluate the garden.
+357	positive	Adventure is framed as a desired future experience.
+358	positive	Achieved personal growth is favorably valued.
+359	positive	Childhood favorites provide an explicitly favorable object of remembrance.
+360	positive	Explicit appreciation of culture encountered during travel.
+361	positive	Overcoming anxiety increases confidence.
+362	positive	Family laughter produces contentment.
+363	positive	Explicit enthusiasm about learning.
+364	positive	Discovery produces explicit delight.
+365	positive	Completing a workout produces accomplishment.
+366	positive	Rainbow beauty is appreciatively framed with wonder.
+367	positive	Optimism dominates the acknowledged difficult circumstances.
+368	positive	Career achievement produces pride.
+369	positive	Explicit happiness associated with pleasant spring imagery.
+370	positive	Finding a rare book produces elation.
+371	neutral	Curiosity about an archaeological mystery has no clearly expressed polarity.
+372	positive	Mesmerized attention appreciatively frames the fireflies.
+373	positive	Colorful art is appreciatively framed as an intriguing symphony.
+374	positive	Explicit giggles and joy.
+375	positive	Mindfulness is associated with serenity.
+376	positive	Soaring aspiration positively frames pursuing dreams.
+377	positive	Elegance is appreciatively framed as spellbinding.
+378	positive	Explicit whimsical delight.
+379	neutral	Reports pensive contemplation without a clear emotional evaluation.
+380	positive	Thrill and exhilaration positively frame rollercoaster speed.
+381	positive	Harmony and unity are favorably valued.
+382	positive	Artistic creativity is favorably framed as a productive burst.
+383	positive	Explicit radiant joy.
+384	positive	Cosmic vastness is framed with appreciative wonder.
+385	positive	The seaside explicitly rejuvenates the speaker.
+386	positive	A serene forest provides inspiration.
+387	positive	Savoring warmth expresses pleasure.
+388	positive	Explicit gratitude for shared family laughter.
+389	positive	Savoring flavors expresses enjoyment of travel and food.
+390	positive	Completing a puzzle produces euphoria.
+391	positive	Architecture is appreciatively framed with awe.
+392	positive	Captivation explicitly appreciates beauty.
+393	positive	The violin melodies are explicitly enchanting.
+394	positive	Laughter and carnival activity are explicitly joyful.
+395	neutral	Reports inward exploration during meditation without a clear evaluative outcome.
+396	positive	Free-spirited soaring favorably frames the coastal experience.
+397	positive	Elegance and dazzling costumes are appreciatively framed.
+398	positive	Explicit whimsical delight.
+399	neutral	Reports reflective contemplation without a clear emotional evaluation.
+400	positive	Riding an adrenaline rush frames the rollercoaster as an enjoyable thrill.
+401	positive	Harmony and unity are favorably valued.
+402	positive	Artistic creativity is favorably framed as a productive burst.
+403	positive	Explicit radiant joy.
+404	positive	Cosmic vastness is framed with appreciative awe.
+409	positive	Savoring international flavors expresses pleasure.
+410	positive	Perfect puzzle completion produces euphoria.
+411	positive	Architectural grandeur is framed with appreciative awe.
+412	neutral	Reports curiosity about a site without a clear positive or negative evaluation.
+413	positive	Explicit giddy excitement about snowfall.
+414	positive	Fresh bread produces contentment.
+415	positive	Resilience inspires the speaker.
+416	positive	A captivating novel positively absorbs the reader's attention.
+417	exclude	Nostalgia about a family album lacks a clear dominant polarity.
+418	positive	Explicit inspiration associated with a shooting star.
+419	positive	Explicit gratitude for a simple pleasure.
+420	positive	Marveling appreciatively frames a vibrant market.
+421	positive	The lakeside sunset produces serenity.
+422	negative	Lost love evokes explicit sorrow.
+423	negative	Loneliness grows heavier and produces emotional numbness.
+424	negative	Tears and mourning express loss of friendship.
+425	negative	Despair and darkness express hopelessness.
+426	negative	Betrayal destroys trust.
+427	negative	Aching heart and pain express suffering.
+428	negative	Sadness dominates every thought.
+429	negative	Persistent regrets haunt the speaker.
+430	negative	Grief and loss are explicitly painful.
+431	negative	Isolation is framed as worsening emotional coldness.
+432	negative	Disappointment and shattered hopes are explicitly adverse.
+433	negative	Lost love is remembered with explicit pain.
+434	negative	Deepening heartache and despair express suffering.
+435	negative	Melancholy dominates the bittersweet solitude imagery.
+436	negative	Bitterness is explicitly poisonous to a wounded heart.
+437	negative	Emotional exhaustion and crushing responsibility express distress.
+438	negative	Sorrow and loss are explicitly painful.
+439	negative	Darkness and despair dominate.
+440	negative	Desperation and lack of hope dominate the plea for relief.
+441	negative	Shattered dreams and emotional ruin express loss.
+442	negative	Shattered dreams and scattered hope express loss.
+443	negative	Regret and remorse dominate despite an attempt to avoid them.
+444	negative	Grief and lost joy dominate.
+445	negative	Relentless loneliness is adverse.
+446	negative	Betrayal is bitter and damages trust.
+447	negative	Ruined hope and shattered dreams express loss.
+448	negative	Heartbreak and despair dominate.
+449	negative	Tears explicitly express grief.
+450	negative	Lost trust and broken promises express disappointment.
+451	exclude	Shattered dreams and active resilience compete without a clear dominant emotional evaluation.
+452	negative	Solitude is framed as suffocating after lost laughter.
+453	negative	Lost possibilities persistently haunt the speaker.
+454	negative	Despair and a broken heart dominate.
+455	negative	Sorrow dominates the river imagery.
+456	negative	Broken dreams and shattered hopes express loss.
+457	negative	Tears, grief and lost love dominate.
+458	negative	Betrayal and closing walls express entrapment.
+459	negative	Heartbreak remains the present state despite seeking calmer refuge.
+460	negative	Hope unravels into sorrow.
+461	negative	Withering love and surrender convey loss.
+462	negative	Heartache and painful longing dominate the remembered song.
+463	exclude	Explicitly bittersweet nostalgia mixes valued memories and sadness without a clear dominant polarity.
+464	negative	Grief, tears and melancholy express sadness.
+465	negative	Betrayal is explicitly poisonous to trust.
+466	negative	Despair worsens despite efforts to escape.
+467	negative	Lost dreams and sorrows dominate.
+468	negative	Regret and an inescapable past express distress.
+469	negative	Lost love and persistent absence create wistful sadness.
+470	negative	Broken promises are explicitly painful.
+471	neutral	Abstract solitude and shadow imagery lack a clearly favorable or adverse evaluation.
+472	positive	Explicit celebration and joy in simple moments.
+473	positive	Laughter and happiness lift the spirit.
+474	positive	Explicit contentment, inner peace and joy.
+475	positive	Hope and enthusiasm positively frame pursuing dreams.
+476	positive	Explicit gratitude and thankfulness.
+477	positive	Accomplishment is explicitly linked to happiness.
+478	positive	Explicit positivity and uplift.
+479	positive	Explicit shared joy and cherished laughter.
+480	positive	Kindness, compassion and love are favorably valued.
+481	positive	Friendship is explicitly described as beautiful.
+482	positive	Love and affection dominate.
+483	positive	Explicit joy, laughter and smiles.
+484	positive	Explicit excitement and energizing enthusiasm.
+485	positive	A surprise gift produces delight.
+486	positive	Discovery is positively valued as treasure.
+487	positive	Explicit gratitude, blessings and thankfulness.
+488	positive	Inspiration and creativity are praised as brilliant.
+489	positive	Success and accomplishment are celebrated.
+490	positive	Laughter is linked to boundless happiness.
+491	positive	Thrill positively frames the emotional ride.
+492	positive	Grandeur and beauty appreciatively frame the landmark.
+493	positive	Disneyland is explicitly enchanting.
+494	positive	The attraction is appreciatively framed as a wonder.
+495	positive	The tulip fields evoke explicit joy.
+496	neutral	Describes a historical walk and traditions without a clear emotional evaluation.
+497	positive	Nature is praised as a masterpiece and grandeur.
+498	positive	The destination evokes serenity and tranquility.
+499	positive	Architecture is praised as amazing and marvelous.
+500	positive	Venice is appreciatively framed as romantic and timeless.
+501	positive	The panorama is explicitly breathtaking.
+502	positive	Times Square is appreciatively framed as a dazzling spectacle.
+503	positive	Explicit captivation with historical charm.
+504	positive	The Maldives are praised as serene paradise.
+505	positive	Wildlife is appreciatively framed as natural wonders.
+506	positive	Ancient engineering is explicitly called marvelous.
+507	positive	The sunrise evokes accomplishment and appreciation.
+508	neutral	Describes exploring ruins and historical stories without clear evaluation.
+509	positive	Snowy peaks are appreciatively framed as majestic.
+510	positive	The bamboo forest is explicitly tranquil.
+511	positive	The landscape is praised as a breathtaking masterpiece.
+512	exclude	Strong musical emotion is stated without specifying a dominant positive or negative response.
+513	positive	Dancing and musical power frame the performance appreciatively.
+514	positive	The performance is explicitly enchanting.
+515	positive	Rocking out and valued nostalgia convey enjoyment of the tribute.
+516	positive	The melodies create a serene and perfect evening.
+517	positive	The concert is explicitly linked to joy.
+518	positive	The tribute is explicitly a celebration.
+519	positive	Explicit appreciation of timeless musical charm.
+520	positive	The concert evokes explicit ecstasy.
+521	positive	The concert is described as magical and hopeful.
+522	positive	The concert evokes unbridled enthusiasm.
+523	positive	Costume changes are appreciatively framed as creativity and artistry.
+524	exclude	Being moved to tears does not specify whether the dominant response is happy or sad.
+525	positive	Colorful confetti is appreciatively framed as a vibrant spectacle.
+526	positive	The performance evokes explicit pride.
+527	positive	Rhythmic dancing is appreciatively framed as charming.
+528	positive	The music creates a valued moment of connection.
+529	positive	Rocking out and iconic riffs convey appreciation of the performance.
+530	positive	The concert evokes explicit euphoria.
+531	positive	Swaying with the music appreciatively frames the tribute experience.
+532	positive	Captivation and applause clearly express approval despite varied emotions.
+533	positive	Cherished film memories provide explicitly favorable nostalgia.
+534	positive	Engrossment and valued empathetic connection favorably frame the series.
+535	positive	Ovation, pride and accomplishment explicitly celebrate the film.
+536	positive	Tears accompany a heartwarming resolution and warm glow, not an adverse evaluation.
+537	positive	An award produces explicit joy and gratitude.
+538	positive	The documentary is valued as enlightening and inspiring.
+539	positive	Appreciative awe favors the film despite contemplative reflection.
+540	positive	Thrilling suspense is framed as entertaining excitement, not distress.
+541	positive	Explicit satisfaction with a fulfilling ending.
+542	positive	A sporting victory produces celebration and joy.
+543	positive	Medal achievement is explicitly inspiring and remarkable.
+544	exclude	Suspense and a rollercoaster of emotions are stated without a clear dominant polarity or outcome.
+545	positive	Explicit awe and admiration for runners.
+546	positive	Skill and sportsmanship are appreciatively framed as captivating.
+547	positive	Applause celebrates an underdog victory.
+548	positive	Victory and exceptional skill evoke appreciative awe.
+549	positive	The race is framed as an exciting thrill.
+550	positive	Conquering difficulty is positively valued as achievement.
+551	positive	Tears explicitly express joy at a heartwarming victory.
+552	negative	Repeated defeats cause explicit disappointment.
+553	negative	An unexpected setback causes adverse shock.
+554	exclude	Defeat and explicit future determination are competing emotional strands without an unambiguous dominant polarity.
+555	negative	Explicit frustration at a tire failure dominates the attempt to recover.
+556	negative	An unexpected fall is an adverse event eliciting sympathetic concern.
+557	negative	A missed putt, defeat and competitive pressure form an adverse evaluation.
+558	exclude	Current losses and frustration compete with renewed determination and effort.
+559	negative	Explicit disappointment at losing a lead.
+560	negative	The failed lift explicitly causes frustration, so neutral is not supported by the text.
+561	negative	The player's explicit despair dominates the external consolation.
+562	positive	Sunset beauty evokes tranquility and wonder.
+563	positive	Discovery creates explicitly cherished memories.
+564	positive	A quiet cafe provides valued solace.
+565	positive	Vibrant art and creativity are appreciatively framed.
+566	positive	A scientific breakthrough is favorably framed as advancing knowledge.
+567	positive	An enthusiast's deep musical connection conveys appreciation.
+568	positive	Baking produces explicit joy and delicious memories.
+569	neutral	Describes engagement with historical exhibits without a clear favorable or adverse emotional judgment.
+570	positive	A captivating novel favorably absorbs the reader.
+571	positive	The photographs are praised as unique and vibrant stories.
+572	positive	Graceful movement is explicitly mesmerizing.
+573	positive	Savoring diverse food expresses enjoyment.
+574	positive	Eager anticipation of winter delights expresses positive anticipation.
+575	positive	Captivating suspense is framed as an entertaining thrill.
+576	positive	Gardening produces explicit joy in beauty.
+577	positive	Marveling appreciatively frames the cosmos.
+578	positive	Coffee provides inspiration and creativity.
+579	positive	Innovation and creativity appreciatively frame the collection.
+580	positive	Surfing is explicitly thrilling and freeing.
+581	neutral	Describes historical exploration without a clear emotional evaluation.
+582	positive	Successfully avoiding an awkward encounter is humorously framed as an achievement.
+583	negative	Running out of snacks is humorously but explicitly framed as a crisis.
+584	negative	Choosing a filter is explicitly framed as a struggle.
+585	negative	Losing headphones and the frustrated question express annoyance.
+586	exclude	Self-mocking procrastination combines intended achievement and joking self-praise without a clear dominant evaluation.
+587	neutral	Reports a harmless calendar mistake with mild self-directed humor but no clear emotional evaluation.
+588	positive	A drama-free project is explicitly celebrated as success.
+589	negative	Explicitly dismisses cooking as overrated, even though framed humorously.
+590	negative	Waiting for class to end implies boredom through the bell comparison.
+591	positive	Absorbed overnight reading appreciatively frames the newly discovered series.
+592	positive	The game session is explicitly praised as ultimate.
+593	exclude	An entertainment marathon and self-deprecating zero productivity leave the dominant attitude ambiguous.
+594	neutral	Reports fashion research and a shopping plan without an explicit evaluation.
+595	neutral	Reports early difficulty learning an instrument without explicitly expressing frustration or enjoyment.
+596	positive	Music is favorably valued as therapeutic.
+597	positive	Successful cooking is explicitly celebrated as an unlocked skill.
+598	positive	Adventure is eagerly anticipated after booking travel.
+599	positive	Dancing and music are appreciatively framed as life-affirming.
+600	exclude	A nostalgia-filled cartoon marathon does not specify a dominant emotional valence.
+601	positive	Hope for improvement positively motivates the new project despite an earlier disappointing attempt.
+602	neutral	Describes a museum visit with self-deprecating humor but no clear like or dislike.
+603	neutral	Announces a blog without a dominant emotional evaluation.
+604	positive	Relishing the afternoon and calling quiet moments best express enjoyment.
+605	positive	Aging is explicitly appreciated as beautiful.
+606	positive	New passions are favorably encouraged regardless of age.
+607	positive	Cooking is explicitly associated with joy and happiness.
+608	positive	Learning is positively valued as keeping the mind young.
+609	positive	Timeless music and its connection across generations are appreciatively framed.
+610	positive	Nature photographs are praised as treasures.
+611	positive	Friendship and companionship are explicitly valued.
+612	positive	Cherished places provide a favorable object for nostalgia.
+613	positive	Choir participation is favorably valued for lasting social bonds.
+614	positive	Meditation produces tranquility.
+615	positive	Explicit appreciation of nature's beauty.
+616	positive	Favorite wine and a toast positively value a well-lived life.
+617	positive	Creativity is positively encouraged regardless of age.
+618	positive	Writing personal experiences is affirmed as meaningful.
+619	positive	Fascination and lifelong adventure favorably frame learning.
+620	positive	Cooking produces explicit joy and cherished memories.
+621	positive	Nature's beauty and connection are appreciatively valued.
+622	positive	Timeless music is appreciatively valued as companionship.
+623	neutral	Describes reflective writing without a clear emotional evaluation.
+624	positive	Travel is explicitly valued for the beauty of new places.
+625	positive	Vintage cars are appreciatively valued as classics worth revisiting.
+626	positive	Not just plants but friendships positively values social connection rather than negating it.
+627	positive	Family laughter is explicitly linked to happiness.
+628	positive	Dance participation affirmatively celebrates ability regardless of age.
+629	positive	Explicit appreciation of art and creativity.
+630	positive	Lively discussion favorably frames the book club.
+631	positive	Warm friendship and simple joys are explicitly valued.
+632	positive	Inclusive theatrical participation is positively affirmed.
+633	positive	Conquering trails and relishing beauty express accomplishment and enjoyment.
+634	positive	The exhibition positively values a well-lived life.
+635	positive	Cycling is explicitly valued for freedom.
+636	positive	Savoring rich flavors and a toast express enjoyment.
+637	positive	Grace and ageless elegance appreciatively frame dancing.
+638	positive	Shared creativity is praised as a masterpiece.
+639	neutral	Reports reminiscence with friends without specifying an emotional evaluation.
+640	positive	Stargazing produces appreciative wonder.
+641	positive	Music is explicitly valued as a lifelong love.
+642	positive	Wisdom, learning and growth are positively encouraged.
+643	positive	Supporting meaningful causes is explicitly valued regardless of age.
+644	positive	Surviving an exam is triumphantly framed as resisting defeat.
+645	positive	Debugging is positively reframed as an adventure.
+646	positive	Readiness for debate expresses confidence.
+647	neutral	Announces a photography club and its activity without evaluating the experience.
+648	positive	Prom anticipation is favorably imagined as a fairy tale.
+649	positive	Successfully obtaining an outdoor lesson is favorably framed with fresh air.
+650	exclude	An accidental spill and joking positive reframing leave the dominant attitude ambiguous.
+651	positive	Skating like a professional expresses confident anticipation.
+652	positive	Bonding and enthusiastic fandom are explicitly valued.
+653	positive	Perfecting an experiment is playfully framed as skillful achievement.
+654	positive	Successful party planning is explicitly celebrated.
+655	positive	Unleashing acting ability is enthusiastically framed.
+656	positive	Magic and adventure positively frame anticipation of reading.
+657	positive	A-plus doodling expresses pride despite background boredom with class.
+658	neutral	States an attempted record and requests luck without a clear emotional evaluation.
+659	positive	Snack-smuggling is humorously praised as professional skill.
+660	positive	Anticipated laughter and shared memories positively frame the sleepover.
+661	negative	Explicit self-deprecating evaluation of a failed dance attempt.
+662	negative	The accidental like is explicitly judged maximally awkward.
+663	negative	Spilling a drink is explicitly judged a failed attempt to impress.
+664	positive	Mastery and new heights positively value the paper-airplane achievement.
+665	positive	Textbook juggling is playfully praised as a unique skill.
+666	positive	Playful ninja competence favorably frames preparing snacks.
+667	positive	Explicit anticipation of thrill and excitement.
+668	positive	Celebration and refreshing rain express enjoyment.
+669	negative	The misdirected text is explicitly called a failure.
+670	negative	The unsuccessful trick is explicitly judged a failure.
+671	positive	A-plus origami expresses pride despite background boredom with a lecture.
+672	positive	Unleashed skills positively frame the sporting challenge.
+673	positive	Friendship and expert skill are favorably valued.
+674	positive	Seeking the best burger is playfully framed as a desired food adventure.
+675	neutral	Reports preparation for a comedy performance without evaluating its outcome or expressing a clear feeling.
+676	negative	The misdirected love letter causes explicit embarrassment.
+677	positive	Playful science-geek identity positively frames the ambitious experiment.
+678	positive	Friendship and expert craftsmanship are favorably valued.
+679	neutral	Reports an ongoing record attempt without a clear emotional evaluation.
+680	positive	Anticipated cinematic adventures favorably frame the gathering.
+681	positive	The bold change is affirmatively framed.
+682	neutral	Reports creating a time capsule without specifying the valence of its emotions.
+683	negative	The classroom error is explicitly judged awkward.
+684	positive	Enthusiasm and leveling up positively frame the recipe.
+685	negative	Assignments cause explicit overwhelm.
+686	negative	Mean comments and online hate are described as difficult to handle.
+687	negative	The day is explicitly bad and events are going wrong.
+688	negative	Team rejection produces sadness and disappointment.
+689	negative	The argument creates an explicitly unpleasant atmosphere.
+690	negative	A poor grade causes explicit frustration.
+691	negative	A personal setback is framed as an unwanted difficulty.
+692	negative	Loneliness is explicitly painful.
+693	negative	Cyberbullying is explicitly disheartening.
+694	negative	Being unprepared for rain is judged bad luck.
+695	negative	Missing an event causes explicit sadness.
+696	negative	False rumors are explicitly hurtful.
+697	negative	A flat tire is judged part of a series of bad events.
+698	negative	Separation from a friend causes emptiness and sadness.
+699	exclude	Explicit disheartenment at rejection competes with determination to pursue other paths.
+700	negative	Hateful comments are said to ruin enjoyment.
+701	negative	Self-consciousness and reduced confidence negatively frame the hair problem.
+702	negative	Project failure produces explicit despair.
+703	negative	Hateful comments and online negativity dominate.
+704	negative	Repeated technology failures are explicitly judged bad luck and trouble.
+705	negative	Missing a desired event causes explicit sadness.
+706	neutral	Reports trying a study method without evaluating it.
+707	neutral	Reports organizing cleanup and awareness activities without an explicit emotional evaluation.
+708	positive	Favorite books and recommendations express favorable literary preferences.
+709	neutral	Reports experimenting with a bake-sale recipe without a clear emotional evaluation.
+710	positive	The teamwork slogan explicitly endorses collaboration.
+711	neutral	Reports attending a club meeting to explore interests without evaluating the experience.
+712	neutral	Reports exploring work experience without a clear emotional evaluation.
+713	neutral	Reports attending an informational assembly without an evaluative stance.
+714	neutral	Reports practicing a photography hobby without a clear emotional evaluation.
+715	neutral	Reports presenting an experiment and sharing knowledge without expressing a dominant sentiment.
+716	neutral	Reports a practical time-management goal without expressing an emotional evaluation.
+717	neutral	Reports volunteering and its social purpose without explicitly evaluating an emotional experience.
+718	neutral	Reports shared project responsibilities without a clear emotional evaluation.
+719	neutral	Reports debate participation for skill development without evaluating the experience.
+720	positive	Birthday celebration produces explicit joy and laughter.
+721	positive	Successful coding produces explicit excitement.
+722	positive	Applause expresses appreciation of classmates' talents.
+723	positive	Laughter and good vibes explicitly frame the hike positively.
+724	positive	Victory is explicitly celebrated.
+725	positive	A heartfelt letter favorably values connection.
+726	positive	A beautiful mural positively values collaboration and creativity.
+727	positive	Explicit positive vibes and celebration of creativity.
+728	positive	A personal best produces a positive thrill of victory.
+729	positive	Recognition produces triumph and smiles.
+730	positive	Love, laughter and good company express enjoyment.
+731	positive	Successful charity work produces explicit joy.
+732	positive	Diversity, music and delicious food are explicitly celebrated.
+733	positive	Bringing smiles positively frames the event despite difficult circumstances.
