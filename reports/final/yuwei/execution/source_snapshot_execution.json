@@ -1,0 +1,110 @@
+{
+  "source_commit": "5b0507578b3cb64be5b399f0ef484703bd16928a",
+  "execution_actor": "OpenAI Codex assistant",
+  "human_independent_reproduction_claimed": false,
+  "snapshot_method": "GitHub connector bytes, verified against every available Git blob SHA",
+  "verified_source_files": 331,
+  "unavailable_historical_artifacts": [
+    "initial_modeling/initial_model.joblib"
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0",
+    "ipython": "9.17.1"
+  },
+  "reserved_test_reopened": false,
+  "commands": [
+    {
+      "name": "label_structure",
+      "command": [
+        "python",
+        "scripts/validate_label_review.py",
+        "--reviewed",
+        "data/reviewed/adjudicated.csv"
+      ],
+      "return_code": 0,
+      "seconds": 4.61,
+      "log": "logs/label_structure.log"
+    },
+    {
+      "name": "country_extension",
+      "command": [
+        "python",
+        "scripts/country_comparisons.py"
+      ],
+      "return_code": 0,
+      "seconds": 15.83,
+      "log": "logs/country_extension.log"
+    },
+    {
+      "name": "country_arithmetic",
+      "command": [
+        "python",
+        "scripts/check_country_comparisons.py"
+      ],
+      "return_code": 0,
+      "seconds": 1.75,
+      "log": "logs/country_arithmetic.log"
+    },
+    {
+      "name": "four_notebooks",
+      "command": [
+        "python",
+        "scripts/reproduce.py"
+      ],
+      "return_code": 0,
+      "seconds": 41.05,
+      "log": "logs/four_notebooks.log"
+    },
+    {
+      "name": "liwen_robustness",
+      "command": [
+        "python",
+        "scripts/final_robustness.py"
+      ],
+      "return_code": 0,
+      "seconds": 6.55,
+      "log": "logs/liwen_robustness.log"
+    },
+    {
+      "name": "engineering_tests",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "return_code": 0,
+      "seconds": 7.23,
+      "log": "logs/engineering_tests.log"
+    },
+    {
+      "name": "fixed_split_development",
+      "command": [
+        "python",
+        "scripts/evaluate_sentiment.py",
+        "--reviewed",
+        "data/reviewed/adjudicated.csv",
+        "--split-manifest",
+        "initial_modeling/results/split_manifest.csv",
+        "--out",
+        "generated/yuwei_fixed_split_development"
+      ],
+      "return_code": 0,
+      "seconds": 5.53,
+      "log": "logs/fixed_split_development.log"
+    }
+  ],
+  "all_requested_source_checks_passed": true
+}

@@ -1,0 +1,711 @@
+source_record,reviewed_sentiment,decision_note
+2,positive,AI assistant proposed revision/check; not human-adjudicated: Enjoying a beautiful day expresses pleasure.
+3,negative,AI assistant proposed revision/check; not human-adjudicated: Terrible traffic is an explicit adverse evaluation.
+4,positive,AI assistant proposed revision/check; not human-adjudicated: Amazing workout and celebratory emphasis express satisfaction.
+5,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit excitement about the getaway.
+6,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports trying a recipe without evaluating it.
+7,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit gratitude for everyday life.
+8,positive,AI assistant proposed revision/check; not human-adjudicated: Cozy blankets and hot cocoa frame rain pleasantly.
+9,positive,AI assistant proposed revision/check; not human-adjudicated: Must-watch is an explicit recommendation.
+10,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports political discussion intensity without taking an evaluative stance.
+11,negative,AI assistant proposed revision/check; not human-adjudicated: Missing summer expresses longing for something absent.
+12,neutral,AI assistant proposed revision/check; not human-adjudicated: Announces publication and invites readers without evaluating the event.
+13,negative,AI assistant proposed revision/check; not human-adjudicated: Under the weather expresses feeling unwell.
+14,positive,AI assistant proposed revision/check; not human-adjudicated: Hidden gems positively evaluates the places being explored.
+15,positive,AI assistant proposed revision/check; not human-adjudicated: Exclamatory fitness goals and strength emoji convey upbeat motivation.
+16,neutral,AI assistant proposed revision/check; not human-adjudicated: States technological change without judging its value.
+17,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports reflection and anticipation without a clear emotional evaluation.
+18,positive,AI assistant proposed revision/check; not human-adjudicated: Cute furry friend and celebratory adoption convey affection.
+19,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports gaming with friends without an explicit evaluation.
+20,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports conference attendance without expressing an attitude.
+21,negative,AI assistant proposed revision/check; not human-adjudicated: Winter blues and feeling low explicitly express sadness.
+22,positive,AI assistant proposed revision/check; not human-adjudicated: Enjoying a good book expresses pleasure.
+23,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports exploration of virtual reality without evaluating it.
+24,positive,AI assistant proposed revision/check; not human-adjudicated: Productive completion of tasks conveys accomplishment.
+25,neutral,AI assistant proposed revision/check; not human-adjudicated: Challenging describes difficulty but does not establish satisfaction or distress.
+26,positive,AI assistant proposed revision/check; not human-adjudicated: Celebrating a milestone expresses achievement and joy.
+27,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports a social meal without expressing an evaluation.
+28,neutral,AI assistant proposed revision/check; not human-adjudicated: States a learning goal without an explicit emotional judgment.
+29,positive,AI assistant proposed revision/check; not human-adjudicated: A good book and valued quiet evening frame the experience pleasantly.
+30,neutral,AI assistant proposed revision/check; not human-adjudicated: Discusses mental health importance without expressing a dominant sentiment.
+31,neutral,AI assistant proposed revision/check; not human-adjudicated: Announces an unfinished painting without evaluating it.
+32,positive,AI assistant proposed revision/check; not human-adjudicated: Scenic views positively frame the anticipated road trip.
+33,positive,AI assistant proposed revision/check; not human-adjudicated: Explicitly enjoying tea and the sunset.
+34,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit enthusiasm about coding.
+35,positive,AI assistant proposed revision/check; not human-adjudicated: Feeling inspired is a clear positive response.
+36,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports a sports activity without evaluating the experience.
+37,positive,AI assistant proposed revision/check; not human-adjudicated: Quality time positively values the family interaction.
+38,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports future concert attendance without an evaluative statement.
+39,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports meditation practice without claiming a positive or negative result.
+40,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports trying a dessert recipe without evaluating it.
+41,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit excitement about the tournament.
+42,neutral,AI assistant proposed revision/check; not human-adjudicated: States a garden plan without expressing an attitude.
+43,positive,AI assistant proposed revision/check; not human-adjudicated: Birthday celebration and festive emoji express positive anticipation.
+44,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit accomplishment following a productive day.
+45,positive,AI assistant proposed revision/check; not human-adjudicated: Cozy evening and good movie positively evaluate the experience.
+46,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports planned gallery visits without evaluation.
+47,positive,AI assistant proposed revision/check; not human-adjudicated: Favorite author and exclamation express positive anticipation.
+48,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports meetup attendance without expressing sentiment.
+49,positive,AI assistant proposed revision/check; not human-adjudicated: Beauty explicitly appreciates nature.
+50,positive,AI assistant proposed revision/check; not human-adjudicated: Special dinner for loved ones conveys affectionate positive framing.
+51,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit optimism about the coming week.
+52,positive,AI assistant proposed revision/check; not human-adjudicated: Exclamatory fitness challenge and strength emoji convey motivated anticipation.
+53,positive,AI assistant proposed revision/check; not human-adjudicated: Scenic trails positively frame the bike ride.
+54,negative,AI assistant proposed revision/check; not human-adjudicated: Condemns perceived injustice.
+55,negative,AI assistant proposed revision/check; not human-adjudicated: Explicitly reports fear after a thriller.
+56,negative,AI assistant proposed revision/check; not human-adjudicated: Heartbreak at disaster news expresses grief.
+57,negative,AI assistant proposed revision/check; not human-adjudicated: Disgusting explicitly condemns environmental conditions.
+58,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit happiness and celebration of achievement.
+59,positive,AI assistant proposed revision/check; not human-adjudicated: Enjoyment of comedy and laughter express pleasure.
+60,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit love and positive wishes.
+61,positive,AI assistant proposed revision/check; not human-adjudicated: Amusement brightening the day is explicitly positive.
+62,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit enjoyment of a quiet evening.
+63,positive,AI assistant proposed revision/check; not human-adjudicated: Admiration of beauty on a peaceful hike.
+64,positive,AI assistant proposed revision/check; not human-adjudicated: Expresses affection toward followers.
+65,positive,AI assistant proposed revision/check; not human-adjudicated: Breathtaking sunset is framed with appreciative awe.
+66,negative,AI assistant proposed revision/check; not human-adjudicated: Explicit disappointment with restaurant service.
+67,positive,AI assistant proposed revision/check; not human-adjudicated: A gift making the day expresses delight.
+68,positive,AI assistant proposed revision/check; not human-adjudicated: Finding acceptance frames coping with difficulties constructively.
+69,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit adoration and affection for a pet.
+70,positive,AI assistant proposed revision/check; not human-adjudicated: Thrilling adventure positively frames anticipation.
+71,positive,"AI assistant proposed revision/check; not human-adjudicated: Although initially bitter, the experience is reframed as a valuable lesson."
+72,positive,AI assistant proposed revision/check; not human-adjudicated: Finding calmness is a favorable outcome amid busyness.
+73,negative,AI assistant proposed revision/check; not human-adjudicated: Confusion clouding the mind expresses distress or difficulty.
+74,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit excitement about vacation.
+75,positive,AI assistant proposed revision/check; not human-adjudicated: Kindness restoring faith expresses a favorable response.
+76,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit pride in personal achievement.
+77,negative,AI assistant proposed revision/check; not human-adjudicated: Explicit shame about failing to oppose injustice.
+78,negative,AI assistant proposed revision/check; not human-adjudicated: Explicit anger after an argument.
+79,negative,AI assistant proposed revision/check; not human-adjudicated: Fear causing sleeplessness expresses distress.
+80,negative,AI assistant proposed revision/check; not human-adjudicated: Explicit sadness at separation from a friend.
+81,negative,AI assistant proposed revision/check; not human-adjudicated: Disgust explicitly condemns corruption.
+82,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit happiness about a new family member.
+83,positive,AI assistant proposed revision/check; not human-adjudicated: Comedy and laughter are framed as joyful.
+84,positive,AI assistant proposed revision/check; not human-adjudicated: Love and appreciation of a beautiful day.
+85,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit amusement at a pet's behavior.
+86,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit enjoyment of the trip.
+87,positive,AI assistant proposed revision/check; not human-adjudicated: Expresses admiration for volunteers.
+88,positive,AI assistant proposed revision/check; not human-adjudicated: Expresses affection toward friends and family.
+89,positive,AI assistant proposed revision/check; not human-adjudicated: Appreciative awe at the night sky's beauty.
+90,negative,AI assistant proposed revision/check; not human-adjudicated: Explicit disappointment with lack of progress.
+91,positive,AI assistant proposed revision/check; not human-adjudicated: Tears are explicitly tears of joy after a friend's visit.
+92,positive,AI assistant proposed revision/check; not human-adjudicated: Embracing acceptance positively frames life's variability.
+93,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit adoration of a rescue puppy.
+94,positive,AI assistant proposed revision/check; not human-adjudicated: Much-awaited release implies desired positive anticipation.
+95,negative,AI assistant proposed revision/check; not human-adjudicated: Bitter customer-service experience is an adverse evaluation.
+96,positive,AI assistant proposed revision/check; not human-adjudicated: Finding calmness is a favorable response to daily chaos.
+97,negative,AI assistant proposed revision/check; not human-adjudicated: Confusion and difficulty understanding events express discomfort.
+98,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit excitement about a birthday party.
+99,positive,AI assistant proposed revision/check; not human-adjudicated: Kindness making the day expresses happiness.
+100,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit pride in completing a challenge.
+101,negative,AI assistant proposed revision/check; not human-adjudicated: Explicit shame about not opposing injustice.
+102,positive,AI assistant proposed revision/check; not human-adjudicated: Beauty positively values diversity.
+103,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit excitement about a quiet reading evening.
+104,negative,AI assistant proposed revision/check; not human-adjudicated: Bitterness about unfair treatment at work.
+105,positive,AI assistant proposed revision/check; not human-adjudicated: Mindfulness is associated with achieved calmness.
+106,negative,AI assistant proposed revision/check; not human-adjudicated: Confusion about life choices expresses difficulty.
+107,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit excitement about exploring new places.
+108,positive,AI assistant proposed revision/check; not human-adjudicated: Kindness restoring faith expresses appreciation.
+109,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit pride in achieved goals.
+110,negative,AI assistant proposed revision/check; not human-adjudicated: Explicit shame about violating personal values.
+111,positive,AI assistant proposed revision/check; not human-adjudicated: Memories produce explicit elation.
+112,positive,AI assistant proposed revision/check; not human-adjudicated: Victory produces explicit euphoria.
+113,positive,AI assistant proposed revision/check; not human-adjudicated: Nature's beauty brings contentment.
+114,positive,AI assistant proposed revision/check; not human-adjudicated: Serene meditation brings inner peace.
+115,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit gratitude for blessings.
+116,positive,AI assistant proposed revision/check; not human-adjudicated: Hope for a brighter future dominates the acknowledged challenges.
+117,positive,AI assistant proposed revision/check; not human-adjudicated: Feeling empowered to help the community.
+118,positive,AI assistant proposed revision/check; not human-adjudicated: Compassionate support of charity is favorably framed.
+119,positive,AI assistant proposed revision/check; not human-adjudicated: Tender connection with loved ones conveys affection.
+120,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit excitement about a special announcement.
+121,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit enthusiasm about a new project.
+122,positive,AI assistant proposed revision/check; not human-adjudicated: Reaching a milestone brings fulfillment.
+123,positive,AI assistant proposed revision/check; not human-adjudicated: Reverence appreciates the landmark's beauty.
+124,positive,AI assistant proposed revision/check; not human-adjudicated: Reunion with friends causes elation.
+125,positive,AI assistant proposed revision/check; not human-adjudicated: Concert experience produces euphoria.
+126,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit contentment with a quiet Sunday.
+127,positive,AI assistant proposed revision/check; not human-adjudicated: A favorite book brings serenity.
+128,positive,AI assistant proposed revision/check; not human-adjudicated: Gratitude for support dominates the reference to hardship.
+129,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit hope about a new journey.
+130,positive,AI assistant proposed revision/check; not human-adjudicated: Learning and growth are framed as empowering.
+131,positive,AI assistant proposed revision/check; not human-adjudicated: Expresses compassionate concern for people in need.
+132,positive,AI assistant proposed revision/check; not human-adjudicated: Warmth and tenderness positively frame the evening.
+133,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit excitement about adventure.
+134,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit enthusiasm about a creative project.
+135,positive,AI assistant proposed revision/check; not human-adjudicated: Completing a workout brings fulfillment.
+136,positive,AI assistant proposed revision/check; not human-adjudicated: Reverence appreciates museum artistry.
+137,positive,AI assistant proposed revision/check; not human-adjudicated: Achieving a goal causes elation.
+138,positive,AI assistant proposed revision/check; not human-adjudicated: Discovery of a hidden gem causes elation.
+139,positive,AI assistant proposed revision/check; not human-adjudicated: Birthday surprise produces euphoria.
+140,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit contentment with a home-cooked meal.
+141,positive,AI assistant proposed revision/check; not human-adjudicated: Peaceful music brings serenity.
+142,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit gratitude for community support.
+143,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit hope about business prospects.
+144,positive,AI assistant proposed revision/check; not human-adjudicated: Mentoring is favorably framed as empowering.
+145,positive,AI assistant proposed revision/check; not human-adjudicated: Compassion and community kindness are favorably valued.
+146,positive,AI assistant proposed revision/check; not human-adjudicated: Tenderness in a heartfelt message conveys affection.
+147,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit excitement before a desired trip.
+148,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit enthusiasm about an artistic project.
+149,positive,AI assistant proposed revision/check; not human-adjudicated: Helping others brings fulfillment.
+150,positive,AI assistant proposed revision/check; not human-adjudicated: Reverence positively values historical significance.
+151,positive,AI assistant proposed revision/check; not human-adjudicated: Fitness achievement brings elation.
+152,positive,AI assistant proposed revision/check; not human-adjudicated: Successful launch produces euphoria.
+153,positive,AI assistant proposed revision/check; not human-adjudicated: A loved one's embrace brings contentment.
+154,positive,AI assistant proposed revision/check; not human-adjudicated: Sunset beauty brings serenity.
+155,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit gratitude for daily joys.
+156,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit hope about personal growth.
+157,positive,AI assistant proposed revision/check; not human-adjudicated: Skill learning is framed as empowering.
+158,positive,AI assistant proposed revision/check; not human-adjudicated: Charity volunteering is described with compassionate appreciation.
+159,positive,AI assistant proposed revision/check; not human-adjudicated: Tenderness toward a pet conveys affection.
+160,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit excitement about a festival.
+161,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit enthusiasm about home improvement.
+162,positive,AI assistant proposed revision/check; not human-adjudicated: Completing a puzzle brings fulfillment.
+163,positive,AI assistant proposed revision/check; not human-adjudicated: Reverence appreciates natural wonders.
+164,positive,AI assistant proposed revision/check; not human-adjudicated: Reunion with a childhood friend causes elation.
+165,negative,AI assistant proposed revision/check; not human-adjudicated: Despair following another setback expresses suffering.
+166,negative,AI assistant proposed revision/check; not human-adjudicated: Grief and painful missing of a loved one.
+167,negative,AI assistant proposed revision/check; not human-adjudicated: Loneliness is framed as an unwelcome encroachment.
+168,negative,AI assistant proposed revision/check; not human-adjudicated: Jealousy is described as consuming the speaker.
+169,negative,AI assistant proposed revision/check; not human-adjudicated: Resentment follows betrayal.
+170,negative,AI assistant proposed revision/check; not human-adjudicated: Obstacles cause mounting frustration.
+171,negative,AI assistant proposed revision/check; not human-adjudicated: Endless dullness makes boredom explicitly unpleasant.
+172,negative,AI assistant proposed revision/check; not human-adjudicated: Anxiety and worry dominate the speaker's experience.
+173,negative,AI assistant proposed revision/check; not human-adjudicated: Intimidation about the future expresses fear.
+174,negative,AI assistant proposed revision/check; not human-adjudicated: Accumulating challenges cause helplessness.
+175,negative,AI assistant proposed revision/check; not human-adjudicated: Envy is described as eating away at the speaker.
+176,negative,AI assistant proposed revision/check; not human-adjudicated: Regret about lost opportunities haunts the speaker.
+177,negative,AI assistant proposed revision/check; not human-adjudicated: Disgust condemns injustice and cruelty.
+178,negative,AI assistant proposed revision/check; not human-adjudicated: Despair is accompanied by loss of hope.
+179,negative,AI assistant proposed revision/check; not human-adjudicated: Grief and persistent tears express suffering.
+180,negative,AI assistant proposed revision/check; not human-adjudicated: Loneliness and an unmet wish for connection.
+181,negative,AI assistant proposed revision/check; not human-adjudicated: Jealousy harms confidence and is called toxic.
+182,negative,AI assistant proposed revision/check; not human-adjudicated: Resentment is described as poisoning relationships.
+183,negative,AI assistant proposed revision/check; not human-adjudicated: Escalating frustration is emotionally adverse.
+184,negative,AI assistant proposed revision/check; not human-adjudicated: Boredom makes life feel mundane.
+185,negative,AI assistant proposed revision/check; not human-adjudicated: Anxiety is described as relentless and restrictive.
+186,negative,AI assistant proposed revision/check; not human-adjudicated: Challenges produce intimidation and fear.
+187,negative,AI assistant proposed revision/check; not human-adjudicated: Helplessness and overwhelming problems express distress.
+188,negative,AI assistant proposed revision/check; not human-adjudicated: Envy is explicitly described as poisoning thoughts.
+189,negative,AI assistant proposed revision/check; not human-adjudicated: Regret concerns a painful present.
+190,negative,AI assistant proposed revision/check; not human-adjudicated: Disgust condemns corruption.
+191,negative,AI assistant proposed revision/check; not human-adjudicated: Despair makes each day seem darker.
+192,negative,AI assistant proposed revision/check; not human-adjudicated: Overwhelming grief expresses emotional suffering.
+193,negative,AI assistant proposed revision/check; not human-adjudicated: Loneliness and unmet yearning for connection.
+194,negative,AI assistant proposed revision/check; not human-adjudicated: Jealousy and resentment are framed as poisonous.
+195,negative,AI assistant proposed revision/check; not human-adjudicated: Unhealed resentment is explicitly painful.
+196,negative,AI assistant proposed revision/check; not human-adjudicated: Escalating frustration is compared to a thunderstorm.
+197,negative,AI assistant proposed revision/check; not human-adjudicated: Boredom and stagnation carry an unfavorable evaluation.
+198,positive,AI assistant proposed revision/check; not human-adjudicated: Discovery and a desired pursuit of knowledge frame curiosity constructively.
+199,neutral,AI assistant proposed revision/check; not human-adjudicated: Indifference and detachment are described without a clear favorable or adverse evaluation.
+200,negative,AI assistant proposed revision/check; not human-adjudicated: Perpetual confusion and chaotic difficulty understanding life.
+201,negative,AI assistant proposed revision/check; not human-adjudicated: Numbness is a defensive response to overwhelming emotion.
+202,negative,AI assistant proposed revision/check; not human-adjudicated: Melancholy and longing for lost time dominate the sunset scene.
+203,exclude,AI assistant proposed revision/check; not human-adjudicated: Bittersweet nostalgia combines positive recollection and sadness without a clear dominant polarity.
+204,exclude,AI assistant proposed revision/check; not human-adjudicated: Explicitly conflicting emotions and ambivalence leave no dominant polarity.
+205,positive,AI assistant proposed revision/check; not human-adjudicated: Acceptance positively frames life's changes.
+206,positive,AI assistant proposed revision/check; not human-adjudicated: Determination positively frames overcoming challenges and achieving goals.
+207,positive,AI assistant proposed revision/check; not human-adjudicated: Nature provides serenity and a tranquil retreat.
+208,neutral,AI assistant proposed revision/check; not human-adjudicated: Describes intellectual curiosity without clearly evaluating an outcome or emotional state.
+209,neutral,AI assistant proposed revision/check; not human-adjudicated: Explicit indifference and detachment without evaluative distress.
+210,negative,AI assistant proposed revision/check; not human-adjudicated: Entanglement and reigning confusion frame thinking as difficult.
+211,negative,AI assistant proposed revision/check; not human-adjudicated: Numb facade conceals explicit inner turmoil.
+212,negative,AI assistant proposed revision/check; not human-adjudicated: Melancholy and forgotten dreams express wistful sadness.
+213,exclude,AI assistant proposed revision/check; not human-adjudicated: Nostalgia for old journal memories has unresolved emotional valence.
+214,exclude,AI assistant proposed revision/check; not human-adjudicated: Explicitly conflicting feelings and ambivalence lack a dominant polarity.
+215,positive,AI assistant proposed revision/check; not human-adjudicated: Acceptance of imperfection is linked to self-love.
+216,positive,AI assistant proposed revision/check; not human-adjudicated: Determination brings progress toward desired dreams.
+217,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit serenity and peaceful retreat by the ocean.
+218,positive,AI assistant proposed revision/check; not human-adjudicated: Adventurous exploration and a spark of curiosity positively frame learning.
+219,neutral,AI assistant proposed revision/check; not human-adjudicated: Nonchalance and indifference do not clearly express approval or distress.
+220,negative,AI assistant proposed revision/check; not human-adjudicated: A perplexed mind wrestling with life's complexity expresses difficulty.
+221,negative,AI assistant proposed revision/check; not human-adjudicated: Emotional numbness is a response to ongoing struggles.
+222,negative,AI assistant proposed revision/check; not human-adjudicated: Melancholy and a wistful heart express sadness.
+223,exclude,AI assistant proposed revision/check; not human-adjudicated: Nostalgia produces both smiles and tears without a dominant evaluation.
+224,exclude,AI assistant proposed revision/check; not human-adjudicated: Opposing emotions and ambivalence leave the polarity unresolved.
+225,positive,AI assistant proposed revision/check; not human-adjudicated: Acceptance positively embraces life's imperfections.
+226,positive,AI assistant proposed revision/check; not human-adjudicated: Determination and ambitious achievement are favorably framed.
+227,positive,AI assistant proposed revision/check; not human-adjudicated: Forest serenity brings explicit peace.
+228,neutral,AI assistant proposed revision/check; not human-adjudicated: Indifference and observation lack a clear evaluative stance.
+229,negative,AI assistant proposed revision/check; not human-adjudicated: Confusion makes navigating thoughts persistently difficult.
+230,exclude,AI assistant proposed revision/check; not human-adjudicated: Protective resilience and emotional numbness create an ambiguous overall evaluation.
+231,negative,AI assistant proposed revision/check; not human-adjudicated: Explicit melancholy dominates the wistful recollection despite bittersweet wording.
+232,exclude,AI assistant proposed revision/check; not human-adjudicated: Nostalgia for diary memories does not establish a dominant positive or negative evaluation.
+233,exclude,AI assistant proposed revision/check; not human-adjudicated: Conflicting emotions and ambivalence leave the decision's polarity unresolved.
+234,positive,AI assistant proposed revision/check; not human-adjudicated: Acceptance positively values imperfections and beautiful chaos.
+235,positive,AI assistant proposed revision/check; not human-adjudicated: Determination positively supports extraordinary achievements.
+236,positive,AI assistant proposed revision/check; not human-adjudicated: Serenity and tranquil escape positively frame the rain.
+237,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports curiosity and pursuit of knowledge without a clear emotional evaluation.
+238,neutral,AI assistant proposed revision/check; not human-adjudicated: Nonchalance and indifference convey no clear favorable or adverse judgment.
+239,negative,AI assistant proposed revision/check; not human-adjudicated: Being lost and confused is framed as obstructing clarity.
+240,negative,AI assistant proposed revision/check; not human-adjudicated: Emotional numbness is associated with turbulent emotional distress.
+241,negative,AI assistant proposed revision/check; not human-adjudicated: Melancholy and wistful yearning express sadness.
+242,exclude,AI assistant proposed revision/check; not human-adjudicated: Memories explicitly combine laughter and tears without a dominant polarity.
+243,exclude,AI assistant proposed revision/check; not human-adjudicated: Conflicting emotions and ambivalence leave the polarity unresolved.
+244,positive,AI assistant proposed revision/check; not human-adjudicated: Acceptance appreciates the beauty of imperfections.
+245,positive,AI assistant proposed revision/check; not human-adjudicated: Determination turns desired dreams into achievements.
+246,positive,AI assistant proposed revision/check; not human-adjudicated: Nature is explicitly framed as bringing peace.
+247,positive,AI assistant proposed revision/check; not human-adjudicated: Fearless exploration positively frames curiosity.
+249,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit carefree joy and zest.
+250,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit contentment and serenity.
+251,positive,AI assistant proposed revision/check; not human-adjudicated: Hope and optimism positively frame future dreams.
+252,positive,AI assistant proposed revision/check; not human-adjudicated: Pride and accomplishment positively value achievement.
+253,positive,AI assistant proposed revision/check; not human-adjudicated: Gratitude and appreciation dominate the imagery.
+254,positive,AI assistant proposed revision/check; not human-adjudicated: Empathetic understanding and connection are positively valued.
+255,positive,AI assistant proposed revision/check; not human-adjudicated: Compassionate care positively responds to suffering.
+256,positive,"AI assistant proposed revision/check; not human-adjudicated: Explicit laughter, joy and lightheartedness."
+257,positive,AI assistant proposed revision/check; not human-adjudicated: Freedom and independence are favorably framed as unburdened flight.
+258,positive,AI assistant proposed revision/check; not human-adjudicated: Inspiration and creative possibility are favorably framed.
+259,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit hope and positive anticipation.
+260,positive,AI assistant proposed revision/check; not human-adjudicated: Confidence positively frames conquered challenges and victories.
+261,positive,AI assistant proposed revision/check; not human-adjudicated: Moonlit serenade and desired wandering are appreciatively framed.
+262,positive,AI assistant proposed revision/check; not human-adjudicated: Knowledge is positively valued as treasure.
+263,exclude,AI assistant proposed revision/check; not human-adjudicated: Ambivalence between choices and uncertainties gives no dominant polarity.
+264,positive,AI assistant proposed revision/check; not human-adjudicated: Gratitude positively values blessings and precious moments.
+265,positive,"AI assistant proposed revision/check; not human-adjudicated: Explicit enthusiasm, laughter and joy."
+266,positive,AI assistant proposed revision/check; not human-adjudicated: Empathy and kindness are favorably framed despite tears imagery.
+267,positive,AI assistant proposed revision/check; not human-adjudicated: Pride positively values achievements and success.
+268,positive,AI assistant proposed revision/check; not human-adjudicated: Hope and optimism positively frame the future.
+269,positive,"AI assistant proposed revision/check; not human-adjudicated: Explicit playfulness, laughter and joy."
+270,positive,AI assistant proposed revision/check; not human-adjudicated: Creative inspiration is favorably framed as a masterpiece.
+271,positive,"AI assistant proposed revision/check; not human-adjudicated: Explicit contentment, peace and acceptance."
+272,positive,AI assistant proposed revision/check; not human-adjudicated: Compassionate care is the favorable response to sorrow.
+273,positive,AI assistant proposed revision/check; not human-adjudicated: Freedom and desired possibilities are favorably framed.
+274,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit gratefulness and appreciation.
+275,positive,AI assistant proposed revision/check; not human-adjudicated: Confidence and grace positively frame handling challenges.
+276,positive,"AI assistant proposed revision/check; not human-adjudicated: Explicit hope, optimism and brighter prospects."
+277,positive,"AI assistant proposed revision/check; not human-adjudicated: Playfulness, joy and laughter frame responsibilities positively."
+278,positive,AI assistant proposed revision/check; not human-adjudicated: Inspiration and imaginative creation are appreciatively framed.
+279,positive,AI assistant proposed revision/check; not human-adjudicated: Hopeful anticipation positively frames future dreams.
+280,positive,AI assistant proposed revision/check; not human-adjudicated: Empathy and kindness are favorably framed despite tears imagery.
+296,positive,AI assistant proposed revision/check; not human-adjudicated: Hope and optimism positively frame the future; same text as record 268.
+298,negative,"AI assistant proposed revision/check; not human-adjudicated: Despair, shattered feelings and hopelessness express suffering."
+299,negative,AI assistant proposed revision/check; not human-adjudicated: Bitterness and resentment are explicitly poisonous.
+300,negative,AI assistant proposed revision/check; not human-adjudicated: Loneliness and repeatedly unmet connection express distress.
+301,negative,AI assistant proposed revision/check; not human-adjudicated: Unfulfilled yearning and haunting solitude express loss.
+302,negative,AI assistant proposed revision/check; not human-adjudicated: Fear and imagined horrors imprison the mind.
+303,negative,AI assistant proposed revision/check; not human-adjudicated: Apprehension and anticipated failure express anxiety.
+304,negative,AI assistant proposed revision/check; not human-adjudicated: Responsibilities produce overwhelming exhaustion.
+305,negative,AI assistant proposed revision/check; not human-adjudicated: Jealousy is explicitly framed as a dark influence.
+306,negative,AI assistant proposed revision/check; not human-adjudicated: Betrayal and broken trust cause devastation.
+307,negative,AI assistant proposed revision/check; not human-adjudicated: Unmet expectations cause explicit frustration and annoyance.
+308,negative,AI assistant proposed revision/check; not human-adjudicated: Envy and unreachable desires cause heartache.
+309,negative,AI assistant proposed revision/check; not human-adjudicated: Dismissiveness denies recognition and understanding to others.
+310,negative,AI assistant proposed revision/check; not human-adjudicated: Shattered dreams and frustration express disappointment.
+311,negative,AI assistant proposed revision/check; not human-adjudicated: Loneliness and solitude are framed as emotionally painful.
+312,negative,AI assistant proposed revision/check; not human-adjudicated: Fear of the unknown and anxiety dominate.
+313,negative,AI assistant proposed revision/check; not human-adjudicated: Bitterness recalls persistent emotional wounds.
+314,negative,AI assistant proposed revision/check; not human-adjudicated: Pressure and expectations overwhelm the speaker.
+315,negative,AI assistant proposed revision/check; not human-adjudicated: Jealousy is explicitly poisonous and causes discontent.
+316,negative,AI assistant proposed revision/check; not human-adjudicated: Betrayal destroys trust and causes pain.
+317,negative,AI assistant proposed revision/check; not human-adjudicated: Failed attempts to repair connection cause frustration.
+318,negative,AI assistant proposed revision/check; not human-adjudicated: Envy and unattained success are described as bitter.
+319,neutral,AI assistant proposed revision/check; not human-adjudicated: Describes a guarded performance of indifference without a clear emotional evaluation.
+320,negative,AI assistant proposed revision/check; not human-adjudicated: Utter hopelessness and despair obscure the future.
+321,negative,AI assistant proposed revision/check; not human-adjudicated: Bitterness and resentment are framed as freezing and precarious.
+322,negative,AI assistant proposed revision/check; not human-adjudicated: Loneliness and isolation are framed as cold and empty.
+323,negative,AI assistant proposed revision/check; not human-adjudicated: Unfulfilled yearning explicitly causes heartache.
+324,negative,AI assistant proposed revision/check; not human-adjudicated: Terror and imagined monsters express fear.
+325,negative,AI assistant proposed revision/check; not human-adjudicated: Apprehension and a storm of doubt express anxiety.
+326,negative,AI assistant proposed revision/check; not human-adjudicated: Expectations and pressure threaten resilience.
+327,negative,AI assistant proposed revision/check; not human-adjudicated: Jealousy is described as an intensifying painful wound.
+328,negative,AI assistant proposed revision/check; not human-adjudicated: Devastation and shattered dreams express loss.
+329,negative,AI assistant proposed revision/check; not human-adjudicated: Failed understanding and miscommunication cause frustration.
+330,negative,AI assistant proposed revision/check; not human-adjudicated: Unreachable opportunities cause envious heartache.
+331,neutral,AI assistant proposed revision/check; not human-adjudicated: Guarded performance of indifference lacks a clear emotional evaluation; same text as record 319.
+332,negative,AI assistant proposed revision/check; not human-adjudicated: Shattered dreams and frustration express disappointment; same text as record 310.
+334,positive,AI assistant proposed revision/check; not human-adjudicated: Breathtaking sunrise is framed with appreciative awe.
+335,positive,AI assistant proposed revision/check; not human-adjudicated: Determination positively frames dealing with challenges.
+336,exclude,AI assistant proposed revision/check; not human-adjudicated: Nostalgia from old photographs has no clear dominant emotional valence.
+337,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit thrill at a festival's grandeur.
+338,positive,AI assistant proposed revision/check; not human-adjudicated: Rain brings explicit calmness.
+339,positive,AI assistant proposed revision/check; not human-adjudicated: Overwhelming support is favorably framed during a challenge.
+340,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit excitement about a long-awaited vacation.
+341,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit gratitude for life lessons.
+342,exclude,AI assistant proposed revision/check; not human-adjudicated: Explicit bittersweet feelings at farewell leave positive and negative evaluations unresolved.
+343,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports curiosity about a ruin without a clear favorable or adverse evaluation.
+344,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit admiration of a handcrafted work.
+345,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit joy at cozy warmth.
+346,positive,AI assistant proposed revision/check; not human-adjudicated: Vibrant sunset colors inspire the speaker.
+347,positive,AI assistant proposed revision/check; not human-adjudicated: Invigorating exercise produces motivation.
+348,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit gratitude for simple pleasures.
+349,positive,AI assistant proposed revision/check; not human-adjudicated: Conquering a trail produces empowerment.
+350,positive,AI assistant proposed revision/check; not human-adjudicated: Kittens' playfulness produces amusement.
+351,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports contemplation without a dominant evaluative emotion.
+352,positive,AI assistant proposed revision/check; not human-adjudicated: Reunion with friends is explicitly joyful.
+353,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit excitement about a surprise celebration.
+354,positive,AI assistant proposed revision/check; not human-adjudicated: Successful project completion produces satisfaction.
+355,positive,AI assistant proposed revision/check; not human-adjudicated: Feeling blessed explicitly appreciates community support.
+356,positive,AI assistant proposed revision/check; not human-adjudicated: Captivation and serenity positively evaluate the garden.
+357,positive,AI assistant proposed revision/check; not human-adjudicated: Adventure is framed as a desired future experience.
+358,positive,AI assistant proposed revision/check; not human-adjudicated: Achieved personal growth is favorably valued.
+359,positive,AI assistant proposed revision/check; not human-adjudicated: Childhood favorites provide an explicitly favorable object of remembrance.
+360,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit appreciation of culture encountered during travel.
+361,positive,AI assistant proposed revision/check; not human-adjudicated: Overcoming anxiety increases confidence.
+362,positive,AI assistant proposed revision/check; not human-adjudicated: Family laughter produces contentment.
+363,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit enthusiasm about learning.
+364,positive,AI assistant proposed revision/check; not human-adjudicated: Discovery produces explicit delight.
+365,positive,AI assistant proposed revision/check; not human-adjudicated: Completing a workout produces accomplishment.
+366,positive,AI assistant proposed revision/check; not human-adjudicated: Rainbow beauty is appreciatively framed with wonder.
+367,positive,AI assistant proposed revision/check; not human-adjudicated: Optimism dominates the acknowledged difficult circumstances.
+368,positive,AI assistant proposed revision/check; not human-adjudicated: Career achievement produces pride.
+369,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit happiness associated with pleasant spring imagery.
+370,positive,AI assistant proposed revision/check; not human-adjudicated: Finding a rare book produces elation.
+371,neutral,AI assistant proposed revision/check; not human-adjudicated: Curiosity about an archaeological mystery has no clearly expressed polarity.
+372,positive,AI assistant proposed revision/check; not human-adjudicated: Mesmerized attention appreciatively frames the fireflies.
+373,positive,AI assistant proposed revision/check; not human-adjudicated: Colorful art is appreciatively framed as an intriguing symphony.
+374,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit giggles and joy.
+375,positive,AI assistant proposed revision/check; not human-adjudicated: Mindfulness is associated with serenity.
+376,positive,AI assistant proposed revision/check; not human-adjudicated: Soaring aspiration positively frames pursuing dreams.
+377,positive,AI assistant proposed revision/check; not human-adjudicated: Elegance is appreciatively framed as spellbinding.
+378,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit whimsical delight.
+379,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports pensive contemplation without a clear emotional evaluation.
+380,positive,AI assistant proposed revision/check; not human-adjudicated: Thrill and exhilaration positively frame rollercoaster speed.
+381,positive,AI assistant proposed revision/check; not human-adjudicated: Harmony and unity are favorably valued.
+382,positive,AI assistant proposed revision/check; not human-adjudicated: Artistic creativity is favorably framed as a productive burst.
+383,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit radiant joy.
+384,positive,AI assistant proposed revision/check; not human-adjudicated: Cosmic vastness is framed with appreciative wonder.
+385,positive,AI assistant proposed revision/check; not human-adjudicated: The seaside explicitly rejuvenates the speaker.
+386,positive,AI assistant proposed revision/check; not human-adjudicated: A serene forest provides inspiration.
+387,positive,AI assistant proposed revision/check; not human-adjudicated: Savoring warmth expresses pleasure.
+388,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit gratitude for shared family laughter.
+389,positive,AI assistant proposed revision/check; not human-adjudicated: Savoring flavors expresses enjoyment of travel and food.
+390,positive,AI assistant proposed revision/check; not human-adjudicated: Completing a puzzle produces euphoria.
+391,positive,AI assistant proposed revision/check; not human-adjudicated: Architecture is appreciatively framed with awe.
+392,positive,AI assistant proposed revision/check; not human-adjudicated: Captivation explicitly appreciates beauty.
+393,positive,AI assistant proposed revision/check; not human-adjudicated: The violin melodies are explicitly enchanting.
+394,positive,AI assistant proposed revision/check; not human-adjudicated: Laughter and carnival activity are explicitly joyful.
+395,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports inward exploration during meditation without a clear evaluative outcome.
+396,positive,AI assistant proposed revision/check; not human-adjudicated: Free-spirited soaring favorably frames the coastal experience.
+397,positive,AI assistant proposed revision/check; not human-adjudicated: Elegance and dazzling costumes are appreciatively framed.
+398,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit whimsical delight.
+399,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports reflective contemplation without a clear emotional evaluation.
+400,positive,AI assistant proposed revision/check; not human-adjudicated: Riding an adrenaline rush frames the rollercoaster as an enjoyable thrill.
+401,positive,AI assistant proposed revision/check; not human-adjudicated: Harmony and unity are favorably valued.
+402,positive,AI assistant proposed revision/check; not human-adjudicated: Artistic creativity is favorably framed as a productive burst.
+403,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit radiant joy.
+404,positive,AI assistant proposed revision/check; not human-adjudicated: Cosmic vastness is framed with appreciative awe.
+409,positive,AI assistant proposed revision/check; not human-adjudicated: Savoring international flavors expresses pleasure.
+410,positive,AI assistant proposed revision/check; not human-adjudicated: Perfect puzzle completion produces euphoria.
+411,positive,AI assistant proposed revision/check; not human-adjudicated: Architectural grandeur is framed with appreciative awe.
+412,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports curiosity about a site without a clear positive or negative evaluation.
+413,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit giddy excitement about snowfall.
+414,positive,AI assistant proposed revision/check; not human-adjudicated: Fresh bread produces contentment.
+415,positive,AI assistant proposed revision/check; not human-adjudicated: Resilience inspires the speaker.
+416,positive,AI assistant proposed revision/check; not human-adjudicated: A captivating novel positively absorbs the reader's attention.
+417,exclude,AI assistant proposed revision/check; not human-adjudicated: Nostalgia about a family album lacks a clear dominant polarity.
+418,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit inspiration associated with a shooting star.
+419,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit gratitude for a simple pleasure.
+420,positive,AI assistant proposed revision/check; not human-adjudicated: Marveling appreciatively frames a vibrant market.
+421,positive,AI assistant proposed revision/check; not human-adjudicated: The lakeside sunset produces serenity.
+422,negative,AI assistant proposed revision/check; not human-adjudicated: Lost love evokes explicit sorrow.
+423,negative,AI assistant proposed revision/check; not human-adjudicated: Loneliness grows heavier and produces emotional numbness.
+424,negative,AI assistant proposed revision/check; not human-adjudicated: Tears and mourning express loss of friendship.
+425,negative,AI assistant proposed revision/check; not human-adjudicated: Despair and darkness express hopelessness.
+426,negative,AI assistant proposed revision/check; not human-adjudicated: Betrayal destroys trust.
+427,negative,AI assistant proposed revision/check; not human-adjudicated: Aching heart and pain express suffering.
+428,negative,AI assistant proposed revision/check; not human-adjudicated: Sadness dominates every thought.
+429,negative,AI assistant proposed revision/check; not human-adjudicated: Persistent regrets haunt the speaker.
+430,negative,AI assistant proposed revision/check; not human-adjudicated: Grief and loss are explicitly painful.
+431,negative,AI assistant proposed revision/check; not human-adjudicated: Isolation is framed as worsening emotional coldness.
+432,negative,AI assistant proposed revision/check; not human-adjudicated: Disappointment and shattered hopes are explicitly adverse.
+433,negative,AI assistant proposed revision/check; not human-adjudicated: Lost love is remembered with explicit pain.
+434,negative,AI assistant proposed revision/check; not human-adjudicated: Deepening heartache and despair express suffering.
+435,negative,AI assistant proposed revision/check; not human-adjudicated: Melancholy dominates the bittersweet solitude imagery.
+436,negative,AI assistant proposed revision/check; not human-adjudicated: Bitterness is explicitly poisonous to a wounded heart.
+437,negative,AI assistant proposed revision/check; not human-adjudicated: Emotional exhaustion and crushing responsibility express distress.
+438,negative,AI assistant proposed revision/check; not human-adjudicated: Sorrow and loss are explicitly painful.
+439,negative,AI assistant proposed revision/check; not human-adjudicated: Darkness and despair dominate.
+440,negative,AI assistant proposed revision/check; not human-adjudicated: Desperation and lack of hope dominate the plea for relief.
+441,negative,AI assistant proposed revision/check; not human-adjudicated: Shattered dreams and emotional ruin express loss.
+442,negative,AI assistant proposed revision/check; not human-adjudicated: Shattered dreams and scattered hope express loss.
+443,negative,AI assistant proposed revision/check; not human-adjudicated: Regret and remorse dominate despite an attempt to avoid them.
+444,negative,AI assistant proposed revision/check; not human-adjudicated: Grief and lost joy dominate.
+445,negative,AI assistant proposed revision/check; not human-adjudicated: Relentless loneliness is adverse.
+446,negative,AI assistant proposed revision/check; not human-adjudicated: Betrayal is bitter and damages trust.
+447,negative,AI assistant proposed revision/check; not human-adjudicated: Ruined hope and shattered dreams express loss.
+448,negative,AI assistant proposed revision/check; not human-adjudicated: Heartbreak and despair dominate.
+449,negative,AI assistant proposed revision/check; not human-adjudicated: Tears explicitly express grief.
+450,negative,AI assistant proposed revision/check; not human-adjudicated: Lost trust and broken promises express disappointment.
+451,exclude,AI assistant proposed revision/check; not human-adjudicated: Shattered dreams and active resilience compete without a clear dominant emotional evaluation.
+452,negative,AI assistant proposed revision/check; not human-adjudicated: Solitude is framed as suffocating after lost laughter.
+453,negative,AI assistant proposed revision/check; not human-adjudicated: Lost possibilities persistently haunt the speaker.
+454,negative,AI assistant proposed revision/check; not human-adjudicated: Despair and a broken heart dominate.
+455,negative,AI assistant proposed revision/check; not human-adjudicated: Sorrow dominates the river imagery.
+456,negative,AI assistant proposed revision/check; not human-adjudicated: Broken dreams and shattered hopes express loss.
+457,negative,"AI assistant proposed revision/check; not human-adjudicated: Tears, grief and lost love dominate."
+458,negative,AI assistant proposed revision/check; not human-adjudicated: Betrayal and closing walls express entrapment.
+459,negative,AI assistant proposed revision/check; not human-adjudicated: Heartbreak remains the present state despite seeking calmer refuge.
+460,negative,AI assistant proposed revision/check; not human-adjudicated: Hope unravels into sorrow.
+461,negative,AI assistant proposed revision/check; not human-adjudicated: Withering love and surrender convey loss.
+462,negative,AI assistant proposed revision/check; not human-adjudicated: Heartache and painful longing dominate the remembered song.
+463,exclude,AI assistant proposed revision/check; not human-adjudicated: Explicitly bittersweet nostalgia mixes valued memories and sadness without a clear dominant polarity.
+464,negative,"AI assistant proposed revision/check; not human-adjudicated: Grief, tears and melancholy express sadness."
+465,negative,AI assistant proposed revision/check; not human-adjudicated: Betrayal is explicitly poisonous to trust.
+466,negative,AI assistant proposed revision/check; not human-adjudicated: Despair worsens despite efforts to escape.
+467,negative,AI assistant proposed revision/check; not human-adjudicated: Lost dreams and sorrows dominate.
+468,negative,AI assistant proposed revision/check; not human-adjudicated: Regret and an inescapable past express distress.
+469,negative,AI assistant proposed revision/check; not human-adjudicated: Lost love and persistent absence create wistful sadness.
+470,negative,AI assistant proposed revision/check; not human-adjudicated: Broken promises are explicitly painful.
+471,neutral,AI assistant proposed revision/check; not human-adjudicated: Abstract solitude and shadow imagery lack a clearly favorable or adverse evaluation.
+472,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit celebration and joy in simple moments.
+473,positive,AI assistant proposed revision/check; not human-adjudicated: Laughter and happiness lift the spirit.
+474,positive,"AI assistant proposed revision/check; not human-adjudicated: Explicit contentment, inner peace and joy."
+475,positive,AI assistant proposed revision/check; not human-adjudicated: Hope and enthusiasm positively frame pursuing dreams.
+476,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit gratitude and thankfulness.
+477,positive,AI assistant proposed revision/check; not human-adjudicated: Accomplishment is explicitly linked to happiness.
+478,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit positivity and uplift.
+479,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit shared joy and cherished laughter.
+480,positive,"AI assistant proposed revision/check; not human-adjudicated: Kindness, compassion and love are favorably valued."
+481,positive,AI assistant proposed revision/check; not human-adjudicated: Friendship is explicitly described as beautiful.
+482,positive,AI assistant proposed revision/check; not human-adjudicated: Love and affection dominate.
+483,positive,"AI assistant proposed revision/check; not human-adjudicated: Explicit joy, laughter and smiles."
+484,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit excitement and energizing enthusiasm.
+485,positive,AI assistant proposed revision/check; not human-adjudicated: A surprise gift produces delight.
+486,positive,AI assistant proposed revision/check; not human-adjudicated: Discovery is positively valued as treasure.
+487,positive,"AI assistant proposed revision/check; not human-adjudicated: Explicit gratitude, blessings and thankfulness."
+488,positive,AI assistant proposed revision/check; not human-adjudicated: Inspiration and creativity are praised as brilliant.
+489,positive,AI assistant proposed revision/check; not human-adjudicated: Success and accomplishment are celebrated.
+490,positive,AI assistant proposed revision/check; not human-adjudicated: Laughter is linked to boundless happiness.
+491,positive,AI assistant proposed revision/check; not human-adjudicated: Thrill positively frames the emotional ride.
+492,positive,AI assistant proposed revision/check; not human-adjudicated: Grandeur and beauty appreciatively frame the landmark.
+493,positive,AI assistant proposed revision/check; not human-adjudicated: Disneyland is explicitly enchanting.
+494,positive,AI assistant proposed revision/check; not human-adjudicated: The attraction is appreciatively framed as a wonder.
+495,positive,AI assistant proposed revision/check; not human-adjudicated: The tulip fields evoke explicit joy.
+496,neutral,AI assistant proposed revision/check; not human-adjudicated: Describes a historical walk and traditions without a clear emotional evaluation.
+497,positive,AI assistant proposed revision/check; not human-adjudicated: Nature is praised as a masterpiece and grandeur.
+498,positive,AI assistant proposed revision/check; not human-adjudicated: The destination evokes serenity and tranquility.
+499,positive,AI assistant proposed revision/check; not human-adjudicated: Architecture is praised as amazing and marvelous.
+500,positive,AI assistant proposed revision/check; not human-adjudicated: Venice is appreciatively framed as romantic and timeless.
+501,positive,AI assistant proposed revision/check; not human-adjudicated: The panorama is explicitly breathtaking.
+502,positive,AI assistant proposed revision/check; not human-adjudicated: Times Square is appreciatively framed as a dazzling spectacle.
+503,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit captivation with historical charm.
+504,positive,AI assistant proposed revision/check; not human-adjudicated: The Maldives are praised as serene paradise.
+505,positive,AI assistant proposed revision/check; not human-adjudicated: Wildlife is appreciatively framed as natural wonders.
+506,positive,AI assistant proposed revision/check; not human-adjudicated: Ancient engineering is explicitly called marvelous.
+507,positive,AI assistant proposed revision/check; not human-adjudicated: The sunrise evokes accomplishment and appreciation.
+508,neutral,AI assistant proposed revision/check; not human-adjudicated: Describes exploring ruins and historical stories without clear evaluation.
+509,positive,AI assistant proposed revision/check; not human-adjudicated: Snowy peaks are appreciatively framed as majestic.
+510,positive,AI assistant proposed revision/check; not human-adjudicated: The bamboo forest is explicitly tranquil.
+511,positive,AI assistant proposed revision/check; not human-adjudicated: The landscape is praised as a breathtaking masterpiece.
+512,exclude,AI assistant proposed revision/check; not human-adjudicated: Strong musical emotion is stated without specifying a dominant positive or negative response.
+513,positive,AI assistant proposed revision/check; not human-adjudicated: Dancing and musical power frame the performance appreciatively.
+514,positive,AI assistant proposed revision/check; not human-adjudicated: The performance is explicitly enchanting.
+515,positive,AI assistant proposed revision/check; not human-adjudicated: Rocking out and valued nostalgia convey enjoyment of the tribute.
+516,positive,AI assistant proposed revision/check; not human-adjudicated: The melodies create a serene and perfect evening.
+517,positive,AI assistant proposed revision/check; not human-adjudicated: The concert is explicitly linked to joy.
+518,positive,AI assistant proposed revision/check; not human-adjudicated: The tribute is explicitly a celebration.
+519,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit appreciation of timeless musical charm.
+520,positive,AI assistant proposed revision/check; not human-adjudicated: The concert evokes explicit ecstasy.
+521,positive,AI assistant proposed revision/check; not human-adjudicated: The concert is described as magical and hopeful.
+522,positive,AI assistant proposed revision/check; not human-adjudicated: The concert evokes unbridled enthusiasm.
+523,positive,AI assistant proposed revision/check; not human-adjudicated: Costume changes are appreciatively framed as creativity and artistry.
+524,exclude,AI assistant proposed revision/check; not human-adjudicated: Being moved to tears does not specify whether the dominant response is happy or sad.
+525,positive,AI assistant proposed revision/check; not human-adjudicated: Colorful confetti is appreciatively framed as a vibrant spectacle.
+526,positive,AI assistant proposed revision/check; not human-adjudicated: The performance evokes explicit pride.
+527,positive,AI assistant proposed revision/check; not human-adjudicated: Rhythmic dancing is appreciatively framed as charming.
+528,positive,AI assistant proposed revision/check; not human-adjudicated: The music creates a valued moment of connection.
+529,positive,AI assistant proposed revision/check; not human-adjudicated: Rocking out and iconic riffs convey appreciation of the performance.
+530,positive,AI assistant proposed revision/check; not human-adjudicated: The concert evokes explicit euphoria.
+531,positive,AI assistant proposed revision/check; not human-adjudicated: Swaying with the music appreciatively frames the tribute experience.
+532,positive,AI assistant proposed revision/check; not human-adjudicated: Captivation and applause clearly express approval despite varied emotions.
+533,positive,AI assistant proposed revision/check; not human-adjudicated: Cherished film memories provide explicitly favorable nostalgia.
+534,positive,AI assistant proposed revision/check; not human-adjudicated: Engrossment and valued empathetic connection favorably frame the series.
+535,positive,"AI assistant proposed revision/check; not human-adjudicated: Ovation, pride and accomplishment explicitly celebrate the film."
+536,positive,"AI assistant proposed revision/check; not human-adjudicated: Tears accompany a heartwarming resolution and warm glow, not an adverse evaluation."
+537,positive,AI assistant proposed revision/check; not human-adjudicated: An award produces explicit joy and gratitude.
+538,positive,AI assistant proposed revision/check; not human-adjudicated: The documentary is valued as enlightening and inspiring.
+539,positive,AI assistant proposed revision/check; not human-adjudicated: Appreciative awe favors the film despite contemplative reflection.
+540,positive,"AI assistant proposed revision/check; not human-adjudicated: Thrilling suspense is framed as entertaining excitement, not distress."
+541,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit satisfaction with a fulfilling ending.
+542,positive,AI assistant proposed revision/check; not human-adjudicated: A sporting victory produces celebration and joy.
+543,positive,AI assistant proposed revision/check; not human-adjudicated: Medal achievement is explicitly inspiring and remarkable.
+544,exclude,AI assistant proposed revision/check; not human-adjudicated: Suspense and a rollercoaster of emotions are stated without a clear dominant polarity or outcome.
+545,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit awe and admiration for runners.
+546,positive,AI assistant proposed revision/check; not human-adjudicated: Skill and sportsmanship are appreciatively framed as captivating.
+547,positive,AI assistant proposed revision/check; not human-adjudicated: Applause celebrates an underdog victory.
+548,positive,AI assistant proposed revision/check; not human-adjudicated: Victory and exceptional skill evoke appreciative awe.
+549,positive,AI assistant proposed revision/check; not human-adjudicated: The race is framed as an exciting thrill.
+550,positive,AI assistant proposed revision/check; not human-adjudicated: Conquering difficulty is positively valued as achievement.
+551,positive,AI assistant proposed revision/check; not human-adjudicated: Tears explicitly express joy at a heartwarming victory.
+552,negative,AI assistant proposed revision/check; not human-adjudicated: Repeated defeats cause explicit disappointment.
+553,negative,AI assistant proposed revision/check; not human-adjudicated: An unexpected setback causes adverse shock.
+554,exclude,AI assistant proposed revision/check; not human-adjudicated: Defeat and explicit future determination are competing emotional strands without an unambiguous dominant polarity.
+555,negative,AI assistant proposed revision/check; not human-adjudicated: Explicit frustration at a tire failure dominates the attempt to recover.
+556,negative,AI assistant proposed revision/check; not human-adjudicated: An unexpected fall is an adverse event eliciting sympathetic concern.
+557,negative,"AI assistant proposed revision/check; not human-adjudicated: A missed putt, defeat and competitive pressure form an adverse evaluation."
+558,exclude,AI assistant proposed revision/check; not human-adjudicated: Current losses and frustration compete with renewed determination and effort.
+559,negative,AI assistant proposed revision/check; not human-adjudicated: Explicit disappointment at losing a lead.
+560,negative,"AI assistant proposed revision/check; not human-adjudicated: The failed lift explicitly causes frustration, so neutral is not supported by the text."
+561,negative,AI assistant proposed revision/check; not human-adjudicated: The player's explicit despair dominates the external consolation.
+562,positive,AI assistant proposed revision/check; not human-adjudicated: Sunset beauty evokes tranquility and wonder.
+563,positive,AI assistant proposed revision/check; not human-adjudicated: Discovery creates explicitly cherished memories.
+564,positive,AI assistant proposed revision/check; not human-adjudicated: A quiet cafe provides valued solace.
+565,positive,AI assistant proposed revision/check; not human-adjudicated: Vibrant art and creativity are appreciatively framed.
+566,positive,AI assistant proposed revision/check; not human-adjudicated: A scientific breakthrough is favorably framed as advancing knowledge.
+567,positive,AI assistant proposed revision/check; not human-adjudicated: An enthusiast's deep musical connection conveys appreciation.
+568,positive,AI assistant proposed revision/check; not human-adjudicated: Baking produces explicit joy and delicious memories.
+569,neutral,AI assistant proposed revision/check; not human-adjudicated: Describes engagement with historical exhibits without a clear favorable or adverse emotional judgment.
+570,positive,AI assistant proposed revision/check; not human-adjudicated: A captivating novel favorably absorbs the reader.
+571,positive,AI assistant proposed revision/check; not human-adjudicated: The photographs are praised as unique and vibrant stories.
+572,positive,AI assistant proposed revision/check; not human-adjudicated: Graceful movement is explicitly mesmerizing.
+573,positive,AI assistant proposed revision/check; not human-adjudicated: Savoring diverse food expresses enjoyment.
+574,positive,AI assistant proposed revision/check; not human-adjudicated: Eager anticipation of winter delights expresses positive anticipation.
+575,positive,AI assistant proposed revision/check; not human-adjudicated: Captivating suspense is framed as an entertaining thrill.
+576,positive,AI assistant proposed revision/check; not human-adjudicated: Gardening produces explicit joy in beauty.
+577,positive,AI assistant proposed revision/check; not human-adjudicated: Marveling appreciatively frames the cosmos.
+578,positive,AI assistant proposed revision/check; not human-adjudicated: Coffee provides inspiration and creativity.
+579,positive,AI assistant proposed revision/check; not human-adjudicated: Innovation and creativity appreciatively frame the collection.
+580,positive,AI assistant proposed revision/check; not human-adjudicated: Surfing is explicitly thrilling and freeing.
+581,neutral,AI assistant proposed revision/check; not human-adjudicated: Describes historical exploration without a clear emotional evaluation.
+582,positive,AI assistant proposed revision/check; not human-adjudicated: Successfully avoiding an awkward encounter is humorously framed as an achievement.
+583,negative,AI assistant proposed revision/check; not human-adjudicated: Running out of snacks is humorously but explicitly framed as a crisis.
+584,negative,AI assistant proposed revision/check; not human-adjudicated: Choosing a filter is explicitly framed as a struggle.
+585,negative,AI assistant proposed revision/check; not human-adjudicated: Losing headphones and the frustrated question express annoyance.
+586,exclude,AI assistant proposed revision/check; not human-adjudicated: Self-mocking procrastination combines intended achievement and joking self-praise without a clear dominant evaluation.
+587,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports a harmless calendar mistake with mild self-directed humor but no clear emotional evaluation.
+588,positive,AI assistant proposed revision/check; not human-adjudicated: A drama-free project is explicitly celebrated as success.
+589,negative,"AI assistant proposed revision/check; not human-adjudicated: Explicitly dismisses cooking as overrated, even though framed humorously."
+590,negative,AI assistant proposed revision/check; not human-adjudicated: Waiting for class to end implies boredom through the bell comparison.
+591,positive,AI assistant proposed revision/check; not human-adjudicated: Absorbed overnight reading appreciatively frames the newly discovered series.
+592,positive,AI assistant proposed revision/check; not human-adjudicated: The game session is explicitly praised as ultimate.
+593,exclude,AI assistant proposed revision/check; not human-adjudicated: An entertainment marathon and self-deprecating zero productivity leave the dominant attitude ambiguous.
+594,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports fashion research and a shopping plan without an explicit evaluation.
+595,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports early difficulty learning an instrument without explicitly expressing frustration or enjoyment.
+596,positive,AI assistant proposed revision/check; not human-adjudicated: Music is favorably valued as therapeutic.
+597,positive,AI assistant proposed revision/check; not human-adjudicated: Successful cooking is explicitly celebrated as an unlocked skill.
+598,positive,AI assistant proposed revision/check; not human-adjudicated: Adventure is eagerly anticipated after booking travel.
+599,positive,AI assistant proposed revision/check; not human-adjudicated: Dancing and music are appreciatively framed as life-affirming.
+600,exclude,AI assistant proposed revision/check; not human-adjudicated: A nostalgia-filled cartoon marathon does not specify a dominant emotional valence.
+601,positive,AI assistant proposed revision/check; not human-adjudicated: Hope for improvement positively motivates the new project despite an earlier disappointing attempt.
+602,neutral,AI assistant proposed revision/check; not human-adjudicated: Describes a museum visit with self-deprecating humor but no clear like or dislike.
+603,neutral,AI assistant proposed revision/check; not human-adjudicated: Announces a blog without a dominant emotional evaluation.
+604,positive,AI assistant proposed revision/check; not human-adjudicated: Relishing the afternoon and calling quiet moments best express enjoyment.
+605,positive,AI assistant proposed revision/check; not human-adjudicated: Aging is explicitly appreciated as beautiful.
+606,positive,AI assistant proposed revision/check; not human-adjudicated: New passions are favorably encouraged regardless of age.
+607,positive,AI assistant proposed revision/check; not human-adjudicated: Cooking is explicitly associated with joy and happiness.
+608,positive,AI assistant proposed revision/check; not human-adjudicated: Learning is positively valued as keeping the mind young.
+609,positive,AI assistant proposed revision/check; not human-adjudicated: Timeless music and its connection across generations are appreciatively framed.
+610,positive,AI assistant proposed revision/check; not human-adjudicated: Nature photographs are praised as treasures.
+611,positive,AI assistant proposed revision/check; not human-adjudicated: Friendship and companionship are explicitly valued.
+612,positive,AI assistant proposed revision/check; not human-adjudicated: Cherished places provide a favorable object for nostalgia.
+613,positive,AI assistant proposed revision/check; not human-adjudicated: Choir participation is favorably valued for lasting social bonds.
+614,positive,AI assistant proposed revision/check; not human-adjudicated: Meditation produces tranquility.
+615,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit appreciation of nature's beauty.
+616,positive,AI assistant proposed revision/check; not human-adjudicated: Favorite wine and a toast positively value a well-lived life.
+617,positive,AI assistant proposed revision/check; not human-adjudicated: Creativity is positively encouraged regardless of age.
+618,positive,AI assistant proposed revision/check; not human-adjudicated: Writing personal experiences is affirmed as meaningful.
+619,positive,AI assistant proposed revision/check; not human-adjudicated: Fascination and lifelong adventure favorably frame learning.
+620,positive,AI assistant proposed revision/check; not human-adjudicated: Cooking produces explicit joy and cherished memories.
+621,positive,AI assistant proposed revision/check; not human-adjudicated: Nature's beauty and connection are appreciatively valued.
+622,positive,AI assistant proposed revision/check; not human-adjudicated: Timeless music is appreciatively valued as companionship.
+623,neutral,AI assistant proposed revision/check; not human-adjudicated: Describes reflective writing without a clear emotional evaluation.
+624,positive,AI assistant proposed revision/check; not human-adjudicated: Travel is explicitly valued for the beauty of new places.
+625,positive,AI assistant proposed revision/check; not human-adjudicated: Vintage cars are appreciatively valued as classics worth revisiting.
+626,positive,AI assistant proposed revision/check; not human-adjudicated: Not just plants but friendships positively values social connection rather than negating it.
+627,positive,AI assistant proposed revision/check; not human-adjudicated: Family laughter is explicitly linked to happiness.
+628,positive,AI assistant proposed revision/check; not human-adjudicated: Dance participation affirmatively celebrates ability regardless of age.
+629,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit appreciation of art and creativity.
+630,positive,AI assistant proposed revision/check; not human-adjudicated: Lively discussion favorably frames the book club.
+631,positive,AI assistant proposed revision/check; not human-adjudicated: Warm friendship and simple joys are explicitly valued.
+632,positive,AI assistant proposed revision/check; not human-adjudicated: Inclusive theatrical participation is positively affirmed.
+633,positive,AI assistant proposed revision/check; not human-adjudicated: Conquering trails and relishing beauty express accomplishment and enjoyment.
+634,positive,AI assistant proposed revision/check; not human-adjudicated: The exhibition positively values a well-lived life.
+635,positive,AI assistant proposed revision/check; not human-adjudicated: Cycling is explicitly valued for freedom.
+636,positive,AI assistant proposed revision/check; not human-adjudicated: Savoring rich flavors and a toast express enjoyment.
+637,positive,AI assistant proposed revision/check; not human-adjudicated: Grace and ageless elegance appreciatively frame dancing.
+638,positive,AI assistant proposed revision/check; not human-adjudicated: Shared creativity is praised as a masterpiece.
+639,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports reminiscence with friends without specifying an emotional evaluation.
+640,positive,AI assistant proposed revision/check; not human-adjudicated: Stargazing produces appreciative wonder.
+641,positive,AI assistant proposed revision/check; not human-adjudicated: Music is explicitly valued as a lifelong love.
+642,positive,"AI assistant proposed revision/check; not human-adjudicated: Wisdom, learning and growth are positively encouraged."
+643,positive,AI assistant proposed revision/check; not human-adjudicated: Supporting meaningful causes is explicitly valued regardless of age.
+644,positive,AI assistant proposed revision/check; not human-adjudicated: Surviving an exam is triumphantly framed as resisting defeat.
+645,positive,AI assistant proposed revision/check; not human-adjudicated: Debugging is positively reframed as an adventure.
+646,positive,AI assistant proposed revision/check; not human-adjudicated: Readiness for debate expresses confidence.
+647,neutral,AI assistant proposed revision/check; not human-adjudicated: Announces a photography club and its activity without evaluating the experience.
+648,positive,AI assistant proposed revision/check; not human-adjudicated: Prom anticipation is favorably imagined as a fairy tale.
+649,positive,AI assistant proposed revision/check; not human-adjudicated: Successfully obtaining an outdoor lesson is favorably framed with fresh air.
+650,exclude,AI assistant proposed revision/check; not human-adjudicated: An accidental spill and joking positive reframing leave the dominant attitude ambiguous.
+651,positive,AI assistant proposed revision/check; not human-adjudicated: Skating like a professional expresses confident anticipation.
+652,positive,AI assistant proposed revision/check; not human-adjudicated: Bonding and enthusiastic fandom are explicitly valued.
+653,positive,AI assistant proposed revision/check; not human-adjudicated: Perfecting an experiment is playfully framed as skillful achievement.
+654,positive,AI assistant proposed revision/check; not human-adjudicated: Successful party planning is explicitly celebrated.
+655,positive,AI assistant proposed revision/check; not human-adjudicated: Unleashing acting ability is enthusiastically framed.
+656,positive,AI assistant proposed revision/check; not human-adjudicated: Magic and adventure positively frame anticipation of reading.
+657,positive,AI assistant proposed revision/check; not human-adjudicated: A-plus doodling expresses pride despite background boredom with class.
+658,neutral,AI assistant proposed revision/check; not human-adjudicated: States an attempted record and requests luck without a clear emotional evaluation.
+659,positive,AI assistant proposed revision/check; not human-adjudicated: Snack-smuggling is humorously praised as professional skill.
+660,positive,AI assistant proposed revision/check; not human-adjudicated: Anticipated laughter and shared memories positively frame the sleepover.
+661,negative,AI assistant proposed revision/check; not human-adjudicated: Explicit self-deprecating evaluation of a failed dance attempt.
+662,negative,AI assistant proposed revision/check; not human-adjudicated: The accidental like is explicitly judged maximally awkward.
+663,negative,AI assistant proposed revision/check; not human-adjudicated: Spilling a drink is explicitly judged a failed attempt to impress.
+664,positive,AI assistant proposed revision/check; not human-adjudicated: Mastery and new heights positively value the paper-airplane achievement.
+665,positive,AI assistant proposed revision/check; not human-adjudicated: Textbook juggling is playfully praised as a unique skill.
+666,positive,AI assistant proposed revision/check; not human-adjudicated: Playful ninja competence favorably frames preparing snacks.
+667,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit anticipation of thrill and excitement.
+668,positive,AI assistant proposed revision/check; not human-adjudicated: Celebration and refreshing rain express enjoyment.
+669,negative,AI assistant proposed revision/check; not human-adjudicated: The misdirected text is explicitly called a failure.
+670,negative,AI assistant proposed revision/check; not human-adjudicated: The unsuccessful trick is explicitly judged a failure.
+671,positive,AI assistant proposed revision/check; not human-adjudicated: A-plus origami expresses pride despite background boredom with a lecture.
+672,positive,AI assistant proposed revision/check; not human-adjudicated: Unleashed skills positively frame the sporting challenge.
+673,positive,AI assistant proposed revision/check; not human-adjudicated: Friendship and expert skill are favorably valued.
+674,positive,AI assistant proposed revision/check; not human-adjudicated: Seeking the best burger is playfully framed as a desired food adventure.
+675,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports preparation for a comedy performance without evaluating its outcome or expressing a clear feeling.
+676,negative,AI assistant proposed revision/check; not human-adjudicated: The misdirected love letter causes explicit embarrassment.
+677,positive,AI assistant proposed revision/check; not human-adjudicated: Playful science-geek identity positively frames the ambitious experiment.
+678,positive,AI assistant proposed revision/check; not human-adjudicated: Friendship and expert craftsmanship are favorably valued.
+679,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports an ongoing record attempt without a clear emotional evaluation.
+680,positive,AI assistant proposed revision/check; not human-adjudicated: Anticipated cinematic adventures favorably frame the gathering.
+681,positive,AI assistant proposed revision/check; not human-adjudicated: The bold change is affirmatively framed.
+682,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports creating a time capsule without specifying the valence of its emotions.
+683,negative,AI assistant proposed revision/check; not human-adjudicated: The classroom error is explicitly judged awkward.
+684,positive,AI assistant proposed revision/check; not human-adjudicated: Enthusiasm and leveling up positively frame the recipe.
+685,negative,AI assistant proposed revision/check; not human-adjudicated: Assignments cause explicit overwhelm.
+686,negative,AI assistant proposed revision/check; not human-adjudicated: Mean comments and online hate are described as difficult to handle.
+687,negative,AI assistant proposed revision/check; not human-adjudicated: The day is explicitly bad and events are going wrong.
+688,negative,AI assistant proposed revision/check; not human-adjudicated: Team rejection produces sadness and disappointment.
+689,negative,AI assistant proposed revision/check; not human-adjudicated: The argument creates an explicitly unpleasant atmosphere.
+690,negative,AI assistant proposed revision/check; not human-adjudicated: A poor grade causes explicit frustration.
+691,negative,AI assistant proposed revision/check; not human-adjudicated: A personal setback is framed as an unwanted difficulty.
+692,negative,AI assistant proposed revision/check; not human-adjudicated: Loneliness is explicitly painful.
+693,negative,AI assistant proposed revision/check; not human-adjudicated: Cyberbullying is explicitly disheartening.
+694,negative,AI assistant proposed revision/check; not human-adjudicated: Being unprepared for rain is judged bad luck.
+695,negative,AI assistant proposed revision/check; not human-adjudicated: Missing an event causes explicit sadness.
+696,negative,AI assistant proposed revision/check; not human-adjudicated: False rumors are explicitly hurtful.
+697,negative,AI assistant proposed revision/check; not human-adjudicated: A flat tire is judged part of a series of bad events.
+698,negative,AI assistant proposed revision/check; not human-adjudicated: Separation from a friend causes emptiness and sadness.
+699,exclude,AI assistant proposed revision/check; not human-adjudicated: Explicit disheartenment at rejection competes with determination to pursue other paths.
+700,negative,AI assistant proposed revision/check; not human-adjudicated: Hateful comments are said to ruin enjoyment.
+701,negative,AI assistant proposed revision/check; not human-adjudicated: Self-consciousness and reduced confidence negatively frame the hair problem.
+702,negative,AI assistant proposed revision/check; not human-adjudicated: Project failure produces explicit despair.
+703,negative,AI assistant proposed revision/check; not human-adjudicated: Hateful comments and online negativity dominate.
+704,negative,AI assistant proposed revision/check; not human-adjudicated: Repeated technology failures are explicitly judged bad luck and trouble.
+705,negative,AI assistant proposed revision/check; not human-adjudicated: Missing a desired event causes explicit sadness.
+706,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports trying a study method without evaluating it.
+707,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports organizing cleanup and awareness activities without an explicit emotional evaluation.
+708,positive,AI assistant proposed revision/check; not human-adjudicated: Favorite books and recommendations express favorable literary preferences.
+709,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports experimenting with a bake-sale recipe without a clear emotional evaluation.
+710,positive,AI assistant proposed revision/check; not human-adjudicated: The teamwork slogan explicitly endorses collaboration.
+711,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports attending a club meeting to explore interests without evaluating the experience.
+712,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports exploring work experience without a clear emotional evaluation.
+713,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports attending an informational assembly without an evaluative stance.
+714,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports practicing a photography hobby without a clear emotional evaluation.
+715,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports presenting an experiment and sharing knowledge without expressing a dominant sentiment.
+716,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports a practical time-management goal without expressing an emotional evaluation.
+717,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports volunteering and its social purpose without explicitly evaluating an emotional experience.
+718,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports shared project responsibilities without a clear emotional evaluation.
+719,neutral,AI assistant proposed revision/check; not human-adjudicated: Reports debate participation for skill development without evaluating the experience.
+720,positive,AI assistant proposed revision/check; not human-adjudicated: Birthday celebration produces explicit joy and laughter.
+721,positive,AI assistant proposed revision/check; not human-adjudicated: Successful coding produces explicit excitement.
+722,positive,AI assistant proposed revision/check; not human-adjudicated: Applause expresses appreciation of classmates' talents.
+723,positive,AI assistant proposed revision/check; not human-adjudicated: Laughter and good vibes explicitly frame the hike positively.
+724,positive,AI assistant proposed revision/check; not human-adjudicated: Victory is explicitly celebrated.
+725,positive,AI assistant proposed revision/check; not human-adjudicated: A heartfelt letter favorably values connection.
+726,positive,AI assistant proposed revision/check; not human-adjudicated: A beautiful mural positively values collaboration and creativity.
+727,positive,AI assistant proposed revision/check; not human-adjudicated: Explicit positive vibes and celebration of creativity.
+728,positive,AI assistant proposed revision/check; not human-adjudicated: A personal best produces a positive thrill of victory.
+729,positive,AI assistant proposed revision/check; not human-adjudicated: Recognition produces triumph and smiles.
+730,positive,"AI assistant proposed revision/check; not human-adjudicated: Love, laughter and good company express enjoyment."
+731,positive,AI assistant proposed revision/check; not human-adjudicated: Successful charity work produces explicit joy.
+732,positive,"AI assistant proposed revision/check; not human-adjudicated: Diversity, music and delicious food are explicitly celebrated."
+733,positive,AI assistant proposed revision/check; not human-adjudicated: Bringing smiles positively frames the event despite difficult circumstances.

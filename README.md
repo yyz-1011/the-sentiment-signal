@@ -2,6 +2,19 @@
 
 **Final project: cross-country sentiment exploration and text classification**
 
+## Yuwei final review — 1 December
+
+The [country handoff and assistant review](reports/final/yuwei/README.md) supplies three final
+evidence records, platform/hashtag checks, actual execution receipts, and an [executable
+review notebook](notebooks/06_country_review_handoff.ipynb). All 710 texts have assistant
+review rationales; 22 proposed differences are retained separately from the frozen canonical
+labels. This does not create personal human confirmations or team approval.
+
+For historical development-score reproduction, run `python scripts/replay_development_folds.py`.
+It validates and reuses the archived development folds, matching the published scores under
+the current declared runtime without predicting reserved records. The older evaluator command
+with only `--split-manifest` fixes the reserve but regenerates version-sensitive development folds.
+
 **Planned Final Presentation: Thursday, December 3, 2026.** Review the [dated team schedule](docs/task_division.md#dated-schedule-through-3-december): labels by November 23, configuration freeze November 28, final evidence November 29, deck/script November 30, and verification/rehearsals December 1–2. Session time, duration and the official submission cutoff remain to be confirmed.
 
 How do sentiment and recorded interactions differ across country groups in our synthetic social media sample? How much do those comparisons depend on platform mix, time coverage, and label quality? We also plan to evaluate whether post text can predict reviewed sentiment categories better than a majority-class baseline.
