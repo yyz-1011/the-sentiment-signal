@@ -7,7 +7,7 @@ We ask how observed polarity and recorded interactions differ across country gro
 
 ## Start here
 
-- **[Presentation package](presentation/final/README.md):** seven concise slide contents, editable Word contents/script, six PNG/SVG graphs, source tables, five-minute speech and Q&A.
+- **[Presentation package](presentation/final/README.md):** eight concise slide contents, editable Word contents/script, six PNG/SVG graphs, source tables, five-minute speech and Q&A.
 - **[Final readiness audit](reports/final/integration/final_readiness_report.md):** contribution merges, official Week 5–9 assessment, completed checks and remaining presentation actions.
 - **[Country findings](reports/final/yuwei/country_findings.md)** and **[exploratory statistical results](reports/final/liwen/findings.md)**.
 - **[Final model evaluation](reports/final/model/README.md):** frozen configuration, development comparisons, reserved results, confusion matrix, errors and reconstructed usable pipeline.

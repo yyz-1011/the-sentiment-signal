@@ -2,7 +2,7 @@
   {
     "number": 1,
     "title": "The Sentiment Signal",
-    "seconds": 20,
+    "seconds": 15,
     "on_screen": [
       "Country comparisons and text classification",
       "Yizhou Yan · Yuwei Zhang · Liwen Xu",
@@ -10,45 +10,67 @@
     ],
     "figure": null,
     "footnote": "Synthetic social-media sample",
-    "script": "We are The Sentiment Signal. Our goal is to make country comparisons more defensible and test a simple sentiment classifier. We ask whether observed differences survive composition checks, and whether post text predicts polarity better than a majority baseline.",
+    "script": "We are The Sentiment Signal. We investigate how to compare country samples responsibly and whether a simple text model can classify polarity in this synthetic dataset.",
     "sources": [
       "data/README.md",
       "docs/final_project_plan.md"
     ],
     "template": "Slide 1 title layout",
     "speaker": "Yuwei",
-    "window": "0:00–0:20"
+    "window": "0:00–0:15"
   },
   {
     "number": 2,
+    "title": "Research questions and hypotheses",
+    "seconds": 30,
+    "on_screen": [
+      "RQ1  Do country differences survive composition checks?",
+      "H1  Interaction differences persist within platform–period blocks.",
+      "RQ2  Can text predict polarity above a majority baseline?",
+      "H2  A text classifier achieves higher macro-F1."
+    ],
+    "figure": null,
+    "footnote": "Exploratory expectations refined after EDA; not preregistered",
+    "script": "We ask whether country differences remain after composition checks. Our exploratory hypothesis is that country interaction differences persist within comparable platform and period groups. We also ask whether text predicts polarity better than the majority baseline, expecting higher macro-F1. These expectations were refined after exploration, rather than registered before seeing the data.",
+    "sources": [
+      "reports/final/integration/statistical_methods.md",
+      "reports/final/model/configuration_freeze.md",
+      "docs/final_project_plan.md"
+    ],
+    "template": "Slide 5 title-only layout; two question–hypothesis pairs",
+    "speaker": "Yuwei",
+    "window": "0:15–0:45"
+  },
+  {
+    "number": 3,
     "title": "A small and uneven sample",
-    "seconds": 40,
+    "seconds": 30,
     "on_screen": [
       "732 → 710 posts",
       "686 classifiable · 24 excluded"
     ],
     "figure": "01_country_coverage",
     "footnote": "AI-assisted labels; team acceptance recorded under owner-provided review assumption",
-    "script": "We cleaned 732 source records into 710 posts. The five largest country groups contain almost 84 percent of the sample, so we focus comparisons there while retaining all groups in our tables. We grouped one Scotland post with the UK. Our polarity labels were AI-assisted, with team acceptance recorded under the project owner's review assumption. We retained 24 exclusions and 686 classifiable posts. That process does not establish independent blind annotation, and the source itself is synthetic.",
+    "script": "We retained 710 of 732 source records. Five country groups contain almost 84 percent, so we focus there while retaining all groups in our tables. One Scotland post is grouped with the UK. AI-assisted labels leave 686 classifiable posts and 24 exclusions. Team acceptance is recorded under the owner's review assumption; independent blind annotation is not established. The source is synthetic.",
     "sources": [
       "data/reviewed/approval_record.json",
       "presentation/final/data/country_coverage.csv"
     ],
     "template": "Slide 5 title-only layout with chart",
     "speaker": "Yuwei",
-    "window": "0:20–1:00"
+    "window": "0:45–1:15"
   },
   {
-    "number": 3,
+    "number": 4,
     "title": "Country differences depend on the comparison",
-    "seconds": 48,
+    "seconds": 43,
     "on_screen": [
       "USA 65.0% · India 50.8% positive",
       "Platform weighting: ≤1.19 percentage points"
     ],
     "figure": "02_country_positive_share",
     "footnote": "Classifiable denominators shown; time support and label interpretation remain limitations",
-    "script": "Among classifiable posts, the positive share is 65 percent in the USA and about 51 percent in India. We gave every country the same platform mix, which changed each share by at most 1.19 percentage points. Platform composition alone therefore explains little of this sample gap. But the conclusion depends on the comparison: Australia leads in the observed 2023 subset, based on only 14 classifiable posts. An alternative AI label review also changes some shares. These checks support careful sample descriptions, not claims about national culture or population sentiment.",
+    "script": "Among classifiable posts, the positive share is 65 percent in the USA and about 51 percent in India. Giving every country the same platform mix changes each share by at most 1.19 percentage points. Platform composition alone explains little of this sample gap. But Australia leads in observed 2023, based on only 14 classifiable posts. Alternative AI labels also affect shares. These checks support sample descriptions, not claims about culture or population sentiment.",
     "sources": [
       "reports/final/yuwei/country_findings.md",
       "reports/final/yuwei/tables/positive_platform_sensitivity.csv",
@@ -56,29 +78,29 @@
     ],
     "template": "Slide 5 title-only layout with chart",
     "speaker": "Yuwei",
-    "window": "1:00–1:48"
+    "window": "1:15–1:58"
   },
   {
-    "number": 4,
+    "number": 5,
     "title": "Exploration includes inconclusive results",
-    "seconds": 50,
+    "seconds": 40,
     "on_screen": [
       "Time / platform polarity: limited evidence",
       "USA interactions: +6.45 per post"
     ],
     "figure": "03_exploratory_tests",
     "footnote": "Exploratory blocked permutations; Holm adjustment; interactions = likes + retweets",
-    "script": "We tested three questions motivated by exploration, using exact-text representatives and permutations within comparable blocks. We found limited evidence of overall positive-share differences by period or platform; this does not prove the groups are identical. For recorded interactions, the USA averages about 6.45 more likes plus retweets than the other four main groups. Its Holm-adjusted p-value is 0.0018 under our platform-and-period blocked reference. That result depends on exchangeability assumptions. These counts have no impressions denominator, so we do not interpret them as engagement rates or causal country effects. Yizhou will now explain how we tested the classifier.",
+    "script": "Our exploratory blocked tests find limited evidence of positive-share differences by period or platform; this does not prove equality. USA recorded interactions average about 6.45 more likes plus retweets than the other four main groups. The Holm-adjusted p-value is 0.0018 under platform-and-period blocking. That supports the interaction hypothesis within this reference, subject to exchangeability assumptions. These counts are not exposure-normalized engagement rates or causal effects. Yizhou will now explain the classifier results.",
     "sources": [
       "reports/final/liwen/findings.md",
       "reports/final/liwen/tables/exploratory_tests.csv"
     ],
     "template": "Slide 5 title-only layout; chart occupies main area",
     "speaker": "Yuwei",
-    "window": "1:48–2:38"
+    "window": "1:58–2:38"
   },
   {
-    "number": 5,
+    "number": 6,
     "title": "Linear SVM beats the majority baseline",
     "seconds": 57,
     "on_screen": [
@@ -98,7 +120,7 @@
     "window": "2:38–3:35"
   },
   {
-    "number": 6,
+    "number": 7,
     "title": "Neutral sentiment remains the main weakness",
     "seconds": 40,
     "on_screen": [
@@ -118,7 +140,7 @@
     "window": "3:35–4:15"
   },
   {
-    "number": 7,
+    "number": 8,
     "title": "Useful sample evidence with clear limits",
     "seconds": 30,
     "on_screen": [

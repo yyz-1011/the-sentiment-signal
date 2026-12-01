@@ -1,6 +1,6 @@
 # Final presentation slide contents
 
-Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen” items belong in text placeholders; notes and sources stay off the main slide. The figure contains its own essential data annotations.
+Eight slides · December 3, 2026 · five-minute maximum. Slide 2 states the research questions and exploratory hypotheses before the data and analysis slides. Only on-screen items belong in slide text placeholders; the script and evidence belong in notes.
 
 ## Slide 1 · The Sentiment Signal
 
@@ -14,13 +14,32 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 
 **Visible qualification:** Synthetic social-media sample
 
-**Visual:** No additional chart
+**Visual:** Text only
 
 **NYU layout suggestion:** Slide 1 title layout
 
 **Evidence:** data/README.md, docs/final_project_plan.md
 
-## Slide 2 · A small and uneven sample
+## Slide 2 · Research questions and hypotheses
+
+**Presenter:** Yuwei
+
+**On screen**
+
+- RQ1  Do country differences survive composition checks?
+- H1  Interaction differences persist within platform–period blocks.
+- RQ2  Can text predict polarity above a majority baseline?
+- H2  A text classifier achieves higher macro-F1.
+
+**Visible qualification:** Exploratory expectations refined after EDA; not preregistered
+
+**Visual:** Text only
+
+**NYU layout suggestion:** Slide 5 title-only layout; two question–hypothesis pairs
+
+**Evidence:** reports/final/integration/statistical_methods.md, reports/final/model/configuration_freeze.md, docs/final_project_plan.md
+
+## Slide 3 · A small and uneven sample
 
 **Presenter:** Yuwei
 
@@ -37,7 +56,7 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 
 **Evidence:** data/reviewed/approval_record.json, presentation/final/data/country_coverage.csv
 
-## Slide 3 · Country differences depend on the comparison
+## Slide 4 · Country differences depend on the comparison
 
 **Presenter:** Yuwei
 
@@ -54,7 +73,7 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 
 **Evidence:** reports/final/yuwei/country_findings.md, reports/final/yuwei/tables/positive_platform_sensitivity.csv, reports/final/yuwei/tables/assistant_label_sensitivity.csv
 
-## Slide 4 · Exploration includes inconclusive results
+## Slide 5 · Exploration includes inconclusive results
 
 **Presenter:** Yuwei
 
@@ -71,7 +90,7 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 
 **Evidence:** reports/final/liwen/findings.md, reports/final/liwen/tables/exploratory_tests.csv
 
-## Slide 5 · Linear SVM beats the majority baseline
+## Slide 6 · Linear SVM beats the majority baseline
 
 **Presenter:** Yizhou
 
@@ -88,7 +107,7 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 
 **Evidence:** reports/final/model/README.md, reports/final/model/configuration_freeze.md, presentation/final/data/archived_test_metrics_recalculated.csv
 
-## Slide 6 · Neutral sentiment remains the main weakness
+## Slide 7 · Neutral sentiment remains the main weakness
 
 **Presenter:** Yizhou
 
@@ -105,7 +124,7 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 
 **Evidence:** reports/final/model/test_confusion_linear_svc.csv, reports/final/model/README.md, reports/final/model/top_model_terms.csv
 
-## Slide 7 · Useful sample evidence with clear limits
+## Slide 8 · Useful sample evidence with clear limits
 
 **Presenter:** Yizhou
 
@@ -117,7 +136,7 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 
 **Visible qualification:** Code, labels, graphs, splits and results are available in the repository
 
-**Visual:** No additional chart
+**Visual:** Text only
 
 **NYU layout suggestion:** Slide 8 small-title or slide 5 title-only layout
 

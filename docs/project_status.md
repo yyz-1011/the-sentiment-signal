@@ -7,7 +7,7 @@ Audit date: **30 November 2026**. Final Presentation: **3 December 2026**, five-
 | Week 5 — experiment with models; train and evaluate initial models | Complete for publisher-supplied emotion labels | `initial_modeling/`: majority, logistic regression, linear SVM; development-only evaluation |
 | Weeks 6–7 — hypotheses, statistical testing and analysis | Complete as exploratory analysis | `reports/final/liwen/`: three blocked permutation comparisons, effect summaries, support, Holm adjustment; country/time/platform sensitivity |
 | Week 8 — final predictive model training and interpretation | Complete for the frozen canonical three-class target and recorded evaluation scope | `reports/final/model/`: frozen configuration, 544 development / 142 reserved posts, class metrics, confusion matrices and errors; reconstructed frozen pipeline and token coefficients |
-| Week 9 — present methodology, results and insights | Preparation complete; delivery remains future | `presentation/final/`: seven concise slide contents, six PNG/SVG graphs, source tables, editable Word content/script, five-minute speech and Q&A |
+| Week 9 — present methodology, results and insights | Preparation complete; delivery remains future | `presentation/final/`: eight concise slide contents, six PNG/SVG graphs, source tables, editable Word content/script, five-minute speech and Q&A |
 
 All fetched contribution branches are ancestors of audited main. Liwen PR #2 and Yuwei PR #3 were already merged; no additional merge was necessary. The user asks to proceed under the assumption that all members completed their work. This does not create individual signatures or a human reproduction receipt.
 

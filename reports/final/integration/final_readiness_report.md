@@ -17,8 +17,8 @@ Some upstream documents carry December 1 dates. They are retained as historical 
 3. Run all 11 engineering tests. Recompute country/time/platform tables and 4,999-permutation tests. Replay archived four-fold development membership; the largest macro-F1 difference is approximately 5.6e-17, a floating-point rounding difference. No new reserve predictions were made.
 4. Recalculate published reserve metrics and confusion counts from the archived 142 prediction rows. SVM macro-F1 is 0.652414, accuracy 111/142 = 78.169%; majority macro-F1 is 0.247788. This arithmetic check is not a new model test.
 5. Reconstruct the frozen SVM configuration on the same 544 development posts under the current pinned runtime, serialize it and inspect token coefficients. `reports/final/model/artifact_manifest.json` distinguishes this reconstructed binary from the original historical tested binary. Do not attach a new test-performance claim to it without an independent evaluation.
-6. Prepare six scientific graphs in PNG/SVG with the underlying CSV tables. Main presentation graphs cover sample concentration, country/platform sensitivity, exploratory tests, model comparison and confusion. The sixth, time sensitivity, is available for discussion without adding an eighth slide.
-7. Replace the six-minute script with a seven-slide, two-presenter version (Yuwei slides 1–4; Yizhou slides 5–7): 558 spoken words, planned 4:45 including pauses, with 15 seconds left before five minutes. These are estimates, not a measured rehearsal. Provide editable Word contents, Markdown sources and an offline HTML content preview.
+6. Prepare six scientific graphs in PNG/SVG with the underlying CSV tables. Main presentation graphs cover sample concentration, country/platform sensitivity, exploratory tests, model comparison and confusion. The sixth, time sensitivity, is available for discussion without adding a ninth slide.
+7. Replace the six-minute script with a eight-slide, two-presenter version (Yuwei slides 1–5; Yizhou slides 6–8): 540 spoken words, planned 4:45 including pauses, with 15 seconds left before five minutes. These are estimates, not a measured rehearsal. Provide editable Word contents, Markdown sources and an offline HTML content preview.
 8. Inspect the supplied NYU template's actual structure: 16:9, Arial, primary purple #57068C, title-only and small-title layouts. The team will transfer the concise content into that template. No template license or brand ownership is implied, and the original file is not redistributed in the repository.
 9. Remove superseded archival duplicates from the active tree and update the front-door documentation. All current data, label provenance, initial modeling, member final outputs and frozen evidence remain. `cleanup_manifest.json` lists removed files and their immutable historical retrieval commit. Git history is not rewritten.
 
@@ -39,5 +39,9 @@ A completed analysis does not establish real-world model validity. This is a syn
 
 - **Yizhou:** verify label/method wording and the two distinct modeling targets; confirm repository submission and help answer evaluation questions.
 - **Yuwei:** verify country denominators, calendar sensitivity and geography-versus-culture wording in the reformatted slides.
-- **Liwen:** transfer the seven slide contents and graphs to the NYU template; retain short caveats and repository link; lead timed rehearsal and display checks.
+- **Liwen:** transfer the eight slide contents and graphs to the NYU template; retain short caveats and repository link; lead timed rehearsal and display checks.
 - **All members:** approve actual slide wording, rehearse on December 1–2, confirm logistics and the official cutoff, submit and attend December 3. No new individual sign-off is manufactured by this report.
+
+## Research question slide update
+
+At the owner's request, a dedicated slide 2 now states the two research questions and their exploratory hypotheses before the data and analytical results. Remaining slides are renumbered to 3–8. The eight-slide, 540-word two-presenter script retains a planned 4:45 duration and one handoff at 2:38. No graph, label, model or statistical result changed. The new page is a presentation-order improvement, not a claim that the exploratory hypotheses were preregistered.
