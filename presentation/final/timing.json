@@ -1,8 +1,17 @@
 {
   "slides": 7,
-  "spoken_words": 546,
+  "presenters": [
+    "Yuwei",
+    "Yizhou"
+  ],
+  "spoken_words": 558,
   "planned_seconds": 285,
-  "at_125_wpm_seconds": 262.1,
+  "at_125_wpm_seconds": 267.8,
   "remaining_to_five_minutes_seconds": 15,
+  "handoffs": 1,
+  "speaker_windows": {
+    "Yuwei": "0:00–2:38",
+    "Yizhou": "2:38–4:45"
+  },
   "timing_is_estimate_not_human_rehearsal": true
 }

@@ -15,7 +15,9 @@
       "data/README.md",
       "docs/final_project_plan.md"
     ],
-    "template": "Slide 1 title layout"
+    "template": "Slide 1 title layout",
+    "speaker": "Yuwei",
+    "window": "0:00–0:20"
   },
   {
     "number": 2,
@@ -32,12 +34,14 @@
       "data/reviewed/approval_record.json",
       "presentation/final/data/country_coverage.csv"
     ],
-    "template": "Slide 5 title-only layout with chart"
+    "template": "Slide 5 title-only layout with chart",
+    "speaker": "Yuwei",
+    "window": "0:20–1:00"
   },
   {
     "number": 3,
     "title": "Country differences depend on the comparison",
-    "seconds": 50,
+    "seconds": 48,
     "on_screen": [
       "USA 65.0% · India 50.8% positive",
       "Platform weighting: ≤1.19 percentage points"
@@ -50,42 +54,48 @@
       "reports/final/yuwei/tables/positive_platform_sensitivity.csv",
       "reports/final/yuwei/tables/assistant_label_sensitivity.csv"
     ],
-    "template": "Slide 5 title-only layout with chart"
+    "template": "Slide 5 title-only layout with chart",
+    "speaker": "Yuwei",
+    "window": "1:00–1:48"
   },
   {
     "number": 4,
     "title": "Exploration includes inconclusive results",
-    "seconds": 45,
+    "seconds": 50,
     "on_screen": [
       "Time / platform polarity: limited evidence",
       "USA interactions: +6.45 per post"
     ],
     "figure": "03_exploratory_tests",
     "footnote": "Exploratory blocked permutations; Holm adjustment; interactions = likes + retweets",
-    "script": "We tested three questions motivated by exploration, using exact-text representatives and permutations within comparable blocks. We found limited evidence of overall positive-share differences by period or platform; this does not prove the groups are identical. For recorded interactions, the USA averages about 6.45 more likes plus retweets than the other four main groups. Its Holm-adjusted p-value is 0.0018 under our platform-and-period blocked reference. That result depends on exchangeability assumptions. These counts have no impressions denominator, so we do not interpret them as engagement rates or causal country effects.",
+    "script": "We tested three questions motivated by exploration, using exact-text representatives and permutations within comparable blocks. We found limited evidence of overall positive-share differences by period or platform; this does not prove the groups are identical. For recorded interactions, the USA averages about 6.45 more likes plus retweets than the other four main groups. Its Holm-adjusted p-value is 0.0018 under our platform-and-period blocked reference. That result depends on exchangeability assumptions. These counts have no impressions denominator, so we do not interpret them as engagement rates or causal country effects. Yizhou will now explain how we tested the classifier.",
     "sources": [
       "reports/final/liwen/findings.md",
       "reports/final/liwen/tables/exploratory_tests.csv"
     ],
-    "template": "Slide 5 title-only layout; chart occupies main area"
+    "template": "Slide 5 title-only layout; chart occupies main area",
+    "speaker": "Yuwei",
+    "window": "1:48–2:38"
   },
   {
     "number": 5,
     "title": "Linear SVM beats the majority baseline",
-    "seconds": 60,
+    "seconds": 57,
     "on_screen": [
       "544 development · 142 reserved",
       "Reserved macro-F1: 0.652 vs 0.248"
     ],
     "figure": "04_model_comparison",
     "footnote": "Three-class targets; grouped text splits; text only; fixed archived evaluation",
-    "script": "Our initial experiment predicted the publisher's many emotion labels. The final model instead predicts positive, negative or neutral, so those scores are not directly comparable. After exclusions, we kept the original boundary: 544 development posts and 142 reserved posts. We compared a majority baseline, logistic regression and linear SVM using four grouped development folds. SVM led at 0.643 mean macro-F1. We removed explicit hashtags, fitted vocabulary within training folds and froze the selected configuration. In the archived reserved evaluation, SVM achieved 0.652 macro-F1 and 78.2 percent accuracy. The baseline achieved 0.248 macro-F1. Macro-F1 gives each class equal weight, which matters with this positive majority.",
+    "script": "Thank you, Yuwei. Our initial experiment predicted the publisher's many emotion labels. The final model instead predicts positive, negative or neutral, so those scores are not directly comparable. After exclusions, we kept the original boundary: 544 development posts and 142 reserved posts. We compared a majority baseline, logistic regression and linear SVM using four grouped development folds. SVM led at 0.643 mean macro-F1. We removed explicit hashtags, fitted vocabulary within training folds and froze the selected configuration. In the archived reserved evaluation, SVM achieved 0.652 macro-F1 and 78.2 percent accuracy. The baseline achieved 0.248 macro-F1. Macro-F1 gives each class equal weight, which matters with this positive majority.",
     "sources": [
       "reports/final/model/README.md",
       "reports/final/model/configuration_freeze.md",
       "presentation/final/data/archived_test_metrics_recalculated.csv"
     ],
-    "template": "Slide 5 title-only layout with comparison chart"
+    "template": "Slide 5 title-only layout with comparison chart",
+    "speaker": "Yizhou",
+    "window": "2:38–3:35"
   },
   {
     "number": 6,
@@ -103,7 +113,9 @@
       "reports/final/model/README.md",
       "reports/final/model/top_model_terms.csv"
     ],
-    "template": "Slide 5 title-only layout; enlarge confusion matrix"
+    "template": "Slide 5 title-only layout; enlarge confusion matrix",
+    "speaker": "Yizhou",
+    "window": "3:35–4:15"
   },
   {
     "number": 7,
@@ -121,6 +133,8 @@
       "reports/final/yuwei/country_findings.md",
       "reports/final/model/README.md"
     ],
-    "template": "Slide 8 small-title or slide 5 title-only layout"
+    "template": "Slide 8 small-title or slide 5 title-only layout",
+    "speaker": "Yizhou",
+    "window": "4:15–4:45"
   }
 ]

@@ -4,6 +4,8 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 
 ## Slide 1 · The Sentiment Signal
 
+**Presenter:** Yuwei
+
 **On screen**
 
 - Country comparisons and text classification
@@ -20,6 +22,8 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 
 ## Slide 2 · A small and uneven sample
 
+**Presenter:** Yuwei
+
 **On screen**
 
 - 732 → 710 posts
@@ -34,6 +38,8 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 **Evidence:** data/reviewed/approval_record.json, presentation/final/data/country_coverage.csv
 
 ## Slide 3 · Country differences depend on the comparison
+
+**Presenter:** Yuwei
 
 **On screen**
 
@@ -50,6 +56,8 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 
 ## Slide 4 · Exploration includes inconclusive results
 
+**Presenter:** Yuwei
+
 **On screen**
 
 - Time / platform polarity: limited evidence
@@ -64,6 +72,8 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 **Evidence:** reports/final/liwen/findings.md, reports/final/liwen/tables/exploratory_tests.csv
 
 ## Slide 5 · Linear SVM beats the majority baseline
+
+**Presenter:** Yizhou
 
 **On screen**
 
@@ -80,6 +90,8 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 
 ## Slide 6 · Neutral sentiment remains the main weakness
 
+**Presenter:** Yizhou
+
 **On screen**
 
 - Neutral recall: 4 / 15
@@ -94,6 +106,8 @@ Seven slides · December 3, 2026 · five-minute maximum. Only the “On screen�
 **Evidence:** reports/final/model/test_confusion_linear_svc.csv, reports/final/model/README.md, reports/final/model/top_model_terms.csv
 
 ## Slide 7 · Useful sample evidence with clear limits
+
+**Presenter:** Yizhou
 
 **On screen**
 

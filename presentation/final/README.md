@@ -1,8 +1,8 @@
 # Final presentation package
 
-**December 3, 2026 · seven slides · one presenter · five-minute maximum**
+**December 3, 2026 · seven slides · Yuwei and Yizhou · five-minute maximum**
 
-Start with [editable Word contents and speech](Final_Presentation_Content_and_Script.docx). [Slide contents](slide_contents.md) contain only the brief text to transfer, visual filenames, NYU layout suggestions and evidence references. [The speech](speaker_script.md) has exact lines for each slide, with a planned duration of 4:45. It uses “we” throughout. Its 546 words take about 4:22 at 125 words per minute before pauses; actual pacing must be rehearsed.
+Start with [editable Word contents and speech](Final_Presentation_Content_and_Script.docx). [Slide contents](slide_contents.md) contain only the brief text to transfer, visual filenames, NYU layout suggestions and evidence references. [The speech](speaker_script.md) has exact lines for each slide, with a planned duration of 4:45. Yuwei presents slides 1–4 and Yizhou slides 5–7, with one handoff at 2:38. “We” refers to the full team. Its 558 words take about 4:28 at 125 words per minute before pauses; actual pacing must be rehearsed.
 
 The supplied NYU template was inspected: **16:9**, **Arial**, primary purple **#57068C**, with useful title-only layouts. The original template is not modified or redistributed. Use its cover for slide 1 and its title-only layout for the charts. Put only the “On screen” text in placeholders and the script in presenter notes. Avoid duplicating the graph's title if it already states the finding. Preserve the NYU logo and brand elements. The [offline HTML preview](slides.html) shows the content sequence; GitHub displays it as source, so download the folder to open it locally. It is not a claim that a final NYU-formatted PowerPoint has been produced.
 
