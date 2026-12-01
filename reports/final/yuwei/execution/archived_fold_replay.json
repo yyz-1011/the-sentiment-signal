@@ -1,0 +1,13 @@
+{
+  "status": "replayed",
+  "execution_actor": "OpenAI Codex assistant",
+  "development_posts": 544,
+  "reserved_posts_not_predicted": 142,
+  "development_folds": 4,
+  "reserved_predictions": 0,
+  "fold_manifest_sha256": "27b07555b9f589e78e327ddcc3f5eb700fd1d8a70648ca78bd9fc2bef0bcf1c3",
+  "published_scikit_learn": "1.4.1.post1",
+  "runtime_scikit_learn": "1.9.1",
+  "maximum_absolute_macro_f1_difference": 5.551115123125783e-17,
+  "matches_published_to_1e_10": true
+}

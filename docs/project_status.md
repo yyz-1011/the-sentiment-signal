@@ -1,5 +1,15 @@
 # Final project status
 
+## Current follow-up — 1 December 2026
+
+This contribution branch builds on PR #2 and therefore includes its canonical-label country
+tables, final model evidence and draft presentation. See [Yuwei's final review](../reports/final/yuwei/README.md)
+for country conclusions, platform/hashtag checks and actual assistant-run receipts. The 710-text
+assistant review proposes 22 differences without modifying canonical labels or the published test.
+Archived development folds replay the model scores under the declared current runtime.
+Personal human confirmation, teammate reproduction, final claim sign-off and rehearsal remain
+team actions. The dated sections below describe earlier snapshots and are not current completion claims.
+
 **Planning date: 3 December 2026.** See the [dated team schedule](task_division.md#dated-schedule-through-3-december). Target label completion is 23 November, configuration freeze 28 November, final evidence 29 November, a complete deck/script 30 November, and verification/rehearsals 1–2 December. These are proposed targets, not completed milestones; confirm session time, duration and any earlier official submission cutoff.
 
 ## Available

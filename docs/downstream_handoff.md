@@ -1,5 +1,16 @@
 # Downstream handoff after Yizhou preparation
 
+## Update for Yuwei — 1 December 2026
+
+The original handoff below is historical. Canonical AI-assisted targets are now recorded under
+the project owner's review-completion assumption, and this branch includes PR #2's polarity,
+model and presentation results. [Yuwei's final handoff](../reports/final/yuwei/README.md) adds
+the country interpretation, platform/hashtag audit, assistant execution and 710 individual
+assistant label reviews. The 22 alternative proposals remain separate; no individual's
+confirmation, independent human annotation or teammate run is supplied by these artifacts.
+Use `python scripts/replay_development_folds.py` for published development scores across the
+recorded library versions. Keep the project's opened test and its target version frozen.
+
 Prepared 27 November 2026. Presentation: 3 December 2026. Start with [Yizhou's step-by-step report](yizhou_work_report.md). No human-reviewed targets or classifier scores exist yet; the machine suggestion files are not ground truth.
 
 ## Immediate shared dependency

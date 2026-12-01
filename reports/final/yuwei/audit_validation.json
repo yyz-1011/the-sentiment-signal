@@ -1,0 +1,63 @@
+{
+  "base_commit": "5b0507578b3cb64be5b399f0ef484703bd16928a",
+  "execution_actor": "OpenAI Codex assistant",
+  "source_sha256": "4c38dc7cc2a8a06a96c13e989541c024ce31e9ee6af890a5f429fbe1f892ec6a",
+  "canonical_labels_sha256": "02abe947b33926680c7d07c576b537557b2a4f3db68bebceb97772ffea82f10f",
+  "checks_passed": [
+    "country_polarity",
+    "country_platform_polarity",
+    "country_period_polarity",
+    "country_window_audit",
+    "positive_platform_sensitivity",
+    "platform_weights",
+    "interaction_platform_sensitivity",
+    "historical_platform_denominators",
+    "975_hashtag_summaries",
+    "paired_hashtag_folds",
+    "archived_test_prediction_arithmetic",
+    "rerun_block_permutations_and_Holm"
+  ],
+  "all_710_country_joined_once": true,
+  "canonical_included": 686,
+  "canonical_excluded": 24,
+  "separate_column_hashtags": 1420,
+  "distinct_hashtags": 975,
+  "texts_with_embedded_hashtags": 64,
+  "selected_original_label_platform_denominators": {
+    "Facebook": 84,
+    "Instagram": 79,
+    "Twitter": 72
+  },
+  "maximum_positive_platform_shift_pp": 1.187306692533177,
+  "interaction_max_shift_by_reference": {
+    "all_710_posts": 0.17898918184934587,
+    "main_five_594_posts": 0.16666691392288868
+  },
+  "main_country_max_assistant_share_change_pp": 3.9182692307692335,
+  "label_review": {
+    "reviewed_rows": 710,
+    "assistant_counts": {
+      "positive": 429,
+      "negative": 189,
+      "neutral": 65,
+      "exclude": 27
+    },
+    "canonical_counts": {
+      "positive": 420,
+      "negative": 190,
+      "neutral": 76,
+      "exclude": 24
+    },
+    "unchanged_decisions": 688,
+    "proposed_revisions": 22,
+    "Yuwei_B_C_records": 437,
+    "pilot_A_scope_records": 273,
+    "assistant_review_complete": true,
+    "human_review_or_signatures_created": false,
+    "canonical_labels_modified": false,
+    "reserved_test_retrained_or_reopened": false,
+    "method": "Direct semantic review of all post texts with individual rationale; project context known; not blind human annotation."
+  },
+  "human_signoff_claimed": false,
+  "reserved_test_reopened": false
+}

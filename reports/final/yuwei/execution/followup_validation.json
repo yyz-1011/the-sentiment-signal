@@ -1,0 +1,16 @@
+{
+  "context_date": "2026-12-01",
+  "execution_actor": "OpenAI Codex assistant",
+  "human_independent_reproduction_claimed": false,
+  "notebooks": 5,
+  "code_cells": 28,
+  "notebook_errors": 0,
+  "engineering_tests": 11,
+  "engineering_tests_passed": true,
+  "source_sha256": "4c38dc7cc2a8a06a96c13e989541c024ce31e9ee6af890a5f429fbe1f892ec6a",
+  "canonical_labels_sha256": "02abe947b33926680c7d07c576b537557b2a4f3db68bebceb97772ffea82f10f",
+  "canonical_labels_changed": false,
+  "reserved_test_reopened": false,
+  "assistant_semantic_reviews": 710,
+  "proposed_label_differences": 22
+}

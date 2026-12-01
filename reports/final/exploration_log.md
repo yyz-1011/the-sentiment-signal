@@ -8,6 +8,22 @@
 
 All entries are exploratory. Add unexpected and null findings as the analysis progresses.
 
+## Yuwei final follow-up — 1 December 2026
+
+The [complete evidence records](yuwei/country_findings.md), [audit](yuwei/audit_validation.json)
+and [notebook](../../notebooks/06_country_review_handoff.ipynb) use the canonical AI-assisted
+labels. Calculations and semantic reviews were performed by Codex; human sign-off is separate.
+
+| Record | Observed pattern | Evidence and denominator | Alternative explanation | Sensitivity | Supported conclusion |
+|---|---|---|---|---|---|
+| Coverage, exclusions and dates | Five groups contain 594/710 posts, of which 574 are classifiable; 24 posts are excluded overall | `yuwei/tables/country_labels_and_exclusions.csv` and `country_window_polarity.csv`; polarity uses the classifiable count in each country/window | Uneven months, sparse cells and label availability | Australia positive share is 12/14 in observed 2023 and 11/13 in January–April; all five fixed windows retain their own support | Equal years do not imply equal calendar support; these are descriptive samples |
+| Canonical polarity and label sensitivity | USA 117/180 positive (65.0%) versus India 33/65 (50.8%) | Canonical country proportions, explicit exclusions and platform-standardized shares in `yuwei/tables/` | Calendar mix, templates, synthetic construction and label interpretation | Platform weights change shares by at most 1.187 points; 22 unapproved assistant proposals change a main-country share by at most 3.918 points, retaining the all-date ordering | Platform mix alone explains little of this sample gap; state the target version and its AI-assisted provenance |
+| Interactions are a different outcome | USA leads interaction means in five windows, while Australia leads positive share in observed 2023 | All-post interaction summaries and classifiable-post polarity summaries have different denominators | Upper tails, timing, wording and unknown sampling | UK/Canada interaction order reverses before 2023; main-five versus whole-sample reference weights yield maximum shifts 0.166667 versus 0.178989 | Retain stable and unstable findings; neither counts nor exploratory tests establish culture or causation |
+
+The [22 proposed label revisions](yuwei/label_review/proposed_revisions_for_team.csv) have
+individual reasons, with 12 in the B/C scope and 10 in pilot/A. They do not replace canonical
+targets, personal reviewer confirmations or the archived final-test evidence.
+
 ## Yuwei's label-independent extension — 27 November 2026
 
 Calculation checks are complete; independent teammate review and final claim approval are pending.

@@ -1,0 +1,16 @@
+test_ai_drafts_require_each_assigned_reviewers_confirmation (test_final_workflow.WorkflowTests.test_ai_drafts_require_each_assigned_reviewers_confirmation) ... ok
+test_assembly_does_not_export_blank_targets (test_final_workflow.WorkflowTests.test_assembly_does_not_export_blank_targets) ... ok
+test_blank_and_incomplete_labels_rejected (test_final_workflow.WorkflowTests.test_blank_and_incomplete_labels_rejected) ... ok
+test_changed_review_requires_development_again (test_final_workflow.WorkflowTests.test_changed_review_requires_development_again) ... ok
+test_conflicting_text_and_missing_notes_rejected (test_final_workflow.WorkflowTests.test_conflicting_text_and_missing_notes_rejected) ... ok
+test_development_and_single_test_guard (test_final_workflow.WorkflowTests.test_development_and_single_test_guard) ... ok
+test_full_review_coverage_blinding_and_no_overwrite (test_final_workflow.WorkflowTests.test_full_review_coverage_blinding_and_no_overwrite) ... ok
+test_replay_keeps_source_order_when_manifest_rows_are_shuffled (test_yuwei_review.HandoffReviewTests.test_replay_keeps_source_order_when_manifest_rows_are_shuffled) ... ok
+test_replay_rejects_a_text_group_crossing_a_fold (test_yuwei_review.HandoffReviewTests.test_replay_rejects_a_text_group_crossing_a_fold) ... ok
+test_reserved_or_unknown_record_cannot_enter_development (test_yuwei_review.HandoffReviewTests.test_reserved_or_unknown_record_cannot_enter_development) ... ok
+test_semantic_review_rejects_missing_ids_and_conflicting_duplicate_text (test_yuwei_review.HandoffReviewTests.test_semantic_review_rejects_missing_ids_and_conflicting_duplicate_text) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 5.351s
+
+OK

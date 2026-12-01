@@ -74,12 +74,35 @@ def scores(d, pairs, text, variant):
     return metrics, predictions, per_class
 
 
-def evaluate(reviewed, out, finalize=False, source=ROOT/"data/processed/sentiment_cleaned.csv"):
+def partition_indices(merged, included, split_manifest):
+    if split_manifest is None:
+        return folds(included, 5)[0]
+    split = pd.read_csv(split_manifest)
+    expected = merged.set_index("source_record").text_group_id.sort_index()
+    actual = split.set_index("source_record").text_group_id.sort_index()
+    if not actual.equals(expected):
+        raise ValueError("The split manifest must match every source record and text group.")
+    if set(split.partition) != {"development", "reserved_not_evaluated"}:
+        raise ValueError("The split manifest must identify development and reserved records.")
+    if split.groupby("text_group_id").partition.nunique().gt(1).any():
+        raise ValueError("A text group crosses the reserved boundary.")
+    assignments = included.source_record.map(split.set_index("source_record").partition)
+    train = included.index[assignments.eq("development")].to_numpy()
+    test = included.index[assignments.eq("reserved_not_evaluated")].to_numpy()
+    if any(set(included.iloc[idx].reviewed_sentiment) != set(CLASSES) for idx in (train, test)):
+        raise ValueError("The fixed manifest must retain all polarity classes in both partitions.")
+    return train, test
+
+
+def evaluate(reviewed, out, finalize=False, source=ROOT/"data/processed/sentiment_cleaned.csv",
+             split_manifest=None):
     output = out/"final_test_results.csv"
     manifest = out/"evaluation_manifest.json"
     version = {key: hashlib.sha256(path.read_bytes()).hexdigest() for key, path in
                {"source": source, "reviewed_labels": reviewed, "pipeline": Path(__file__)}.items()}
     version.update({"seed": SEED, "scikit_learn": sklearn.__version__})
+    if split_manifest is not None:
+        version["input_split_manifest"] = hashlib.sha256(split_manifest.read_bytes()).hexdigest()
     if output.exists():
         raise ValueError("Final results already exist. Preserve this run and do not tune against its test set.")
     if finalize and (not manifest.exists() or json.loads(manifest.read_text()) != version):
@@ -89,7 +112,7 @@ def evaluate(reviewed, out, finalize=False, source=ROOT/"data/processed/sentimen
         raise ValueError("Each reviewed class needs at least five distinct text groups for the fixed holdout design.")
     # With limited neutral support, fail clearly instead of reporting a score
     # on a test set missing a class or silently changing the task.
-    train, test = folds(d, 5)[0]
+    train, test = partition_indices(merged, d, split_manifest)
     dev = d.iloc[train].reset_index(drop=True)
     for n in (4, 3, 2):
         try:
@@ -155,9 +178,10 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--reviewed", required=True, type=Path)
     p.add_argument("--out", type=Path, default=ROOT/"generated/final/model")
+    p.add_argument("--split-manifest", type=Path, help="Reuse the supplied-label experiment’s reserved boundary.")
     p.add_argument("--finalize", action="store_true", help="Open the held-out test only after freezing model decisions.")
     args = p.parse_args()
     try:
-        evaluate(args.reviewed, args.out, args.finalize)
+        evaluate(args.reviewed, args.out, args.finalize, split_manifest=args.split_manifest)
     except (OSError, ValueError) as e:
         p.error(str(e))
