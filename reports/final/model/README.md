@@ -33,3 +33,7 @@ This produces development results and fold membership. The reserved-test outputs
 ## Reusable frozen-configuration reconstruction
 
 `final_polarity_pipeline.joblib` is fitted on the same 544 development posts under the current pinned runtime, with explicit hashtag removal. It is a reconstruction, not the original historical tested binary; `artifact_manifest.json` records this distinction, its hash and zero new reserved predictions. Use `python scripts/predict_polarity.py --text "A wonderful afternoon."` for a new-text demonstration. Outputs are class labels, not calibrated probabilities. `top_model_terms.csv` records the 15 strongest positive coefficients per class; these conditional token associations are not causal explanations of sentiment.
+
+## Modeling workflow and public showcase
+
+The [detailed modeling workflow](modeling_workflow.md) shows the two targets, reused reserved boundary, training-only TF-IDF, development selection, configuration freeze, recorded evaluation and later artifact reconstruction. Explore the [public site](https://the-sentiment-signal-research.yyz1011.chatgpt.site) or its [workflow page](https://the-sentiment-signal-research.yyz1011.chatgpt.site/workflow.html). The site uses archived evidence; no model inference was repeated for publication.

@@ -1,0 +1,501 @@
+{
+  "team": [
+    "Yizhou Yan",
+    "Yuwei Zhang",
+    "Liwen Xu"
+  ],
+  "source_commit": "d659056949afc7065efc4a6085aba570cc254a0f",
+  "updated": "December 1, 2026",
+  "repository": "https://github.com/yyz-1011/the-sentiment-signal",
+  "country_order": [
+    "USA",
+    "UK",
+    "Canada",
+    "Australia",
+    "India"
+  ],
+  "country_windows": [
+    {
+      "geography": "Australia",
+      "negative": 23.0,
+      "neutral": 5.0,
+      "positive": 41.0,
+      "exclude": 1.0,
+      "included": 69.0,
+      "all_posts": 70.0,
+      "excluded_pct": 1.4285714285714286,
+      "negative_pct": 33.333333333333336,
+      "neutral_pct": 7.246376811594203,
+      "positive_pct": 59.42028985507246,
+      "window": "all"
+    },
+    {
+      "geography": "Canada",
+      "negative": 37.0,
+      "neutral": 18.0,
+      "positive": 71.0,
+      "exclude": 5.0,
+      "included": 126.0,
+      "all_posts": 131.0,
+      "excluded_pct": 3.816793893129771,
+      "negative_pct": 29.365079365079364,
+      "neutral_pct": 14.285714285714286,
+      "positive_pct": 56.34920634920635,
+      "window": "all"
+    },
+    {
+      "geography": "India",
+      "negative": 23.0,
+      "neutral": 9.0,
+      "positive": 33.0,
+      "exclude": 3.0,
+      "included": 65.0,
+      "all_posts": 68.0,
+      "excluded_pct": 4.411764705882353,
+      "negative_pct": 35.38461538461539,
+      "neutral_pct": 13.846153846153847,
+      "positive_pct": 50.76923076923077,
+      "window": "all"
+    },
+    {
+      "geography": "UK",
+      "negative": 37.0,
+      "neutral": 13.0,
+      "positive": 84.0,
+      "exclude": 7.0,
+      "included": 134.0,
+      "all_posts": 141.0,
+      "excluded_pct": 4.964539007092198,
+      "negative_pct": 27.611940298507463,
+      "neutral_pct": 9.701492537313433,
+      "positive_pct": 62.6865671641791,
+      "window": "all"
+    },
+    {
+      "geography": "USA",
+      "negative": 41.0,
+      "neutral": 22.0,
+      "positive": 117.0,
+      "exclude": 4.0,
+      "included": 180.0,
+      "all_posts": 184.0,
+      "excluded_pct": 2.1739130434782608,
+      "negative_pct": 22.77777777777778,
+      "neutral_pct": 12.222222222222221,
+      "positive_pct": 65.0,
+      "window": "all"
+    },
+    {
+      "geography": "Australia",
+      "negative": 22.0,
+      "neutral": 4.0,
+      "positive": 29.0,
+      "exclude": 1.0,
+      "included": 55.0,
+      "all_posts": 56.0,
+      "excluded_pct": 1.7857142857142858,
+      "negative_pct": 40.0,
+      "neutral_pct": 7.2727272727272725,
+      "positive_pct": 52.72727272727273,
+      "window": "before_2023"
+    },
+    {
+      "geography": "Canada",
+      "negative": 23.0,
+      "neutral": 5.0,
+      "positive": 34.0,
+      "exclude": 2.0,
+      "included": 62.0,
+      "all_posts": 64.0,
+      "excluded_pct": 3.125,
+      "negative_pct": 37.096774193548384,
+      "neutral_pct": 8.064516129032258,
+      "positive_pct": 54.83870967741935,
+      "window": "before_2023"
+    },
+    {
+      "geography": "India",
+      "negative": 15.0,
+      "neutral": 3.0,
+      "positive": 23.0,
+      "exclude": 3.0,
+      "included": 41.0,
+      "all_posts": 44.0,
+      "excluded_pct": 6.818181818181818,
+      "negative_pct": 36.58536585365854,
+      "neutral_pct": 7.317073170731708,
+      "positive_pct": 56.09756097560975,
+      "window": "before_2023"
+    },
+    {
+      "geography": "UK",
+      "negative": 20.0,
+      "neutral": 3.0,
+      "positive": 40.0,
+      "exclude": 5.0,
+      "included": 63.0,
+      "all_posts": 68.0,
+      "excluded_pct": 7.352941176470588,
+      "negative_pct": 31.746031746031747,
+      "neutral_pct": 4.761904761904762,
+      "positive_pct": 63.492063492063494,
+      "window": "before_2023"
+    },
+    {
+      "geography": "USA",
+      "negative": 22.0,
+      "neutral": 3.0,
+      "positive": 56.0,
+      "exclude": 3.0,
+      "included": 81.0,
+      "all_posts": 84.0,
+      "excluded_pct": 3.5714285714285716,
+      "negative_pct": 27.160493827160494,
+      "neutral_pct": 3.7037037037037037,
+      "positive_pct": 69.1358024691358,
+      "window": "before_2023"
+    },
+    {
+      "geography": "Australia",
+      "negative": 1.0,
+      "neutral": 1.0,
+      "positive": 12.0,
+      "exclude": 0.0,
+      "included": 14.0,
+      "all_posts": 14.0,
+      "excluded_pct": 0.0,
+      "negative_pct": 7.142857142857143,
+      "neutral_pct": 7.142857142857143,
+      "positive_pct": 85.71428571428571,
+      "window": "2023_observed"
+    },
+    {
+      "geography": "Canada",
+      "negative": 14.0,
+      "neutral": 13.0,
+      "positive": 37.0,
+      "exclude": 3.0,
+      "included": 64.0,
+      "all_posts": 67.0,
+      "excluded_pct": 4.477611940298507,
+      "negative_pct": 21.875,
+      "neutral_pct": 20.3125,
+      "positive_pct": 57.8125,
+      "window": "2023_observed"
+    },
+    {
+      "geography": "India",
+      "negative": 8.0,
+      "neutral": 6.0,
+      "positive": 10.0,
+      "exclude": 0.0,
+      "included": 24.0,
+      "all_posts": 24.0,
+      "excluded_pct": 0.0,
+      "negative_pct": 33.333333333333336,
+      "neutral_pct": 25.0,
+      "positive_pct": 41.666666666666664,
+      "window": "2023_observed"
+    },
+    {
+      "geography": "UK",
+      "negative": 17.0,
+      "neutral": 10.0,
+      "positive": 44.0,
+      "exclude": 2.0,
+      "included": 71.0,
+      "all_posts": 73.0,
+      "excluded_pct": 2.73972602739726,
+      "negative_pct": 23.943661971830984,
+      "neutral_pct": 14.084507042253522,
+      "positive_pct": 61.971830985915496,
+      "window": "2023_observed"
+    },
+    {
+      "geography": "USA",
+      "negative": 19.0,
+      "neutral": 19.0,
+      "positive": 61.0,
+      "exclude": 1.0,
+      "included": 99.0,
+      "all_posts": 100.0,
+      "excluded_pct": 1.0,
+      "negative_pct": 19.19191919191919,
+      "neutral_pct": 19.19191919191919,
+      "positive_pct": 61.61616161616162,
+      "window": "2023_observed"
+    },
+    {
+      "geography": "Australia",
+      "negative": 9.0,
+      "neutral": 0.0,
+      "positive": 14.0,
+      "exclude": 1.0,
+      "included": 23.0,
+      "all_posts": 24.0,
+      "excluded_pct": 4.166666666666667,
+      "negative_pct": 39.130434782608695,
+      "neutral_pct": 0.0,
+      "positive_pct": 60.869565217391305,
+      "window": "2020_2022"
+    },
+    {
+      "geography": "Canada",
+      "negative": 16.0,
+      "neutral": 2.0,
+      "positive": 16.0,
+      "exclude": 2.0,
+      "included": 34.0,
+      "all_posts": 36.0,
+      "excluded_pct": 5.555555555555555,
+      "negative_pct": 47.05882352941177,
+      "neutral_pct": 5.882352941176471,
+      "positive_pct": 47.05882352941177,
+      "window": "2020_2022"
+    },
+    {
+      "geography": "India",
+      "negative": 10.0,
+      "neutral": 2.0,
+      "positive": 10.0,
+      "exclude": 1.0,
+      "included": 22.0,
+      "all_posts": 23.0,
+      "excluded_pct": 4.3478260869565215,
+      "negative_pct": 45.45454545454545,
+      "neutral_pct": 9.090909090909092,
+      "positive_pct": 45.45454545454545,
+      "window": "2020_2022"
+    },
+    {
+      "geography": "UK",
+      "negative": 5.0,
+      "neutral": 1.0,
+      "positive": 13.0,
+      "exclude": 2.0,
+      "included": 19.0,
+      "all_posts": 21.0,
+      "excluded_pct": 9.523809523809524,
+      "negative_pct": 26.31578947368421,
+      "neutral_pct": 5.2631578947368425,
+      "positive_pct": 68.42105263157895,
+      "window": "2020_2022"
+    },
+    {
+      "geography": "USA",
+      "negative": 7.0,
+      "neutral": 3.0,
+      "positive": 25.0,
+      "exclude": 1.0,
+      "included": 35.0,
+      "all_posts": 36.0,
+      "excluded_pct": 2.7777777777777777,
+      "negative_pct": 20.0,
+      "neutral_pct": 8.571428571428571,
+      "positive_pct": 71.42857142857143,
+      "window": "2020_2022"
+    },
+    {
+      "geography": "Australia",
+      "negative": 1.0,
+      "neutral": 1.0,
+      "positive": 11.0,
+      "exclude": 0.0,
+      "included": 13.0,
+      "all_posts": 13.0,
+      "excluded_pct": 0.0,
+      "negative_pct": 7.6923076923076925,
+      "neutral_pct": 7.6923076923076925,
+      "positive_pct": 84.61538461538461,
+      "window": "2023_Jan_Apr"
+    },
+    {
+      "geography": "Canada",
+      "negative": 5.0,
+      "neutral": 4.0,
+      "positive": 14.0,
+      "exclude": 0.0,
+      "included": 23.0,
+      "all_posts": 23.0,
+      "excluded_pct": 0.0,
+      "negative_pct": 21.73913043478261,
+      "neutral_pct": 17.391304347826086,
+      "positive_pct": 60.869565217391305,
+      "window": "2023_Jan_Apr"
+    },
+    {
+      "geography": "India",
+      "negative": 8.0,
+      "neutral": 6.0,
+      "positive": 9.0,
+      "exclude": 0.0,
+      "included": 23.0,
+      "all_posts": 23.0,
+      "excluded_pct": 0.0,
+      "negative_pct": 34.78260869565217,
+      "neutral_pct": 26.08695652173913,
+      "positive_pct": 39.130434782608695,
+      "window": "2023_Jan_Apr"
+    },
+    {
+      "geography": "UK",
+      "negative": 6.0,
+      "neutral": 4.0,
+      "positive": 15.0,
+      "exclude": 0.0,
+      "included": 25.0,
+      "all_posts": 25.0,
+      "excluded_pct": 0.0,
+      "negative_pct": 24.0,
+      "neutral_pct": 16.0,
+      "positive_pct": 60.0,
+      "window": "2023_Jan_Apr"
+    },
+    {
+      "geography": "USA",
+      "negative": 5.0,
+      "neutral": 10.0,
+      "positive": 27.0,
+      "exclude": 0.0,
+      "included": 42.0,
+      "all_posts": 42.0,
+      "excluded_pct": 0.0,
+      "negative_pct": 11.904761904761905,
+      "neutral_pct": 23.80952380952381,
+      "positive_pct": 64.28571428571429,
+      "window": "2023_Jan_Apr"
+    }
+  ],
+  "adjusted_positive": {
+    "USA": 64.30674592602075,
+    "UK": 62.25130163691307,
+    "Canada": 55.16189965667317,
+    "Australia": 60.07355014323655,
+    "India": 50.18749690719248
+  },
+  "development_macro_f1": {
+    "linear_svc": 0.6431469383886518,
+    "logistic": 0.3830047623997391,
+    "majority": 0.2539605632903742
+  },
+  "test": {
+    "linear_svc": {
+      "macro_f1": 0.6524143190809858,
+      "accuracy": 0.7816901408450704
+    },
+    "majority": {
+      "macro_f1": 0.24778761061946905,
+      "accuracy": 0.5915492957746479
+    }
+  },
+  "confusion": [
+    [
+      27,
+      0,
+      16
+    ],
+    [
+      2,
+      4,
+      9
+    ],
+    [
+      2,
+      2,
+      80
+    ]
+  ],
+  "classes": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "tests": [
+    {
+      "question": "interactions_usa_vs_other_four",
+      "n": "590",
+      "blocks": "6",
+      "statistic": "9252.433271014053",
+      "p_raw": "0.0006",
+      "group_means": "{'Other main groups': 60.3448, 'USA': 66.7989}",
+      "group_sizes": "{'Other main groups': 406, 'USA': 184}",
+      "p_holm": "0.0018"
+    },
+    {
+      "question": "positive_share_2023_vs_earlier",
+      "n": "570",
+      "blocks": "15",
+      "statistic": "0.3406289110329972",
+      "p_raw": "0.4032",
+      "group_means": "{'2023': 0.6029, 'before 2023': 0.604}",
+      "group_sizes": "{'2023': 272, 'before 2023': 298}",
+      "p_holm": "0.8064"
+    },
+    {
+      "question": "positive_share_by_platform",
+      "n": "570",
+      "blocks": "10",
+      "statistic": "0.18250226140629328",
+      "p_raw": "0.7816",
+      "group_means": "{'Facebook': 0.5899, 'Instagram': 0.625, 'Twitter': 0.5938}",
+      "group_sizes": "{'Facebook': 178, 'Instagram': 200, 'Twitter': 192}",
+      "p_holm": "0.8064"
+    }
+  ],
+  "provenance": {
+    "cleaned_sha256": "4c38dc7cc2a8a06a96c13e989541c024ce31e9ee6af890a5f429fbe1f892ec6a",
+    "labels_sha256": "02abe947b33926680c7d07c576b537557b2a4f3db68bebceb97772ffea82f10f"
+  },
+  "model_steps": [
+    {
+      "title": "Acquire and clean",
+      "detail": "732 supplied posts become 710 cleaned records after removing 22 duplicate observations. Keep the source IDs and normalized text groups.",
+      "source": "src/preprocess_and_analyze.py"
+    },
+    {
+      "title": "Define the target",
+      "detail": "The initial experiment predicts supplied emotion labels. The final task uses AI-assisted positive, negative and neutral decisions, with owner-recorded team acceptance. Exclude 24 ambiguous posts; 686 remain.",
+      "source": "data/reviewed/README.md"
+    },
+    {
+      "title": "Preserve the reserved boundary",
+      "detail": "Reuse the original text-group split. After exclusions, 544 posts are available for development and 142 for the reserved evaluation. Identical normalized text groups cannot cross the boundary.",
+      "source": "initial_modeling/results/split_manifest.csv"
+    },
+    {
+      "title": "Build four development folds",
+      "detail": "Use archived grouped, stratified fold assignments. Each development post has one validation prediction per candidate and text variant. The 142 reserved posts do not enter these folds.",
+      "source": "reports/final/model/development_fold_manifest.csv"
+    },
+    {
+      "title": "Transform text inside each fold",
+      "detail": "Remove explicit hashtag tokens in the primary input. Learn word unigram/bigram TF-IDF vocabulary and weights only from the training part of the fold. Predict its validation part.",
+      "source": "scripts/evaluate_sentiment.py"
+    },
+    {
+      "title": "Compare three candidates",
+      "detail": "Always-positive majority, TF-IDF logistic regression and TF-IDF linear SVM. Mean fold macro-F1: 0.254, 0.383 and 0.643. Original text is a paired hashtag sensitivity on the same folds.",
+      "source": "reports/final/model/development_summary.csv"
+    },
+    {
+      "title": "Freeze and refit",
+      "detail": "Select linear SVM using the primary development metric. Freeze target version, split, eligibility, preprocessing and model settings. Fit the selected pipeline on all 544 development posts.",
+      "source": "reports/final/model/configuration_freeze.md"
+    },
+    {
+      "title": "Evaluate the reserved set",
+      "detail": "The archived fixed evaluation compares only the selected SVM and majority baseline on 142 posts. SVM macro-F1 is 0.652 and accuracy is 78.2%; majority macro-F1 is 0.248.",
+      "source": "reports/final/model/final_test_results.csv"
+    },
+    {
+      "title": "Interpret without retuning",
+      "detail": "Inspect class metrics, confusion counts and errors. Neutral recall is 4/15. Do not revise the model using these opened test results; future improvements need a new independent sample.",
+      "source": "reports/final/model/README.md"
+    },
+    {
+      "title": "Package reproducible evidence",
+      "detail": "Preserve labels, IDs, folds, predictions, code hashes and runtime versions. The downloadable pipeline is a development-only reconstruction under scikit-learn 1.9.1, not the original tested 1.4.1.post1 binary.",
+      "source": "reports/final/model/artifact_manifest.json"
+    }
+  ]
+}

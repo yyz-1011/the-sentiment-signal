@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="2600" viewBox="0 0 1500 2600" role="img" aria-labelledby="title desc">
+<title id="title">The Sentiment Signal detailed modeling workflow</title><desc id="desc">Two modeling targets, exact text-group separation, development-only selection, a frozen reserved evaluation, and transparent artifact provenance.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#77738a"/></marker></defs>
+<rect width="1500" height="2600" fill="#faf9fe"/>
+<style>text{font-family:Arial,sans-serif;fill:#201d33}.heading{font-size:34px;font-weight:700}.sub{font-size:20px;fill:#666077}.nt{font-size:22px;font-weight:700}.nb{font-size:19px}.lane{font-size:24px;font-weight:700;fill:#57068c}.edge{fill:none;stroke:#77738a;stroke-width:2.5;marker-end:url(#arrow)}.dashed{stroke-dasharray:8 6}</style>
+<text x="50" y="65" class="heading">The Sentiment Signal · Modeling workflow</text>
+<text x="50" y="103" class="sub">Evidence from the completed repository · two distinct prediction targets · December 2026</text>
+<rect x="490" y="145" width="520" height="95" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="510" y="178" class="nt">Source dataset</text>
+<text x="510" y="210" class="nb">732 posts · 15 supplied fields</text>
+<rect x="490" y="275" width="520" height="95" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="510" y="308" class="nt">Clean and preserve identifiers</text>
+<text x="510" y="340" class="nb">710 posts · 26 fields · 706 text groups</text>
+<path d="M750 240V275" class="edge "/>
+<path d="M490 322H470V475H450" class="edge "/>
+<path d="M1010 322H1440V475H1430" class="edge "/>
+<text x="40" y="401" class="lane">Initial supplied-emotion experiment</text>
+<text x="540" y="401" class="lane">Final three-class polarity experiment</text>
+<rect x="40" y="420" width="410" height="110" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="60" y="453" class="nt">Publisher emotion labels</text>
+<text x="60" y="485" class="nb">191 supplied labels in the corpus;</text>
+<text x="60" y="511" class="nb">no independent human target review</text>
+<rect x="40" y="570" width="410" height="130" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="60" y="603" class="nt">Original grouped boundary</text>
+<text x="60" y="635" class="nb">Seed 6074; split uses text groups.</text>
+<text x="60" y="661" class="nb">565 development / 145 reserved.</text>
+<text x="60" y="687" class="nb">Reserved labels not evaluated here.</text>
+<rect x="40" y="750" width="410" height="110" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="60" y="783" class="nt">Initial development target</text>
+<text x="60" y="815" class="nb">170 observed labels; 77 singletons.</text>
+<text x="60" y="841" class="nb">565 posts in 564 text groups.</text>
+<rect x="40" y="900" width="410" height="120" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="60" y="933" class="nt">Three grouped validation folds</text>
+<text x="60" y="965" class="nb">Train vocabulary inside each fold.</text>
+<text x="60" y="991" class="nb">Keep identical text groups together.</text>
+<rect x="40" y="1060" width="410" height="110" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="60" y="1093" class="nt">Three candidates · two inputs</text>
+<text x="60" y="1125" class="nb">Majority, logistic regression, SVM.</text>
+<text x="60" y="1151" class="nb">With/without explicit hashtags.</text>
+<rect x="40" y="1210" width="410" height="140" rx="13" fill="#f0e7fa" stroke="#9a6aba" stroke-width="2"/>
+<text x="60" y="1243" class="nt">Initial SVM development result</text>
+<text x="60" y="1275" class="nb">Macro-F1 0.1941; accuracy 38.58%.</text>
+<text x="60" y="1301" class="nb">Pooled out-of-fold estimate.</text>
+<text x="60" y="1327" class="nb">No initial reserved score.</text>
+<rect x="40" y="1375" width="410" height="120" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="60" y="1408" class="nt">A different prediction task</text>
+<text x="60" y="1440" class="nb">Do not compare this score directly</text>
+<text x="60" y="1466" class="nb">with the final three-class score.</text>
+<path d="M245 530V570" class="edge "/>
+<path d="M245 700V750" class="edge "/>
+<path d="M245 860V900" class="edge "/>
+<path d="M245 1020V1060" class="edge "/>
+<path d="M245 1170V1210" class="edge "/>
+<path d="M245 1350V1375" class="edge "/>
+<rect x="540" y="420" width="890" height="110" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="560" y="453" class="nt">Version the AI-assisted target</text>
+<text x="560" y="485" class="nb">420 positive · 190 negative · 76 neutral · 24 exclude.</text>
+<text x="560" y="511" class="nb">Team acceptance recorded under owner-provided review assumption.</text>
+<rect x="540" y="565" width="890" height="110" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="560" y="598" class="nt">Apply the eligibility rule</text>
+<text x="560" y="630" class="nb">Retain all 710 decisions in the review file; exclude 24 from classification.</text>
+<text x="560" y="656" class="nb">686 included posts across 682 normalized text groups.</text>
+<rect x="540" y="710" width="890" height="120" rx="13" fill="#f0e7fa" stroke="#9a6aba" stroke-width="2"/>
+<text x="560" y="743" class="nt">Reuse the original boundary</text>
+<text x="560" y="775" class="nb">544 development posts after 21 exclusions.</text>
+<text x="560" y="801" class="nb">142 reserved posts after 3 exclusions. Do not resplit to improve a score.</text>
+<path d="M985 530V565" class="edge "/>
+<path d="M985 675V710" class="edge "/>
+<path d="M450 635H490V770H540" class="edge dashed"/>
+<rect x="540" y="885" width="560" height="135" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="560" y="918" class="nt">Four development folds</text>
+<text x="560" y="950" class="nb">Use archived grouped/stratified assignments.</text>
+<text x="560" y="976" class="nb">Fit and validate only among the 544 posts.</text>
+<text x="560" y="1002" class="nb">Each row is validated once per candidate.</text>
+<rect x="1130" y="885" width="300" height="135" rx="13" fill="#fff5e9" stroke="#bd7924" stroke-width="2"/>
+<text x="1150" y="918" class="nt">Reserved · 142 posts</text>
+<text x="1150" y="950" class="nb">43 negative / 15 neutral</text>
+<text x="1150" y="976" class="nb">84 positive</text>
+<text x="1150" y="1002" class="nb">Outside model selection.</text>
+<path d="M820 830V885" class="edge "/>
+<path d="M1280 830V885" class="edge "/>
+<rect x="540" y="1060" width="560" height="135" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="560" y="1093" class="nt">Within each training fold</text>
+<text x="560" y="1125" class="nb">Strip embedded #tokens for primary input.</text>
+<text x="560" y="1151" class="nb">Fit word unigram/bigram TF-IDF on train.</text>
+<text x="560" y="1177" class="nb">Transform validation text; predict labels.</text>
+<rect x="540" y="1235" width="560" height="135" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="560" y="1268" class="nt">Compare candidates and sensitivity</text>
+<text x="560" y="1300" class="nb">Majority, logistic regression, linear SVM.</text>
+<text x="560" y="1326" class="nb">Same folds for both text variants.</text>
+<text x="560" y="1352" class="nb">Mean fold macro-F1 is the primary metric.</text>
+<rect x="540" y="1410" width="560" height="135" rx="13" fill="#f0e7fa" stroke="#9a6aba" stroke-width="2"/>
+<text x="560" y="1443" class="nt">Select using development only</text>
+<text x="560" y="1475" class="nb">Primary macro-F1: SVM 0.6431.</text>
+<text x="560" y="1501" class="nb">Logistic 0.3830; majority 0.2540.</text>
+<text x="560" y="1527" class="nb">Original-text SVM sensitivity: 0.6397.</text>
+<rect x="540" y="1585" width="560" height="110" rx="13" fill="#f0e7fa" stroke="#9a6aba" stroke-width="2"/>
+<text x="560" y="1618" class="nt">Freeze configuration</text>
+<text x="560" y="1650" class="nb">Target, exclusions, IDs, preprocessing,</text>
+<text x="560" y="1676" class="nb">model settings and selection decision.</text>
+<rect x="540" y="1740" width="560" height="120" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="560" y="1773" class="nt">Refit the selected pipeline</text>
+<text x="560" y="1805" class="nb">Fit vocabulary and SVM on all 544</text>
+<text x="560" y="1831" class="nb">development posts; keep reserve separate.</text>
+<rect x="540" y="1910" width="560" height="130" rx="13" fill="#fff5e9" stroke="#bd7924" stroke-width="2"/>
+<text x="560" y="1943" class="nt">Recorded reserved evaluation</text>
+<text x="560" y="1975" class="nb">Evaluate frozen SVM and majority once.</text>
+<text x="560" y="2001" class="nb">142 posts; same target and reserved IDs.</text>
+<text x="560" y="2027" class="nb">No new reserved predictions for this site.</text>
+<rect x="540" y="2085" width="560" height="135" rx="13" fill="#e8f5f3" stroke="#16837f" stroke-width="2"/>
+<text x="560" y="2118" class="nt">Report performance and support</text>
+<text x="560" y="2150" class="nb">SVM: macro-F1 0.6524; accuracy 78.2%.</text>
+<text x="560" y="2176" class="nb">Majority: macro-F1 0.2478; accuracy 59.2%.</text>
+<text x="560" y="2202" class="nb">Neutral recall 4/15; positive recall 80/84.</text>
+<rect x="540" y="2260" width="890" height="140" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="560" y="2293" class="nt">Interpret and preserve the evaluation boundary</text>
+<text x="560" y="2325" class="nb">Inspect confusion counts, per-class metrics and errors after evaluation.</text>
+<text x="560" y="2351" class="nb">Do not retune on the opened reserve. Synthetic templates and target quality limit transfer.</text>
+<text x="560" y="2377" class="nb">Next study: independently documented human labels and a genuinely new sample.</text>
+<path d="M820 1020V1060" class="edge "/>
+<path d="M820 1195V1235" class="edge "/>
+<path d="M820 1370V1410" class="edge "/>
+<path d="M820 1545V1585" class="edge "/>
+<path d="M820 1695V1740" class="edge "/>
+<path d="M820 1860V1910" class="edge "/>
+<path d="M820 2040V2085" class="edge "/>
+<path d="M820 2220V2260" class="edge "/>
+<path d="M1430 952H1460V1975H1100" class="edge "/>
+<text x="1448" y="1860" transform="rotate(-90 1448 1860)" class="sub">Reserved inputs used only after the configuration freeze</text>
+<rect x="40" y="1740" width="410" height="185" rx="13" fill="#e8f5f3" stroke="#16837f" stroke-width="2"/>
+<text x="60" y="1773" class="nt">Later artifact reconstruction</text>
+<text x="60" y="1805" class="nb">Same frozen configuration; 544 dev posts.</text>
+<text x="60" y="1831" class="nb">Current scikit-learn 1.9.1.</text>
+<text x="60" y="1857" class="nb">No reserved predictions repeated.</text>
+<text x="60" y="1883" class="nb">Not the original tested binary</text>
+<text x="60" y="1909" class="nb">(historical runtime: 1.4.1.post1).</text>
+<path d="M540 1800H450" class="edge dashed"/>
+<rect x="40" y="1980" width="410" height="210" rx="13" fill="#ffffff" stroke="#d7d0e2" stroke-width="2"/>
+<text x="60" y="2013" class="nt">Interpretation boundaries</text>
+<text x="60" y="2045" class="nb">AI-assisted targets; individual human</text>
+<text x="60" y="2071" class="nb">review is not independently documented.</text>
+<text x="60" y="2097" class="nb">Exact groups do not remove near-duplicates.</text>
+<text x="60" y="2123" class="nb">Country is geography, not culture.</text>
+<text x="60" y="2149" class="nb">Results describe this synthetic sample.</text>
+<text x="50" y="2470" class="sub">Key sources: scripts/evaluate_sentiment.py · reports/final/model/ · initial_modeling/</text>
+<text x="50" y="2496" class="sub">This diagram describes recorded work; it does not claim independent human annotation or a new test run.</text>
+</svg>

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-01",
+  "site_url": "https://the-sentiment-signal-research.yyz1011.chatgpt.site",
+  "workflow_url": "https://the-sentiment-signal-research.yyz1011.chatgpt.site/workflow.html",
+  "access": "public; anyone with the link, explicitly requested by the user",
+  "repository_snapshot": "d659056949afc7065efc4a6085aba570cc254a0f",
+  "site_source_commit": "412aa96171986d6b352f9c91c576e94a9c0dc356",
+  "static_snapshot": true,
+  "new_model_training": false,
+  "new_reserved_predictions": 0,
+  "workflow_formats": [
+    "SVG",
+    "PNG",
+    "Mermaid"
+  ],
+  "checks": [
+    "Country window controls and unsupported weighting guard checked in browser",
+    "Development and reserved metric views checked in browser",
+    "Confusion-class explanations checked in browser",
+    "Workflow zoom and text alternative checked in browser",
+    "Responsive desktop 1280px and mobile 390px inspected; no document overflow at mobile width",
+    "Local assets and evidence paths checked",
+    "Country denominators and model metric arithmetic reconciled",
+    "Native deployment succeeded; published data and page inspected"
+  ],
+  "limitations_preserved": [
+    "Synthetic corpus; no population or cultural inference",
+    "AI-assisted labels and assumed owner-reported team acceptance",
+    "Small neutral reserve and possible template overlap",
+    "Later reconstructed artifact distinct from historical tested binary"
+  ]
+}

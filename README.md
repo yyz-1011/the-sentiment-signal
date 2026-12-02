@@ -7,6 +7,8 @@ We ask how observed polarity and recorded interactions differ across country gro
 
 ## Start here
 
+- **[Public project site](https://the-sentiment-signal-research.yyz1011.chatgpt.site):** interactive findings and linked evidence. **[Detailed modeling workflow](https://the-sentiment-signal-research.yyz1011.chatgpt.site/workflow.html)** includes downloadable SVG/PNG and editable source.
+
 - **[Presentation package](presentation/final/README.md):** eight concise slide contents, editable Word contents/script, six PNG/SVG graphs, source tables, five-minute speech and Q&A.
 - **[Final readiness audit](reports/final/integration/final_readiness_report.md):** contribution merges, official Week 5–9 assessment, completed checks and remaining presentation actions.
 - **[Country findings](reports/final/yuwei/country_findings.md)** and **[exploratory statistical results](reports/final/liwen/findings.md)**.
