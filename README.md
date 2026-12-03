@@ -11,6 +11,7 @@ We ask how observed polarity and recorded interactions differ across country gro
 
 - **Final presentation:** [PowerPoint slides](presentation/final/Final%20Presentation.pptx) · [Speech script and Q&A PDF](presentation/final/Speech%20Script%20-%20Final.pdf) · [Slide guide and evidence](presentation/final/README.md). Nine slides; Yuwei presents 1–5 and Yizhou 6–9.
 - **[Final readiness audit](reports/final/integration/final_readiness_report.md):** contribution merges, official Week 5–9 assessment, completed checks and remaining presentation actions.
+- **[World map of post counts](presentation/final/figures/07_world_post_counts.png):** geographic distribution of all 710 cleaned posts, with [exact country counts](presentation/final/data/world_post_counts.csv).
 - **[Country findings](reports/final/yuwei/country_findings.md)** and **[exploratory statistical results](reports/final/liwen/findings.md)**.
 - **[Final model evaluation](reports/final/model/README.md):** frozen configuration, development comparisons, reserved results, confusion matrix, errors and reconstructed usable pipeline.
 

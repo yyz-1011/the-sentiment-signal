@@ -28,7 +28,8 @@ Both files were supplied by the project owner and uploaded without changing thei
 ## Explore the results
 
 - [Public research site](https://the-sentiment-signal-research.yyz1011.chatgpt.site) and [detailed modeling workflow](https://the-sentiment-signal-research.yyz1011.chatgpt.site/workflow.html).
-- [Figures](figures/) — six supporting scientific graphs in PNG and SVG. The time-window graph is supplementary evidence, not an additional slide.
+- [Figures](figures/) — seven supporting scientific graphs in PNG and SVG. The time-window and world-map graphs are supplementary evidence, not additional slides.
+- **[World map of post counts](figures/07_world_post_counts.png)** — all 710 cleaned posts across 32 country groups, with Europe detail, exact counts and [CSV](data/world_post_counts.csv). UK includes Scotland; this counts posts before sentiment exclusions.
 - [Plotted source tables](data/) and [figure manifest](figure_manifest.json).
 - [Technical Q&A](qa_notes.md) — supplementary methodological detail; the final PDF contains the team's concise presentation Q&A.
 
@@ -39,3 +40,7 @@ The final deck and PDF are the presentation authority. Figures can be regenerate
 The data are synthetic and geographically uneven. Country labels do not directly measure culture, and likes plus retweets are counts rather than exposure-normalized rates. Canonical polarity labels retain their AI-assisted origin and owner-provided team-acceptance assumption; independent individual review is not established by the repository. The archived reserved evaluation measures agreement with that target version. Exact-text grouping does not eliminate shared-template similarity.
 
 [Release record and file hashes](../../reports/final/integration/presentation_release_20261202.json) identify the supplied files and cleanup. Earlier presentation drafts remain accessible in [Git history](https://github.com/yyz-1011/the-sentiment-signal/tree/76baa500f832d560d644fab4c2eb7c26d487091c/presentation/final); they are superseded, not current submission files.
+
+## Reproduce the world map
+
+Run `python scripts/plot_world_post_counts.py` from the repository root with the pinned requirements. It uses the cleaned snapshot and vendored Natural Earth geometry without a network request. The map uses discrete purple color ranges, a gray category for no posts in this dataset, a Europe inset and an exact-count list. The Maldives marker improves visibility and does not encode size. All 710 posts are counted, including 24 excluded only from sentiment classification. The script checks the totals and each country count against the existing country table. [Geometry provenance](../../data/reference/README.md) and [validation](../../reports/final/integration/world_map_validation.json).

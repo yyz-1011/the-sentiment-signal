@@ -1,0 +1,19 @@
+{
+  "render_runtime": {
+    "python": "3.12.14",
+    "matplotlib": "3.10.7",
+    "numpy": "2.5.5"
+  },
+  "posts": 710,
+  "country_groups": 32,
+  "mapped_groups": 32,
+  "unmatched": [],
+  "scotland_posts": 1,
+  "uk_including_scotland": 141,
+  "source_sha256": "4c38dc7cc2a8a06a96c13e989541c024ce31e9ee6af890a5f429fbe1f892ec6a",
+  "geography_sha256": "457f970129c06505bf77116f2be308e20966da6dc7e6b902fafb930153473a11",
+  "figure_files": [
+    "presentation/final/figures/07_world_post_counts.png",
+    "presentation/final/figures/07_world_post_counts.svg"
+  ]
+}

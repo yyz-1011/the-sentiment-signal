@@ -44,5 +44,14 @@
     "sources": [
       "reports/final/yuwei/tables/country_window_polarity.csv"
     ]
+  },
+  {
+    "figure": "07_world_post_counts",
+    "caption": "710 cleaned posts across 32 country groups, including sentiment exclusions. UK includes Scotland (1 post). Discrete color ranges; Maldives also has a visibility marker. Synthetic sample, not population coverage.",
+    "sources": [
+      "data/processed/sentiment_cleaned.csv",
+      "data/reference/world_countries_natural_earth.geojson",
+      "presentation/final/data/world_post_counts.csv"
+    ]
   }
 ]
