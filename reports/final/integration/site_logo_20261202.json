@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-02",
+  "site_url": "https://the-sentiment-signal-research.yyz1011.chatgpt.site",
+  "logo": "website/assets/sentiment-signal-logo.png",
+  "sha256": "168e9f683f9c094f2f46216370f80b3c7e6951a70541280c9f43c5d6c85e9336",
+  "placement": [
+    "Home header",
+    "Home footer",
+    "Workflow header",
+    "Workflow footer"
+  ],
+  "source": "Exact user-supplied generated PNG; pixel content and alpha preserved",
+  "analysis_or_data_changed": false,
+  "new_reserved_predictions": 0
+}
