@@ -35,3 +35,7 @@ python3 website/check_site.py --repository .
 The checks reconcile country denominators, recompute test macro-F1/accuracy from confusion counts, compare development metrics and verify evidence/asset paths. Browser QA separately checked controls, class explanations, workflow zoom, responsive layouts at 390 and 1280 pixels, and the live published data.
 
 The deployed Site is public to anyone with the link, as requested. GitHub hosts this source mirror; editing this directory does not automatically deploy the live Site. Rebuild the pinned data snapshot and publish through the existing Sites project for an update. Never add hosting credentials to this directory.
+
+## NYU Tandon inspired visual refresh
+
+Updated December 2, 2026: purple masthead, large campus-image hero, bold sans-serif headings, broad editorial sections, accessible contrast and responsive layouts. The student-project identity remains explicit. The campus background is reused unchanged from the team-supplied final PowerPoint; see [asset provenance](assets/README.md). The final presentation links point to current GitHub main; analytical evidence remains pinned to its original snapshot. Date-window controls, platform weighting, model comparison, class-recall selection and workflow zoom retain the same data and behavior.

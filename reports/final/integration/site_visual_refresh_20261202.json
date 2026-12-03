@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-02",
+  "site_url": "https://the-sentiment-signal-research.yyz1011.chatgpt.site",
+  "reference_url": "https://engineering.nyu.edu/",
+  "site_source_commit": "192e759fbef90601508503fa7e32a203d61299e8",
+  "access": "public; unchanged",
+  "changes": [
+    "Purple masthead and utility bar with explicit student-project identity",
+    "Large campus-image hero using the unchanged background from the supplied final slides",
+    "Bold sans-serif hierarchy, broad editorial sections, square buttons and high-contrast navigation",
+    "Responsive research charts and workflow page",
+    "Links to final nine-slide PowerPoint and final script/Q&A PDF"
+  ],
+  "verification": [
+    "Country weighting updates and restricted-period guard checked in browser",
+    "Development/reserved views and confusion-class recall selection checked",
+    "Workflow zoom checked",
+    "Desktop and 390px mobile layouts inspected; no document overflow",
+    "Snapshot arithmetic, data hashes and local asset paths checked"
+  ],
+  "analytical_snapshot": "d659056949afc7065efc4a6085aba570cc254a0f",
+  "model_or_data_changes": false,
+  "new_reserved_predictions": 0,
+  "asset_provenance": "website/assets/README.md"
+}
