@@ -1,0 +1,74 @@
+{
+  "release_date": "2026-12-02",
+  "presentation_date": "2026-12-03",
+  "base_commit": "76baa500f832d560d644fab4c2eb7c26d487091c",
+  "source": "Project-owner-supplied final files; uploaded byte-for-byte without edits",
+  "files": [
+    {
+      "path": "presentation/final/Final Presentation.pptx",
+      "bytes": 3883645,
+      "sha256": "fd022f981210f7ff2567725ddbdf706045dcdf222428fd9b6586deaf1cd460f7"
+    },
+    {
+      "path": "presentation/final/Speech Script - Final.pdf",
+      "bytes": 126104,
+      "sha256": "c295f546acbc1431b0367cbcd8983073618772f37f1a78a028fa4117a8a1e2a7"
+    }
+  ],
+  "slides": 9,
+  "pdf_pages": 5,
+  "speakers": {
+    "Yuwei": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "Yizhou": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "superseded_drafts_removed": [
+    {
+      "path": "presentation/final/Final_Presentation_Content_and_Script.docx",
+      "bytes": 40346,
+      "sha256": "5fb14e478831894aeab7b419d5a5f7904c37689fe90f06e8b1cb1e500e043c8d"
+    },
+    {
+      "path": "presentation/final/slide_content.json",
+      "bytes": 8888,
+      "sha256": "136714967e5d0393ac21d8ec9f7bc5fff317178eb27f30b3b13a566bd89efb16"
+    },
+    {
+      "path": "presentation/final/slide_contents.md",
+      "bytes": 4563,
+      "sha256": "37a74ad705479c3c755daf9813c4bc524bc526d0513a564a16b91e3c2662ee57"
+    },
+    {
+      "path": "presentation/final/slides.html",
+      "bytes": 4423,
+      "sha256": "c04c4edc3b7c5c7f7d96942a77e2d2b8566375e4b71910530413311dd00873c9"
+    },
+    {
+      "path": "presentation/final/speaker_script.md",
+      "bytes": 5445,
+      "sha256": "2b06227b05cb4d296c82f9f1a375e785c9b7bb4a8ae1c746d04a5c1d7783562f"
+    },
+    {
+      "path": "presentation/final/timing.json",
+      "bytes": 341,
+      "sha256": "d5d16364a9be0aa3bfdf07690327eaad5427a5aa7c9cd740726fadcfcd361f2a"
+    }
+  ],
+  "historical_draft_url": "https://github.com/yyz-1011/the-sentiment-signal/tree/76baa500f832d560d644fab4c2eb7c26d487091c/presentation/final",
+  "analysis_data_or_targets_changed": false,
+  "new_training": false,
+  "new_reserved_predictions": 0,
+  "delivery_status": "Files prepared; actual rehearsal, submission and live delivery not verified",
+  "published_site": "https://the-sentiment-signal-research.yyz1011.chatgpt.site",
+  "site_deployment_changed": false
+}

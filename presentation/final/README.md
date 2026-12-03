@@ -1,24 +1,41 @@
-# Final presentation package
+# Final presentation
 
-**December 3, 2026 · eight slides · Yuwei and Yizhou · five-minute maximum**
+**December 3, 2026 · nine slides · five-minute presentation**
 
-Start with [editable Word contents and speech](Final_Presentation_Content_and_Script.docx). [Slide contents](slide_contents.md) contain only the brief text to transfer, visual filenames, NYU layout suggestions and evidence references. [The speech](speaker_script.md) has exact lines for each slide, with a planned duration of 4:45. Yuwei presents slides 1–5 and Yizhou slides 6–8, with one handoff at 2:38. “We” refers to the full team. Its 540 words take about 4:19 at 125 words per minute before pauses; actual pacing must be rehearsed.
+**The Sentiment Signal · Yizhou Yan · Yuwei Zhang · Liwen Xu**
 
-Slide 2 pairs each question with an exploratory expectation. Its notes define the country interaction null and distinguish a descriptive model comparison from a formal significance test. The hypotheses were refined after EDA; placing them before results does not imply preregistration.
+## Presentation files
 
-The supplied NYU template was inspected: **16:9**, **Arial**, primary purple **#57068C**, with useful title-only layouts. The original template is not modified or redistributed. Use its cover for slide 1 and its title-only layout for the charts. Put only the “On screen” text in placeholders and the script in presenter notes. Avoid duplicating the graph's title if it already states the finding. Preserve the NYU logo and brand elements. The [offline HTML preview](slides.html) shows the content sequence; GitHub displays it as source, so download the folder to open it locally. It is not a claim that a final NYU-formatted PowerPoint has been produced.
+- **[Final slides — PowerPoint](Final%20Presentation.pptx)** — the team's final NYU-formatted nine-slide deck. Download to open in PowerPoint.
+- **[Final speech script — PDF](Speech%20Script%20-%20Final.pdf)** — the team's supplied final script, concept explanations and 15 short Q&A answers. The PDF has five pages; only the slide-by-slide speech is the presentation, with the remaining material for preparation and discussion.
 
-| Slide | Main message | Figure |
+Both files were supplied by the project owner and uploaded without changing their contents. They supersede the earlier generated contents, Word draft, speech, timing estimates and HTML preview. **Yuwei presents slides 1–5; Yizhou presents slides 6–9.** “We” refers to the full team, including Liwen. Actual rehearsal, submission and delivery are team actions.
+
+## Slide guide and supporting evidence
+
+| Slide | Subject | Evidence |
 |---|---|---|
-| 1 | Project introduction | Cover text |
-| 2 | Research questions and exploratory hypotheses before analysis | Text only |
-| 3 | Uneven sample and label/exclusion basis | `01_country_coverage` |
-| 4 | Country/platform composition and calendar/label limits | `02_country_positive_share` |
-| 5 | Exploratory tests include inconclusive findings | `03_exploratory_tests` |
-| 6 | Frozen SVM exceeds the baseline | `04_model_comparison` |
-| 7 | Neutral recall remains weak | `05_final_confusion_matrix` |
-| 8 | Conclusions, limitations, next evaluation and GitHub | Closing text |
+| 1 | Introduction and team | [Project overview](../../README.md) |
+| 2 | Research questions and exploratory hypotheses | [Statistical methods](../../reports/final/integration/statistical_methods.md) |
+| 3 | Sample coverage and exclusions | [Country findings](../../reports/final/yuwei/country_findings.md) |
+| 4 | Country differences, platform weighting and time support | [Country findings](../../reports/final/yuwei/country_findings.md) |
+| 5 | Exploratory statistical comparisons | [Statistical results](../../reports/final/liwen/findings.md) |
+| 6 | Development comparison and reserved model evaluation | [Model report](../../reports/final/model/README.md) |
+| 7 | Confusion matrix and weak neutral recall | [Class metrics](../../reports/final/model/final_test_results.csv) |
+| 8 | Conclusions, limitations and next priorities | [Country interpretation](../../reports/final/yuwei/country_findings.md), [model limits](../../reports/final/model/README.md) |
+| 9 | Dataset and repository links | [Data provenance](../../data/README.md) |
 
-All six graphs are in [figures](figures/), as high-resolution PNGs and scalable SVGs. The sixth, `06_time_window_sensitivity`, is supplementary discussion material, not an extra slide. The [figure manifest](figure_manifest.json) identifies input sources; [data](data/) contains the plotted numeric values. [Q&A notes](qa_notes.md) answer likely judge questions. The [timing file](timing.json) records estimates, not an observed rehearsal.
+## Explore the results
 
-Before presentation, Yizhou should verify modeling/label wording, Yuwei the country interpretation and denominators, and Liwen the transfer and pacing. All three should approve the actual reformatted slides. Rehearse on December 1–2; confirm the official session time and submission cutoff; test the export on the presentation computer and keep an offline copy. These are pending human actions rather than assumed completed events.
+- [Public research site](https://the-sentiment-signal-research.yyz1011.chatgpt.site) and [detailed modeling workflow](https://the-sentiment-signal-research.yyz1011.chatgpt.site/workflow.html).
+- [Figures](figures/) — six supporting scientific graphs in PNG and SVG. The time-window graph is supplementary evidence, not an additional slide.
+- [Plotted source tables](data/) and [figure manifest](figure_manifest.json).
+- [Technical Q&A](qa_notes.md) — supplementary methodological detail; the final PDF contains the team's concise presentation Q&A.
+
+The final deck and PDF are the presentation authority. Figures can be regenerated with `python scripts/prepare_final_presentation.py`; that script does not regenerate these two supplied files. It also reconstructs a development-only model artifact, distinct from the original tested binary. Preserve the archived reserved results.
+
+## Scope and provenance
+
+The data are synthetic and geographically uneven. Country labels do not directly measure culture, and likes plus retweets are counts rather than exposure-normalized rates. Canonical polarity labels retain their AI-assisted origin and owner-provided team-acceptance assumption; independent individual review is not established by the repository. The archived reserved evaluation measures agreement with that target version. Exact-text grouping does not eliminate shared-template similarity.
+
+[Release record and file hashes](../../reports/final/integration/presentation_release_20261202.json) identify the supplied files and cleanup. Earlier presentation drafts remain accessible in [Git history](https://github.com/yyz-1011/the-sentiment-signal/tree/76baa500f832d560d644fab4c2eb7c26d487091c/presentation/final); they are superseded, not current submission files.

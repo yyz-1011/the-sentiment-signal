@@ -2,6 +2,8 @@
 
 **30 November 2026 — The Sentiment Signal**
 
+**Supersession notice — 2 December 2026:** this report records the earlier computational audit and draft preparation. The [final presentation release](../../../presentation/final/README.md) now contains the team-supplied nine-slide NYU PowerPoint and final speech/Q&A PDF. Formatting and draft-transfer tasks below are historical. See the [current status](../../../docs/project_status.md) for remaining delivery actions.
+
 The computational requirements of Weeks 5–8 are evidenced in main. Final presentation contents and figures are prepared for the requested five-minute slot. Delivery on December 3 and actual rehearsal remain team actions.
 
 ## Contribution integration

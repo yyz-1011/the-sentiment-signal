@@ -20,6 +20,6 @@
 
 **Was the test rerun during this final integration?** No new reserved predictions were made. We recalculated arithmetic from archived predictions, replayed development folds and reconstructed the frozen pipeline on development data only. The new binary is explicitly identified as a current-runtime reconstruction rather than the original historical tested object.
 
-**Why did you omit an interactive interface?** It was optional. We prioritized traceable country findings, reproducible evaluation and a clear five-minute presentation. The graph/source tables, notebook workflow and prediction helper provide an offline demonstration if requested.
+**Is there an interactive demonstration?** The [public research site](https://the-sentiment-signal-research.yyz1011.chatgpt.site) provides country comparisons, archived model results and a detailed workflow. It does not run live classifier inference. The graph/source tables, notebooks and prediction helper support further inspection.
 
 **Were the hypotheses set before seeing any data?** No preregistration is claimed. The final presentation places the research questions and expectations before the results for clarity, while stating that they were refined after EDA. The interaction comparison uses the stated exploratory blocked null; the model comparison reports an observed macro-F1 advantage without a significance claim.
